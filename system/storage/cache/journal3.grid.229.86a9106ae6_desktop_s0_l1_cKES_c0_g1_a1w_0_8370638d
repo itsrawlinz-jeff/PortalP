@@ -1,0 +1,94 @@
+<?php $val = array (
+  'css' => '.module-grid-229 .grid-row-1::before{display:block;left:0;width:100vw}.module-grid-229 .grid-row-1 .grid-col-1{width:100%}.module-grid-229 .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}.module-grid-229 .grid-row-2::before{display:block;left:0;width:100vw}.module-grid-229 .grid-row-2 .grid-col-1{width:100%}.module-grid-229 .grid-row-2 .grid-col-1 .grid-items{justify-content:flex-start}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'name' => 'New Column',
+    'grid_classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-grid',
+      2 => 'module-grid-229',
+      3 => 'grid-rows',
+    ),
+    'rows' => 
+    array (
+      1 => 
+      array (
+        'classes' => 
+        array (
+          0 => 'grid-row',
+          1 => 'grid-row-1',
+        ),
+        'columns' => 
+        array (
+          1 => 
+          array (
+            'name' => 'New Column',
+            'classes' => 
+            array (
+              0 => 'grid-col',
+              1 => 'grid-col-1',
+            ),
+            'items' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-item',
+                  1 => 'grid-item-1',
+                ),
+                'item' => 
+                array (
+                  'id' => '132',
+                  'name' => 'Banners Top Home',
+                  'type' => 'banners',
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      2 => 
+      array (
+        'classes' => 
+        array (
+          0 => 'grid-row',
+          1 => 'grid-row-2',
+        ),
+        'columns' => 
+        array (
+          1 => 
+          array (
+            'name' => 'New Column',
+            'classes' => 
+            array (
+              0 => 'grid-col',
+              1 => 'grid-col-1',
+            ),
+            'items' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-item',
+                  1 => 'grid-item-1',
+                ),
+                'item' => 
+                array (
+                  'id' => '98',
+                  'name' => 'Shoes Sale',
+                  'type' => 'banners',
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    ),
+  ),
+);

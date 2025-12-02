@@ -1,0 +1,276 @@
+<?php $val = array (
+  'css' => 'div.links-menu-256 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-256 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-256 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-256 .module-body{display:block;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;;column-count:initial}div.links-menu-256 .menu-item{border-width:1px 0 0 0;flex-grow:1;white-space:nowrap}div.links-menu-256 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-256 .menu-item
+a{justify-content:center;display:flex;;padding:7px}div.links-menu-256 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-256 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-256 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.mobile.touchevents div.links-menu-256 .module-body{overflow-x:scroll}div.links-menu-256 .module-body::-webkit-scrollbar{-webkit-appearance:none;height:1px}div.links-menu-256 .module-body::-webkit-scrollbar-track{background-color:white}div.links-menu-256 .module-body::-webkit-scrollbar-thumb{background-color:#999}.phone footer  div.links-menu-256 .module-title::before{display:none}.phone footer  div.links-menu-256 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef1306f6f8',
+    'module_id' => 256,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-256',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'African Pride',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100242',
+          'href' => 'http://localhost/datapp/african-pride',
+          'name' => 'African Pride',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Hair Dyes',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100209',
+          'href' => 'http://localhost/datapp/hair-dyes',
+          'name' => 'Hair Dyes',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Cantu',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100147',
+          'href' => 'http://localhost/datapp/cantu-hair',
+          'name' => 'Cantu',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Dandruff Treatment',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100158',
+          'href' => 'http://localhost/datapp/dandruff-treatment',
+          'name' => 'Dandruff Treatment',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Fino',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100288',
+          'href' => 'http://localhost/datapp/fino',
+          'name' => 'Fino',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Hair Accessories',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100156',
+          'href' => 'http://localhost/datapp/hair-accesories',
+          'name' => 'Hair Accesories',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Keracare',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100148',
+          'href' => 'http://localhost/datapp/keracare',
+          'name' => 'Keracare',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Lice Treatment',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100172',
+          'href' => 'http://localhost/datapp/lice-treatment',
+          'name' => 'Lice Treatment',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

@@ -1,0 +1,338 @@
+<?php $val = array (
+  'css' => 'div.links-menu-247 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-247 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-247 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-247 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-247 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-247 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-247 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-247 .menu-item
+a{padding:7px}div.links-menu-247 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-247 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-247 .module-title::before{display:none}.phone footer  div.links-menu-247 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef129d3593',
+    'module_id' => 247,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-247',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Garnier',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10012',
+          'href' => 'http://localhost/datapp/garnier',
+          'name' => 'Garnier',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Johnson\'s',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10062',
+          'href' => 'http://localhost/datapp/johnsons',
+          'name' => 'Johnson\'s',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Korean Skin Products',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100266',
+          'href' => 'http://localhost/datapp/korean-skin-products',
+          'name' => 'Korean Skin Products',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Loreal',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10014',
+          'href' => 'http://localhost/datapp/loreal-skin',
+          'name' => 'Loreal',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Medicube',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100281',
+          'href' => 'http://localhost/datapp/medicube',
+          'name' => 'Medicube',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Naturium',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100267',
+          'href' => 'http://localhost/datapp/naturium',
+          'name' => 'Naturium',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Nivea',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10016',
+          'href' => 'http://localhost/datapp/nivea-',
+          'name' => 'Nivea',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Paula\'s Choice',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100202',
+          'href' => 'http://localhost/datapp/paula-s-choice',
+          'name' => 'Paulas Choice',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Oilatum',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10078',
+          'href' => 'http://localhost/datapp/oilatum',
+          'name' => 'Oilatum',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      10 => 
+      array (
+        'title' => 'Palmers',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10063',
+          'href' => 'http://localhost/datapp/palmers',
+          'name' => 'Palmer\'s',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-10',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

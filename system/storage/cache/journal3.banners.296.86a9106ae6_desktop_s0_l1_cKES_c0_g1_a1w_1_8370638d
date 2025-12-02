@@ -1,0 +1,104 @@
+<?php $val = array (
+  'css' => '.module-banners-296 .module-item.swiper-slide{margin-right:5px;width:calc((100% - 5 * 5px) / 6 - 0.01px)}.module-banners-296 .module-item:not(.swiper-slide){padding:2.5px;width:calc(100% / 6 - 0.01px)}.one-column #content .module-banners-296 .module-item.swiper-slide{margin-right:15px;width:calc((100% - 4 * 15px) / 5 - 0.01px)}.one-column #content .module-banners-296 .module-item:not(.swiper-slide){padding:7.5px;width:calc(100% / 5 - 0.01px)}.two-column #content .module-banners-296 .module-item.swiper-slide{margin-right:10px;width:calc((100% - 2 * 10px) / 3 - 0.01px)}.two-column #content .module-banners-296 .module-item:not(.swiper-slide){padding:5px;width:calc(100% / 3 - 0.01px)}.side-column .module-banners-296 .module-item.swiper-slide{margin-right:10px;width:calc((100% - 0 * 10px) / 1 - 0.01px)}.side-column .module-banners-296 .module-item:not(.swiper-slide){padding:5px;width:calc(100% / 1 - 0.01px)}.module-banners-296:not(.carousel-mode) .module-body{margin-right:-10px;margin-left:-10px}.module-banners-296 .banner-caption
+span{white-space:normal}.module-banners-296 .banner-caption-2
+span{white-space:normal}.module-banners-296 .banner-caption-3
+span{white-space:normal}@media (max-width: 1024px){.module-banners-296 .module-item.swiper-slide{margin-right:20px;width:calc((100% - 3 * 20px) / 4 - 0.01px)}.module-banners-296 .module-item:not(.swiper-slide){padding:10px;width:calc(100% / 4 - 0.01px)}.one-column #content .module-banners-296 .module-item.swiper-slide{margin-right:10px;width:calc((100% - 2 * 10px) / 3 - 0.01px)}.one-column #content .module-banners-296 .module-item:not(.swiper-slide){padding:5px;width:calc(100% / 3 - 0.01px)}}@media (max-width: 760px){.module-banners-296 .module-item.swiper-slide{margin-right:10px;width:calc((100% - 2 * 10px) / 3 - 0.01px)}.module-banners-296 .module-item:not(.swiper-slide){padding:5px;width:calc(100% / 3 - 0.01px)}.one-column #content .module-banners-296 .module-item.swiper-slide{margin-right:10px;width:calc((100% - 2 * 10px) / 3 - 0.01px)}.one-column #content .module-banners-296 .module-item:not(.swiper-slide){padding:5px;width:calc(100% / 3 - 0.01px)}}@media (max-width: 470px){.module-banners-296 .module-item.swiper-slide{margin-right:10px;width:calc((100% - 1 * 10px) / 2 - 0.01px)}.module-banners-296 .module-item:not(.swiper-slide){padding:5px;width:calc(100% / 2 - 0.01px)}}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => 'Top Brands',
+    'carousel' => false,
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 6,
+          'spacing' => 5,
+        ),
+        1024 => 
+        array (
+          'items' => 4,
+          'spacing' => 20,
+        ),
+        760 => 
+        array (
+          'items' => 3,
+          'spacing' => 10,
+        ),
+        470 => 
+        array (
+          'items' => 2,
+          'spacing' => 10,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 5,
+          'spacing' => 15,
+        ),
+        1024 => 
+        array (
+          'items' => 3,
+          'spacing' => 10,
+        ),
+        760 => 
+        array (
+          'items' => 3,
+          'spacing' => 10,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 3,
+          'spacing' => 10,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 10,
+        ),
+      ),
+    ),
+    'imageDimensions' => 
+    array (
+      'width' => 250,
+      'height' => 250,
+      'resize' => 'fill',
+    ),
+    'lazyLoad' => false,
+    'status' => false,
+    'id' => 'banners-692ef1161e0ba',
+    'module_id' => 296,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-banners',
+      2 => 'module-banners-296',
+      'carousel-mode' => false,
+    ),
+    'carouselOptions' => 
+    array (
+      'speed' => 0,
+      'autoplay' => false,
+      'pauseOnHover' => false,
+      'loop' => false,
+    ),
+  ),
+);

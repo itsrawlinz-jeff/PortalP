@@ -1,0 +1,935 @@
+<?php $val = array (
+  'category_id' => '10',
+  'parent_id' => '0',
+  'title' => 'Medicine &amp;treatment',
+  'items' => 
+  array (
+    100129 => 
+    array (
+      'category_id' => '100129',
+      'parent_id' => '10',
+      'title' => 'Accessories',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100129',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/m-t-accessories',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100112 => 
+    array (
+      'category_id' => '100112',
+      'parent_id' => '10',
+      'title' => 'Allergy Medicine',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100112',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/allergy-medicine',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100122 => 
+    array (
+      'category_id' => '100122',
+      'parent_id' => '10',
+      'title' => 'Body Rubs',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100122',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/body-rubs',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100110 => 
+    array (
+      'category_id' => '100110',
+      'parent_id' => '10',
+      'title' => 'Children Care',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100110',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/children-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100142 => 
+    array (
+      'category_id' => '100142',
+      'parent_id' => '10',
+      'title' => 'CHILDREN PERSONAL CARE',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100142',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/children-personal-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100109 => 
+    array (
+      'category_id' => '100109',
+      'parent_id' => '10',
+      'title' => 'Cold &amp; Flu Medicine',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100109',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/-adult-cold-remedies',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100128 => 
+    array (
+      'category_id' => '100128',
+      'parent_id' => '10',
+      'title' => 'Digestive Health',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100128',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/digestive-health',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100113 => 
+    array (
+      'category_id' => '100113',
+      'parent_id' => '10',
+      'title' => 'Ear Nose Throat',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100113',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/ear-nose-throat',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100115 => 
+    array (
+      'category_id' => '100115',
+      'parent_id' => '10',
+      'title' => 'Eyecare',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100115',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/eyecare',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100114 => 
+    array (
+      'category_id' => '100114',
+      'parent_id' => '10',
+      'title' => 'Footcare',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100114',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/footcare',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100167 => 
+    array (
+      'category_id' => '100167',
+      'parent_id' => '10',
+      'title' => 'Gifts',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100167',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/gifts',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100135 => 
+    array (
+      'category_id' => '100135',
+      'parent_id' => '10',
+      'title' => 'Mosquito Repellant',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100135',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/mosquito-repellant',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100111 => 
+    array (
+      'category_id' => '100111',
+      'parent_id' => '10',
+      'title' => 'Pain Relief',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100111',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/pain-relief',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100139 => 
+    array (
+      'category_id' => '100139',
+      'parent_id' => '10',
+      'title' => 'Skin Care',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100139',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/skin-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100159 => 
+    array (
+      'category_id' => '100159',
+      'parent_id' => '10',
+      'title' => 'Stop Smoking',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100159',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/stop-smoking',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100164 => 
+    array (
+      'category_id' => '100164',
+      'parent_id' => '10',
+      'title' => 'Surgical Consumables',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100164',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/surgical-consumables',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100137 => 
+    array (
+      'category_id' => '100137',
+      'parent_id' => '10',
+      'title' => 'Sweets',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100137',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/sweets',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100160 => 
+    array (
+      'category_id' => '100160',
+      'parent_id' => '10',
+      'title' => 'Throat Lozenges',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100160',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/throat-lozenges',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100127 => 
+    array (
+      'category_id' => '100127',
+      'parent_id' => '10',
+      'title' => 'Travel',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100127',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/medicine-treatment/travel',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  'classes' => 
+  array (
+    0 => 'menu-item menu-item-c10',
+    'dropdown' => 
+    array (
+      100129 => 
+      array (
+        'category_id' => '100129',
+        'parent_id' => '10',
+        'title' => 'Accessories',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100129',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/m-t-accessories',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100112 => 
+      array (
+        'category_id' => '100112',
+        'parent_id' => '10',
+        'title' => 'Allergy Medicine',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100112',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/allergy-medicine',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100122 => 
+      array (
+        'category_id' => '100122',
+        'parent_id' => '10',
+        'title' => 'Body Rubs',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100122',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/body-rubs',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100110 => 
+      array (
+        'category_id' => '100110',
+        'parent_id' => '10',
+        'title' => 'Children Care',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100110',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/children-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100142 => 
+      array (
+        'category_id' => '100142',
+        'parent_id' => '10',
+        'title' => 'CHILDREN PERSONAL CARE',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100142',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/children-personal-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100109 => 
+      array (
+        'category_id' => '100109',
+        'parent_id' => '10',
+        'title' => 'Cold &amp; Flu Medicine',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100109',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/-adult-cold-remedies',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100128 => 
+      array (
+        'category_id' => '100128',
+        'parent_id' => '10',
+        'title' => 'Digestive Health',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100128',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/digestive-health',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100113 => 
+      array (
+        'category_id' => '100113',
+        'parent_id' => '10',
+        'title' => 'Ear Nose Throat',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100113',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/ear-nose-throat',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100115 => 
+      array (
+        'category_id' => '100115',
+        'parent_id' => '10',
+        'title' => 'Eyecare',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100115',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/eyecare',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100114 => 
+      array (
+        'category_id' => '100114',
+        'parent_id' => '10',
+        'title' => 'Footcare',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100114',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/footcare',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100167 => 
+      array (
+        'category_id' => '100167',
+        'parent_id' => '10',
+        'title' => 'Gifts',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100167',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/gifts',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100135 => 
+      array (
+        'category_id' => '100135',
+        'parent_id' => '10',
+        'title' => 'Mosquito Repellant',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100135',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/mosquito-repellant',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100111 => 
+      array (
+        'category_id' => '100111',
+        'parent_id' => '10',
+        'title' => 'Pain Relief',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100111',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/pain-relief',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100139 => 
+      array (
+        'category_id' => '100139',
+        'parent_id' => '10',
+        'title' => 'Skin Care',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100139',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/skin-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100159 => 
+      array (
+        'category_id' => '100159',
+        'parent_id' => '10',
+        'title' => 'Stop Smoking',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100159',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/stop-smoking',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100164 => 
+      array (
+        'category_id' => '100164',
+        'parent_id' => '10',
+        'title' => 'Surgical Consumables',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100164',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/surgical-consumables',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100137 => 
+      array (
+        'category_id' => '100137',
+        'parent_id' => '10',
+        'title' => 'Sweets',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100137',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/sweets',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100160 => 
+      array (
+        'category_id' => '100160',
+        'parent_id' => '10',
+        'title' => 'Throat Lozenges',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100160',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/throat-lozenges',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100127 => 
+      array (
+        'category_id' => '100127',
+        'parent_id' => '10',
+        'title' => 'Travel',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100127',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/medicine-treatment/travel',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+    ),
+  ),
+  'link' => 
+  array (
+    'href' => 'http://localhost/datapp/medicine-treatment',
+    'total' => NULL,
+    'classes' => 
+    array (
+    ),
+  ),
+);

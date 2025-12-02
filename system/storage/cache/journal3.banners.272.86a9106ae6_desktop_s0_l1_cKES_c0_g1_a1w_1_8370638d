@@ -1,0 +1,570 @@
+<?php $val = array (
+  'css' => '.module-banners-272 .swiper-container{overflow:hidden}.module-banners-272 .swiper-buttons{display:none;top:50%;width:calc(100% - (22px * 2))}.module-banners-272:hover .swiper-buttons{display:block}.module-banners-272 .swiper-button-prev{left:0;right:auto;transform:translate(0, -50%)}.module-banners-272 .swiper-button-next{left:auto;right:0;transform:translate(0, -50%)}.module-banners-272 .swiper-buttons
+div{width:44px;height:44px;background:rgba(143, 210, 238, 1);box-shadow:0 5px 30px -5px rgba(0, 0, 0, 0.15)}.module-banners-272 .swiper-button-disabled{opacity:0}.module-banners-272 .swiper-buttons div::before{content:\'\\e5c4\' !important;font-family:icomoon !important;color:rgba(255, 255, 255, 1)}.module-banners-272 .swiper-buttons .swiper-button-next::before{content:\'\\e5c8\' !important;font-family:icomoon !important;color:rgba(255, 255, 255, 1)}.module-banners-272 .swiper-buttons div:not(.swiper-button-disabled):hover{background:rgba(85, 151, 26, 1)}.module-banners-272 .swiper-pagination{display:none;left:50%;right:auto;transform:translateX(-50%)}.module-banners-272:hover .swiper-pagination{display:block}.module-banners-272 .swiper-pagination-bullet{width:10px;height:10px;background-color:rgba(85, 151, 26, 1)}.module-banners-272 .swiper-pagination>span+span{margin-left:7px}.desktop .module-banners-272 .swiper-pagination-bullet:hover{background-color:rgba(84, 184, 97, 1)}.module-banners-272 .swiper-pagination-bullet.swiper-pagination-bullet-active{background-color:rgba(248, 86, 57, 1)}.module-banners-272 .swiper-pagination>span{border-radius:20px}.module-banners-272 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 11 * 0px) / 12 - 0.01px)}.module-banners-272 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 12 - 0.01px)}.one-column #content .module-banners-272 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 6 * 0px) / 7 - 0.01px)}.one-column #content .module-banners-272 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 7 - 0.01px)}.two-column #content .module-banners-272 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 2 * 0px) / 3 - 0.01px)}.two-column #content .module-banners-272 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 3 - 0.01px)}.side-column .module-banners-272 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.side-column .module-banners-272 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.module-banners-272:not(.carousel-mode) .module-body{margin:-10px}.module-banners-272 .banner-caption
+span{white-space:normal}.module-banners-272 .banner-caption-2
+span{white-space:normal}.module-banners-272 .banner-caption-3
+span{white-space:normal}@media (max-width: 1024px){.module-banners-272 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 5 * 0px) / 6 - 0.01px)}.module-banners-272 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 6 - 0.01px)}}@media (max-width: 760px){.module-banners-272 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 3 * 0px) / 4 - 0.01px)}.module-banners-272 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 4 - 0.01px)}}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'carousel' => true,
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 12,
+          'spacing' => 0,
+        ),
+        1024 => 
+        array (
+          'items' => 6,
+          'spacing' => 0,
+        ),
+        760 => 
+        array (
+          'items' => 4,
+          'spacing' => 0,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 7,
+          'spacing' => 0,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 3,
+          'spacing' => 0,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+    ),
+    'imageDimensions' => 
+    array (
+      'width' => 150,
+      'height' => 150,
+      'resize' => 'fit',
+    ),
+    'lazyLoad' => true,
+    'status' => true,
+    'id' => 'banners-692ef11cc3835',
+    'module_id' => 272,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-banners',
+      2 => 'module-banners-272',
+      'carousel-mode' => true,
+    ),
+    'carouselOptions' => 
+    array (
+      'speed' => 500,
+      'autoplay' => false,
+      'pauseOnHover' => true,
+      'loop' => false,
+    ),
+    'dummy_image' => 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAACWAQMAAAAGz+OhAAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAABpJREFUSMftwTEBAAAAwqD1T20ND6AAAIB3Awu4AAFdkeOZAAAAAElFTkSuQmCC',
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'CeraVe',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100198',
+          'href' => 'http://localhost/datapp/cerave',
+          'name' => 'Cerave',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'The Ordinary',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100196',
+          'href' => 'http://localhost/datapp/the-ordinary',
+          'name' => 'The Ordinary',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-2',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-2',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Eucerin',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10035',
+          'href' => 'http://localhost/datapp/eucerin',
+          'name' => 'Eucerin',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-3',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-3',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Aveeno',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '1007',
+          'href' => 'http://localhost/datapp/aveeno',
+          'name' => 'Aveeno',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-4',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-4',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Neutrogena',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10015',
+          'href' => 'http://localhost/datapp/neutrogena',
+          'name' => 'Neutrogena',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-5',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-5',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Shea Moisture',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100149',
+          'href' => 'http://localhost/datapp/shea-moisture-',
+          'name' => 'Shea Moisture',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-6',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-6',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Avene',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10036',
+          'href' => 'http://localhost/datapp/avene',
+          'name' => 'Avene',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-7',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-7',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'La Roche-Posay',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100201',
+          'href' => 'http://localhost/datapp/la-roche-posay',
+          'name' => 'La Roche-posay',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-8',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-8',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Palmer\'s',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10063',
+          'href' => 'http://localhost/datapp/palmers',
+          'name' => 'Palmer\'s',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-9',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-9',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      10 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Sebamed',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10018',
+          'href' => 'http://localhost/datapp/sebamed',
+          'name' => 'Sebamed',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-10',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-10',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      11 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Simple',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10019',
+          'href' => 'http://localhost/datapp/simple',
+          'name' => 'Simple',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-11',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-11',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      12 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Mielle',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100261',
+          'href' => 'http://localhost/datapp/mielle-',
+          'name' => 'Mielle',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-12',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-12',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      13 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Oral B',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '17',
+          'href' => 'http://localhost/datapp/oral-care',
+          'name' => 'Oral Care',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-13',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-13',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      14 => 
+      array (
+        'title' => '',
+        'title2' => '',
+        'title3' => '',
+        'alt' => 'Dove',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '1009',
+          'href' => 'http://localhost/datapp/dove',
+          'name' => 'Dove',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '272-14',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-14',
+          'swiper-slide' => true,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-150x150.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

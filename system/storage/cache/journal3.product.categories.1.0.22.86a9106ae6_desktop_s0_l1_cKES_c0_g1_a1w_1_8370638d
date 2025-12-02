@@ -1,0 +1,407 @@
+<?php $val = array (
+  'category_id' => '22',
+  'parent_id' => '0',
+  'title' => 'Men Care',
+  'items' => 
+  array (
+    100146 => 
+    array (
+      'category_id' => '100146',
+      'parent_id' => '22',
+      'title' => 'ACCESSORIES',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100146',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/men-care/accessories',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100140 => 
+    array (
+      'category_id' => '100140',
+      'parent_id' => '22',
+      'title' => 'Condoms &amp; Lubricant',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100140',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/men-care/condoms--lubricant',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100132 => 
+    array (
+      'category_id' => '100132',
+      'parent_id' => '22',
+      'title' => 'Deodorants',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100132',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/men-care/deodorants',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100232 => 
+    array (
+      'category_id' => '100232',
+      'parent_id' => '22',
+      'title' => 'Hair &amp; Moustache Dyes',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100232',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/men-care/hair-moustache-dyes',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100246 => 
+    array (
+      'category_id' => '100246',
+      'parent_id' => '22',
+      'title' => 'Loreal Men',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100246',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/men-care/loreal-men',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100245 => 
+    array (
+      'category_id' => '100245',
+      'parent_id' => '22',
+      'title' => 'Neutrogena Men',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100245',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/men-care/neutrogena-men',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100130 => 
+    array (
+      'category_id' => '100130',
+      'parent_id' => '22',
+      'title' => 'Shaving And Grooming',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100130',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/men-care/shaving-and-grooming',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100131 => 
+    array (
+      'category_id' => '100131',
+      'parent_id' => '22',
+      'title' => 'Skin Care',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100131',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/men-care/m-c-skin-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  'classes' => 
+  array (
+    0 => 'menu-item menu-item-c22',
+    'dropdown' => 
+    array (
+      100146 => 
+      array (
+        'category_id' => '100146',
+        'parent_id' => '22',
+        'title' => 'ACCESSORIES',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100146',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/men-care/accessories',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100140 => 
+      array (
+        'category_id' => '100140',
+        'parent_id' => '22',
+        'title' => 'Condoms &amp; Lubricant',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100140',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/men-care/condoms--lubricant',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100132 => 
+      array (
+        'category_id' => '100132',
+        'parent_id' => '22',
+        'title' => 'Deodorants',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100132',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/men-care/deodorants',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100232 => 
+      array (
+        'category_id' => '100232',
+        'parent_id' => '22',
+        'title' => 'Hair &amp; Moustache Dyes',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100232',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/men-care/hair-moustache-dyes',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100246 => 
+      array (
+        'category_id' => '100246',
+        'parent_id' => '22',
+        'title' => 'Loreal Men',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100246',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/men-care/loreal-men',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100245 => 
+      array (
+        'category_id' => '100245',
+        'parent_id' => '22',
+        'title' => 'Neutrogena Men',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100245',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/men-care/neutrogena-men',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100130 => 
+      array (
+        'category_id' => '100130',
+        'parent_id' => '22',
+        'title' => 'Shaving And Grooming',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100130',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/men-care/shaving-and-grooming',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100131 => 
+      array (
+        'category_id' => '100131',
+        'parent_id' => '22',
+        'title' => 'Skin Care',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100131',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/men-care/m-c-skin-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+    ),
+  ),
+  'link' => 
+  array (
+    'href' => 'http://localhost/datapp/men-care',
+    'total' => NULL,
+    'classes' => 
+    array (
+    ),
+  ),
+);

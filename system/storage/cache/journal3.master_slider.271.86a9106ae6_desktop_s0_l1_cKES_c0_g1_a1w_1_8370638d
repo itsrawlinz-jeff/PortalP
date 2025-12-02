@@ -1,0 +1,317 @@
+<?php $val = array (
+  'css' => '.module-master_slider-271 .ms-view{overflow:hidden}.module-master_slider-271 .static-text-1{top:0;left:0;right:auto;bottom:auto;transform:none}.module-master_slider-271 .static-text-1
+span{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-271 .static-text-2{top:auto;left:0;right:auto;bottom:0;transform:translate3d(0, 0, 0)}.module-master_slider-271 .static-text-2
+span{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider>img{width:100%}.desktop .module-master_slider-271 .ms-nav-next{opacity:0}.desktop .module-master_slider-271 .ms-nav-prev{opacity:0}.desktop .module-master_slider-271 .ms-container:hover .ms-nav-next{opacity:1}.desktop .module-master_slider-271 .ms-container:hover .ms-nav-prev{opacity:1}.module-master_slider-271 .ms-nav-next{display:flex;left:auto;right:0;top:50%;bottom:auto;transform:translateY(-100%)}.module-master_slider-271 .ms-nav-prev{display:flex;left:auto;right:0;top:50%;bottom:auto;transform:translateY(0)}.module-master_slider-271 .ms-nav-next::before, .module-master_slider-271 .ms-nav-prev::before{content:\'\\e5c8\' !important;font-family:icomoon !important}.module-master_slider-271 .ms-nav-next, .module-master_slider-271 .ms-nav-prev{width:50px;height:50px;background:rgba(255, 255, 255, 1)}.module-master_slider-271 .ms-nav-next:hover, .module-master_slider-271 .ms-nav-prev:hover{background:rgba(143, 210, 238, 1)}.module-master_slider-271 .ms-bullets{display:none;top:auto;bottom:0;left:50%;right:auto;transform:translateX(-50%);;background:rgba(255, 255, 255, 1);padding:5px}.module-master_slider-271 .ms-bullets .ms-bullets-count{flex-direction:row}.module-master_slider-271 .ms-bullets .ms-bullet{margin:calc(7px / 2) !important;background:rgba(143, 210, 238, 1);border-radius:10px}.module-master_slider-271 .ms-bullet{width:8px;height:8px}.desktop .module-master_slider-271 .ms-bullets .ms-bullet:hover, .module-master_slider-271 .ms-bullets .ms-bullet-selected{background:rgba(248, 86, 57, 1)}.module-master_slider-271 .ms-thumb-list{display:block;padding:10px
+0;top:auto !important;bottom:0 !important;order:2}.module-master_slider-271 .ms-thumb-list .ms-thumb-frame{margin-right:10px !important;opacity: .75}.module-master_slider-271 .ms-thumb-frame{border-width:0px}.module-master_slider-271 .ms-timerbar{display:none;top:auto !important;bottom:0 !important}.module-master_slider-271 .master-slider .ms-time-bar{background-color:rgba(84, 184, 97, 1) !important;height:4px !important}@media (max-width: 1024px){.module-master_slider-271 .ms-nav-next{display:none}.module-master_slider-271 .ms-nav-prev{display:none}.module-master_slider-271 .ms-bullets{display:block}}.module-master_slider-271 .module-item-1 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-271 .module-item-1 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-271 .module-item-1 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-271 .module-item-1 .module-subitem-2.btn::after{font-size:13px;margin-left:5px}.module-master_slider-271 .module-item-1 .module-subitem-2.ms-layer-video{width:400px;height:225px}.module-master_slider-271 .module-item-2 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-271 .module-item-2 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-271 .module-item-2 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-271 .module-item-2 .module-subitem-2.btn::after{font-size:13px;margin-left:5px}.module-master_slider-271 .module-item-2 .module-subitem-2.ms-layer-video{width:400px;height:225px}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'shuffle' => false,
+    'imageDimensions' => 
+    array (
+      'width' => 1920,
+      'height' => 580,
+      'resize' => 'fill',
+    ),
+    'sliderDimensions' => 
+    array (
+      'width' => NULL,
+      'height' => NULL,
+      'resize' => 'fill',
+    ),
+    'parallaxMode' => false,
+    'parallax' => '25',
+    'layout' => 'default',
+    'layoutTablet' => '',
+    'layoutPhone' => '',
+    'bottomOffset' => '',
+    'bottomOffsetTablet' => '',
+    'bottomOffsetPhone' => '',
+    'staticTextType' => 'text',
+    'staticText' => '',
+    'staticTextLink' => 
+    array (
+      'type' => '',
+      'id' => '',
+      'href' => '',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'static2TextType' => 'text',
+    'static2Text' => '',
+    'static2TextLink' => 
+    array (
+      'type' => '',
+      'id' => '',
+      'href' => '',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'delay' => '2500',
+    'thumbnails' => false,
+    'thumbnailsDimensions' => 
+    array (
+      'width' => 50,
+      'height' => 50,
+      'resize' => 'fill',
+    ),
+    'lazyLoad' => false,
+    'status' => true,
+    'id' => 'master_slider-692f0ceba755a',
+    'module_id' => 271,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-master_slider',
+      2 => 'module-master_slider-271',
+      'fullscreen-slider' => false,
+    ),
+    'width' => 1920,
+    'height' => 580,
+    'options' => 
+    array (
+      'width' => 1920,
+      'height' => 580,
+      'layout' => 'default',
+      'smoothHeight' => false,
+      'centerControls' => false,
+      'parallaxMode' => 'swipe',
+      'instantStartLayers' => true,
+      'loop' => true,
+      'dir' => 'h',
+      'autoHeight' => true,
+      'rtl' => false,
+      'startOnAppear' => false,
+      'autoplay' => true,
+      'overPause' => true,
+      'shuffle' => false,
+      'view' => 'fadeFlow',
+      'speed' => '30',
+      'swipe' => true,
+      'mouse' => true,
+      'controls' => 
+      array (
+        'arrows' => 
+        array (
+          'autohide' => false,
+        ),
+        'bullets' => 
+        array (
+          'autohide' => false,
+        ),
+        'timebar' => 
+        array (
+          'autohide' => false,
+          'inset' => true,
+          'align' => 'top',
+        ),
+      ),
+    ),
+    'first_image' => 'http://localhost/datapp/image/cache/catalog/2021-1/la-roche-1920x580h.jpeg',
+    'first_alt' => '',
+    'items' => 
+    array (
+      1 => 
+      array (
+        'type' => 'image',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'product',
+          'id' => '13242',
+          'href' => 'http://localhost/datapp/la-roche-hyalu-b5-serum-30ml',
+          'name' => 'La Roche Posay Hyalu B5 Serum 30ml',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '271-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          2 => 'ms-slide',
+        ),
+        'delay' => 2.5,
+        'image' => 'http://localhost/datapp/image/cache/catalog/2021-1/la-roche-1920x580h.jpeg',
+        'image2x' => 'http://localhost/datapp/image/cache/catalog/2021-1/la-roche-3840x1160h.jpeg',
+        'thumb' => false,
+        'items' => 
+        array (
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'Shop Now',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => 'product',
+              'id' => '13242',
+              'href' => 'http://localhost/datapp/la-roche-hyalu-b5-serum-30ml',
+              'name' => 'La Roche Posay Hyalu B5 Serum 30ml',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '271-1-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="bl"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="95"',
+              6 => 'data-offset-y="120"',
+              7 => 'data-effect="bottom(200)"',
+              8 => 'data-delay="100"',
+              9 => 'data-duration="500"',
+              10 => 'data-ease="easeOutQuart"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+            ),
+          ),
+        ),
+      ),
+      2 => 
+      array (
+        'type' => 'image',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100201',
+          'href' => 'http://localhost/datapp/la-roche-posay',
+          'name' => 'La Roche-posay',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '271-2',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-2',
+          2 => 'ms-slide',
+        ),
+        'delay' => 2.5,
+        'image' => 'http://localhost/datapp/image/cache/catalog/2022-sliders/la%20roche%20web%20final-1920x580.jpg',
+        'image2x' => 'http://localhost/datapp/image/cache/catalog/2022-sliders/la%20roche%20web%20final-3840x1160.jpg',
+        'thumb' => false,
+        'items' => 
+        array (
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'Shop Now',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => 'category',
+              'id' => '10042',
+              'href' => 'http://localhost/datapp/body-shop',
+              'name' => 'Body Shop',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '271-2-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="bl"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="95"',
+              6 => 'data-offset-y="120"',
+              7 => 'data-effect="bottom(200)"',
+              8 => 'data-delay="100"',
+              9 => 'data-duration="500"',
+              10 => 'data-ease="easeOutQuart"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+            ),
+          ),
+        ),
+      ),
+    ),
+    'first_image2x' => 'http://localhost/datapp/image/cache/catalog/2021-1/la-roche-3840x1160h.jpeg',
+  ),
+);

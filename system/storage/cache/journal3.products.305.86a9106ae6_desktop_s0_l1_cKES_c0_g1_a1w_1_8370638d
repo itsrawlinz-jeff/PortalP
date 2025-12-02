@@ -1,0 +1,553 @@
+<?php $val = array (
+  'css' => '.module-products-305 .swiper-container{overflow:hidden;padding-top:10px}.module-products-305 .swiper-buttons{display:none;top:50%;width:calc(100% - (22px * 2))}.module-products-305:hover .swiper-buttons{display:block}.module-products-305 .swiper-button-prev{left:0;right:auto;transform:translate(0, -50%)}.module-products-305 .swiper-button-next{left:auto;right:0;transform:translate(0, -50%)}.module-products-305 .swiper-buttons
+div{width:44px;height:44px;background:rgba(143, 210, 238, 1);box-shadow:0 5px 30px -5px rgba(0, 0, 0, 0.15)}.module-products-305 .swiper-button-disabled{opacity:0}.module-products-305 .swiper-buttons div::before{content:\'\\e5c4\' !important;font-family:icomoon !important;color:rgba(255, 255, 255, 1)}.module-products-305 .swiper-buttons .swiper-button-next::before{content:\'\\e5c8\' !important;font-family:icomoon !important;color:rgba(255, 255, 255, 1)}.module-products-305 .swiper-buttons div:not(.swiper-button-disabled):hover{background:rgba(85, 151, 26, 1)}.module-products-305 .swiper-pagination{display:none;left:50%;right:auto;transform:translateX(-50%)}.module-products-305:hover .swiper-pagination{display:block}.module-products-305 .swiper-pagination-bullet{width:10px;height:10px;background-color:rgba(85, 151, 26, 1)}.module-products-305 .swiper-pagination>span+span{margin-left:7px}.desktop .module-products-305 .swiper-pagination-bullet:hover{background-color:rgba(84, 184, 97, 1)}.module-products-305 .swiper-pagination-bullet.swiper-pagination-bullet-active{background-color:rgba(248, 86, 57, 1)}.module-products-305 .swiper-pagination>span{border-radius:20px}.module-products-305 .nav-tabs > li > a, .module-products-305 .nav-tabs > li.active > a, .module-products-305 .nav-tabs > li.active > a:hover, .module-products-305 .nav-tabs>li.active>a:focus{font-size:13px;color:rgba(61, 77, 47, 1);font-weight:700;text-transform:uppercase}.module-products-305 .nav-tabs>li{border-width:0;border-bottom-width:3px;border-style:solid;border-color:rgba(0, 0, 0, 0);flex-grow:0}.desktop .module-products-305 .nav-tabs>li:hover{border-color:rgba(143, 210, 238, 1)}.module-products-305 .nav-tabs>li.active{border-color:rgba(143, 210, 238, 1)}.module-products-305 .nav-tabs>li.active::after{display:none}.module-products-305 .nav-tabs>li>a{justify-content:center;white-space:nowrap;padding:8px;padding-top:5px}.module-products-305 .nav-tabs>li>a::before{color:rgba(143, 210, 238, 1);font-size:18px}.module-products-305 .nav-tabs{display:flex;justify-content:flex-start;flex-wrap:wrap;overflow-x:visible;overflow-y:visible;-webkit-overflow-scrolling:touch;;min-width:50px}.module-products-305 .mobile .nav-tabs{overflow-x:visible}.module-products-305 .nav-tabs::-webkit-scrollbar{-webkit-appearance:initial;height:1px;height:1px;width:1px}.module-products-305 .nav-tabs::-webkit-scrollbar-track{background-color:white}.module-products-305 .nav-tabs::-webkit-scrollbar-thumb{background-color:#999;background-color:rgba(248, 86, 57, 1)}.module-products-305 .tab-container::before{display:none}.module-products-305 .tab-content{padding-top:15px}.module-products-305 .tab-container{display:block}.module-products-305 .tab-container .nav-tabs{flex-direction:row}.module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 4 * 20px) / 5 - 0.01px)}.module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 5 - 0.01px)}.one-column #content .module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 3 * 20px) / 4 - 0.01px)}.one-column #content .module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 4 - 0.01px)}.two-column #content .module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 2 * 20px) / 3 - 0.01px)}.two-column #content .module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 3 - 0.01px)}.side-column .module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 0 * 20px) / 1 - 0.01px)}.side-column .module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 1 - 0.01px)}.module-products-305:not(.carousel-mode) .module-body .module-item>div{margin:-10px}.module-products-305 .product-grid .product-thumb{background:rgba(255, 255, 255, 1)}.module-products-305 .product-grid .product-thumb:hover .product-img>div{transform:scale(1.12)}.module-products-305 .product-grid .product-thumb .image
+img{background:rgba(255, 255, 255, 1)}.module-products-305 .product-grid .product-thumb .product-labels{visibility:visible;opacity:1}.module-products-305 .product-grid .product-thumb .quickview-button{display:flex;left:50%;top:50%;bottom:auto;right:auto;transform:translate3d(-50%, -50%, 1px);margin-right:5px;margin-bottom:5px}.module-products-305 .product-grid .product-thumb .btn-quickview{visibility:hidden;opacity:0;transform:scale(.88);width:32px;height:32px}.module-products-305 .product-grid .product-thumb:hover .btn-quickview{visibility:visible;opacity:1;transform:scale(1)}.module-products-305 .product-grid .product-thumb .btn-quickview .btn-text{display:none}.module-products-305 .product-grid .product-thumb .btn-quickview::before{display:inline-block;content:\'\\eb54\' !important;font-family:icomoon !important;font-size:16px}.module-products-305 .product-grid .product-thumb
+.countdown{display:flex;visibility:visible;opacity:1;transform:translate3d(-50%, 0, 1px) scale(1);color:rgba(61, 77, 47, 1);background:rgba(237, 242, 254, 1)}.module-products-305 .product-grid .product-thumb .countdown div
+span{color:rgba(61, 77, 47, 1)}.module-products-305 .product-grid .product-thumb .countdown>div{border-style:solid;border-color:rgba(241, 254, 223, 1)}.module-products-305 .product-grid.product-list .product-layout
+.image{float:left;height:100%}.module-products-305 .product-grid .product-thumb
+.caption{background:rgba(255, 255, 255, 1);border-width:0;border-top-width:1px;border-style:solid;border-color:rgba(238, 238, 238, 1);padding-top:10px}.module-products-305 .product-grid .product-thumb
+.stats{display:none;justify-content:space-between;position:relative;transform:none;width:initial;color:rgba(109, 118, 125, 1);padding-bottom:5px}.module-products-305 .product-grid .product-thumb
+.name{order:-1;display:flex;width:auto;margin-left:auto;margin-right:auto;justify-content:flex-start;margin-left:0;margin-right:auto;padding-bottom:7px;margin-bottom:5px;border-width:0;border-bottom-width:1px;border-style:solid;border-color:rgba(241, 254, 223, 1)}.module-products-305 .product-grid .stat-1 .stats-label{display:none}.module-products-305 .product-grid .stat-2 .stats-label{display:none}.module-products-305 .product-grid.product-grid .product-thumb
+.rating{position:absolute;visibility:hidden;opacity:0;top:0}.module-products-305 .product-grid.product-grid .product-thumb:hover
+.rating{visibility:visible;opacity:1}.module-products-305 .product-grid.product-grid .product-thumb .rating-stars{position:absolute;visibility:visible;opacity:1;transform:translateY(-50%)}.module-products-305 .product-grid .product-thumb
+.rating{justify-content:flex-start;display:flex}.module-products-305 .product-grid .product-thumb .rating.no-rating{display:none}.module-products-305 .product-grid .product-thumb .rating-stars{margin-top:-18px;margin-left:10px}.module-products-305 .product-grid .product-thumb .rating.no-rating
+span{opacity:0.5}.module-products-305 .product-grid .product-thumb .name
+a{white-space:normal;overflow:visible;text-overflow:initial;font-size:16px;color:rgba(61, 77, 47, 1);text-align:left;text-align:left}.module-products-305 .product-grid .product-thumb .name a:hover{color:rgba(248, 86, 57, 1)}.module-products-305 .product-grid .product-thumb
+.description{display:none;font-size:13px;margin-top:5px}.module-products-305 .product-grid .product-thumb
+.price{display:block;font-family:\'Noto Serif\';font-weight:400;font-size:16px;width:auto;margin-left:auto;margin-right:auto;margin-left:0;margin-right:auto;text-align:left;justify-content:flex-start;padding-bottom:5px}.module-products-305 .product-grid .product-thumb .price-tax{display:none;font-size:12px}.module-products-305 .product-grid .product-thumb .price-new{color:rgba(248, 86, 57, 1);margin:0
+7px 0 0;order:1}.module-products-305 .product-grid .product-thumb .price-old{font-family:\'Overpass\';font-weight:400;font-size:14px;color:rgba(109, 118, 125, 1);text-decoration:line-through;margin:0;order:2}.module-products-305 .product-grid .product-thumb .price>div{align-items:center;flex-direction:row}.module-products-305 .product-grid .product-thumb .buttons-wrapper{display:block}.module-products-305 .product-grid .product-thumb .button-group{justify-content:space-between}.module-products-305 .product-grid .product-thumb .cart-group{display:inline-flex}.module-products-305 .product-grid .product-thumb .btn-cart{height:32px}.module-products-305 .product-grid .product-thumb .btn-wishlist{width:32px;height:32px;display:none;margin-right:1px;margin-left:1px}.module-products-305 .product-grid .product-thumb .btn-compare{width:32px;height:32px;display:none}.module-products-305 .product-grid .product-thumb .btn-cart::before{display:none;font-size:16px}.module-products-305 .product-grid .product-thumb .btn-cart .btn-text{display:inline-block;padding:0}.module-products-305 .product-grid.product-grid .product-thumb .cart-group{flex:1}.module-products-305 .product-grid.product-grid .product-thumb .btn-cart{flex:1}.module-products-305 .product-grid .product-thumb .btn-cart.btn{background:rgba(61, 77, 47, 1)}.module-products-305 .product-grid .product-thumb .btn-cart.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-products-305 .product-grid .product-thumb .btn-cart.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-grid .product-thumb
+.stepper{display:inline-flex;margin-right:1px;height:32px}.module-products-305 .product-grid .button-group-bottom .wish-group.wish-group-bottom{margin:-10px;margin-top:10px}.module-products-305 .product-grid .button-group-bottom .wish-group-bottom{background:rgba(245, 245, 245, 1);border-width:0;border-top-width:1px;border-style:solid;border-color:rgba(241, 254, 223, 1)}.module-products-305 .product-grid .product-thumb .btn-wishlist::before{display:inline-block;font-size:16px}.module-products-305 .product-grid .product-thumb .btn-wishlist .btn-text{display:none}.module-products-305 .product-grid .product-thumb .btn-wishlist.btn{background:rgba(61, 77, 47, 1)}.module-products-305 .product-grid .product-thumb .btn-wishlist.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-products-305 .product-grid .product-thumb .btn-wishlist.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-grid .product-thumb .btn-compare::before{display:inline-block;font-size:16px}.module-products-305 .product-grid .product-thumb .btn-compare .btn-text{display:none}.module-products-305 .product-grid .product-thumb .btn-compare.btn{background:rgba(61, 77, 47, 1)}.module-products-305 .product-grid .product-thumb .btn-compare.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-products-305 .product-grid .product-thumb .btn-compare.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-grid .product-thumb .extra-group{display:none;margin-top:10px}.module-products-305 .product-grid .product-thumb .extra-group .btn:first-child{display:inline-flex}.module-products-305 .product-grid .product-thumb .extra-group .btn-extra+.btn{display:inline-flex}.module-products-305 .product-grid .product-thumb .extra-group .btn:first-child::before{display:inline-block;color:rgba(78, 177, 66, 1)}.module-products-305 .product-grid .product-thumb .extra-group .btn:first-child .btn-text{display:inline-block;padding:0
+.4em}.module-products-305 .product-grid .product-thumb .extra-group .btn+.btn::before{display:inline-block;color:rgba(255, 0, 0, 1)}.module-products-305 .product-grid .product-thumb .extra-group .btn + .btn .btn-text{display:inline-block;padding:0
+.4em}.module-products-305 .product-grid .product-layout .extra-group>div{justify-content:space-between}.module-products-305 .product-grid .product-thumb .extra-group>div{background:rgba(255, 255, 255, 1);padding-top:7px}.module-products-305 .product-grid .product-thumb .extra-group .btn.btn, .module-products-305 .product-grid .product-thumb .extra-group .btn.btn:visited{font-size:14px;color:rgba(109, 118, 125, 1);text-transform:none}.module-products-305 .product-grid .product-thumb .extra-group .btn.btn:hover{color:rgba(61, 77, 47, 1) !important;background:none !important}.module-products-305 .product-grid .product-thumb .extra-group
+.btn.btn{background:none;border-style:none;padding:3px;box-shadow:none}.module-products-305 .product-grid .product-thumb .extra-group .btn.btn:active, .module-products-305 .product-grid .product-thumb .extra-group .btn.btn:hover:active, .module-products-305 .product-grid .product-thumb .extra-group .btn.btn:focus:active{background:none !important;box-shadow:none}.module-products-305 .product-grid .product-thumb .extra-group .btn.btn:focus{background:none;box-shadow:none}.desktop .module-products-305 .product-grid .product-thumb .extra-group .btn.btn:hover{box-shadow:none}.module-products-305 .product-grid .product-thumb .extra-group .btn.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-grid .product-thumb .extra-group .btn + .btn.btn, .module-products-305 .product-grid .product-thumb .extra-group .btn+.btn.btn:visited{font-size:14px;color:rgba(109, 118, 125, 1);text-transform:none}.module-products-305 .product-grid .product-thumb .extra-group .btn+.btn.btn:hover{color:rgba(61, 77, 47, 1) !important;background:none !important}.module-products-305 .product-grid .product-thumb .extra-group .btn+.btn.btn{background:none;border-style:none;padding:3px;box-shadow:none}.module-products-305 .product-grid .product-thumb .extra-group .btn + .btn.btn:active, .module-products-305 .product-grid .product-thumb .extra-group .btn + .btn.btn:hover:active, .module-products-305 .product-grid .product-thumb .extra-group .btn+.btn.btn:focus:active{background:none !important;box-shadow:none}.module-products-305 .product-grid .product-thumb .extra-group .btn+.btn.btn:focus{background:none;box-shadow:none}.desktop .module-products-305 .product-grid .product-thumb .extra-group .btn+.btn.btn:hover{box-shadow:none}.module-products-305 .product-grid .product-thumb .extra-group .btn+.btn.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-grid.product-grid .product-thumb .extra-group{position:static;margin-top:initial}.module-products-305 .product-grid.product-grid .product-thumb .extra-group>div{position:static;transform:none;opacity:1}.module-products-305 .product-grid.product-grid .product-thumb .buttons-wrapper{position:static;width:auto;overflow:visible;order:initial;margin-top:auto;transform:none}.module-products-305 .product-grid.product-grid .product-thumb .buttons-wrapper .button-group{position:static;opacity:1;visibility:visible;transform:none}.module-products-305 .product-grid.product-grid .product-thumb:hover .buttons-wrapper .button-group{transform:none}.module-products-305 .product-grid.product-grid .wish-group{position:static;width:auto;top:auto;visibility:visible;opacity:1;transform:translate3d(0,0,0);justify-content:flex-end}.module-products-305 .product-list .product-thumb{background:rgba(255, 255, 255, 1);padding:15px}.module-products-305 .product-list:not(.product-grid) .product-layout:not(.swiper-slide)+.product-layout:not(.swiper-slide){margin-top:30px}.module-products-305 .product-list .product-thumb:hover .product-img>div{transform:scale(1.12)}.module-products-305 .product-list .product-thumb .image
+img{background:rgba(255, 255, 255, 1)}.module-products-305 .product-list .product-thumb .product-labels{visibility:visible;opacity:1}.module-products-305 .product-list .product-thumb .quickview-button{display:flex;left:50%;top:50%;bottom:auto;right:auto;transform:translate3d(-50%, -50%, 1px)}.module-products-305 .product-list .product-thumb .btn-quickview{visibility:hidden;opacity:0;transform:scale(.88)}.module-products-305 .product-list .product-thumb:hover .btn-quickview{visibility:visible;opacity:1;transform:scale(1)}.module-products-305 .product-list .product-thumb .btn-quickview .btn-text{display:none}.module-products-305 .product-list .product-thumb .btn-quickview::before{display:inline-block;content:\'\\f06e\' !important;font-family:icomoon !important}.module-products-305 .product-list .product-thumb
+.countdown{display:flex;visibility:visible;opacity:1;transform:translate3d(-50%, 0, 1px) scale(1)}.module-products-305 .product-list.product-list .product-layout
+.image{float:left;height:100%}.module-products-305 .product-list .product-thumb
+.caption{padding-left:20px}.module-products-305 .product-list .product-thumb
+.stats{display:none;justify-content:flex-start;margin-bottom:5px}.module-products-305 .product-list .stat-1 .stats-label{display:none}.module-products-305 .product-list .stat-2 .stats-label{display:none}.module-products-305 .product-list.product-grid .product-thumb
+.rating{position:static;visibility:visible;opacity:1}.module-products-305 .product-list .product-thumb
+.rating{justify-content:flex-end;margin-bottom:5px;display:flex}.module-products-305 .product-list .product-thumb .rating.no-rating{display:none}.module-products-305 .product-list .product-thumb .rating .fa-stack{font-size:16px;width:1.2em}.module-products-305 .product-list .product-thumb .rating .fa-star, .module-products-305 .product-list .product-thumb .rating .fa-star+.fa-star-o{color:rgba(182, 133, 44, 1)}.module-products-305 .product-list .product-thumb .rating .fa-star-o:only-child{color:rgba(109, 118, 125, 1)}.module-products-305 .product-list .product-thumb .rating-stars{margin-top:-18px}.module-products-305 .product-list .product-thumb .rating.no-rating
+span{opacity:.3}.module-products-305 .product-list .product-thumb
+.name{display:flex;width:auto;margin-left:auto;margin-right:auto;justify-content:flex-start;margin-left:0;margin-right:auto;margin-bottom:5px}.module-products-305 .product-list .product-thumb .name
+a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:22px;color:rgba(61, 77, 47, 1);text-align:left}.module-products-305 .product-list .product-thumb
+.description{display:block;font-size:13px;color:rgba(109, 118, 125, 1);line-height:1.5;margin-bottom:5px}.module-products-305 .product-list .product-thumb
+.price{display:block;font-size:22px;text-align:left;width:auto;margin-left:auto;margin-right:auto;margin-left:0;margin-right:auto;text-align:left;justify-content:flex-start;margin-bottom:10px}.module-products-305 .product-list .product-thumb .price-tax{display:none;font-size:12px}.module-products-305 .product-list .product-thumb .price-old{font-size:16px;color:rgba(255, 0, 0, 1);text-decoration:line-through;margin:0;order:2}.module-products-305 .product-list .product-thumb .price>div{align-items:center;flex-direction:row}.module-products-305 .product-list .product-thumb .price-new{margin:0
+7px 0 0;order:1}.module-products-305 .product-list .product-thumb .buttons-wrapper{display:block}.module-products-305 .product-list .product-thumb .button-group{justify-content:space-between}.module-products-305 .product-list .product-thumb .cart-group{display:inline-flex}.module-products-305 .product-list .product-thumb .btn-cart{height:35px}.module-products-305 .product-list .product-thumb .btn-wishlist{width:35px;height:35px;display:none;margin-right:5px;margin-left:5px}.module-products-305 .product-list .product-thumb .btn-compare{width:35px;height:35px;display:none}.module-products-305 .product-list .product-thumb .btn-cart::before{display:inline-block;font-size:16px}.module-products-305 .product-list .product-thumb .btn-cart .btn-text{display:inline-block;padding:0
+.4em}.module-products-305 .product-list.product-grid .product-thumb .btn-cart{flex:initial}.module-products-305 .product-list.product-grid .product-thumb .cart-group{flex:initial}.module-products-305 .product-list .product-thumb .btn-cart.btn{background:rgba(61, 77, 47, 1)}.module-products-305 .product-list .product-thumb .btn-cart.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-products-305 .product-list .product-thumb .btn-cart.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-list .product-thumb
+.stepper{display:inline-flex;margin-right:5px;height:35px}.module-products-305 .product-list .product-thumb .btn-wishlist::before{display:inline-block;font-size:16px}.module-products-305 .product-list .product-thumb .btn-wishlist .btn-text{display:none}.module-products-305 .product-list .product-thumb .btn-wishlist.btn{background:rgba(109, 118, 125, 1);border-width:0px}.module-products-305 .product-list .product-thumb .btn-wishlist.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-products-305 .product-list .product-thumb .btn-wishlist.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-list .product-thumb .btn-compare::before{display:inline-block;font-size:16px}.module-products-305 .product-list .product-thumb .btn-compare .btn-text{display:none}.module-products-305 .product-list .product-thumb .btn-compare.btn{background:rgba(109, 118, 125, 1);border-width:0px}.module-products-305 .product-list .product-thumb .btn-compare.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-products-305 .product-list .product-thumb .btn-compare.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-list .product-thumb .extra-group{display:block}.module-products-305 .product-list .product-thumb .extra-group .btn:first-child{display:inline-flex}.module-products-305 .product-list .product-thumb .extra-group .btn-extra+.btn{display:inline-flex}.module-products-305 .product-list .product-thumb .extra-group .btn:first-child::before{display:inline-block;font-size:16px;color:rgba(78, 177, 66, 1)}.module-products-305 .product-list .product-thumb .extra-group .btn:first-child .btn-text{display:inline-block;padding:0
+.4em}.module-products-305 .product-list .product-thumb .extra-group .btn+.btn::before{display:inline-block;font-size:16px;color:rgba(255, 0, 0, 1)}.module-products-305 .product-list .product-thumb .extra-group .btn + .btn .btn-text{display:inline-block;padding:0
+.4em}.module-products-305 .product-list .product-thumb .extra-group .btn+.btn.btn{margin-left:5px;background:none;border-style:none;padding:3px;box-shadow:none}.module-products-305 .product-list .product-layout .extra-group>div{justify-content:flex-start}.module-products-305 .product-list .product-thumb .extra-group>div{margin-top:10px}.module-products-305 .product-list .product-thumb .extra-group .btn.btn, .module-products-305 .product-list .product-thumb .extra-group .btn.btn:visited{font-size:14px;color:rgba(109, 118, 125, 1);text-transform:none}.module-products-305 .product-list .product-thumb .extra-group .btn.btn:hover{color:rgba(61, 77, 47, 1) !important;background:none !important}.module-products-305 .product-list .product-thumb .extra-group
+.btn.btn{background:none;border-style:none;padding:3px;box-shadow:none}.module-products-305 .product-list .product-thumb .extra-group .btn.btn:active, .module-products-305 .product-list .product-thumb .extra-group .btn.btn:hover:active, .module-products-305 .product-list .product-thumb .extra-group .btn.btn:focus:active{background:none !important;box-shadow:none}.module-products-305 .product-list .product-thumb .extra-group .btn.btn:focus{background:none;box-shadow:none}.desktop .module-products-305 .product-list .product-thumb .extra-group .btn.btn:hover{box-shadow:none}.module-products-305 .product-list .product-thumb .extra-group .btn.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-list .product-thumb .extra-group .btn + .btn.btn, .module-products-305 .product-list .product-thumb .extra-group .btn+.btn.btn:visited{font-size:14px;color:rgba(109, 118, 125, 1);text-transform:none}.module-products-305 .product-list .product-thumb .extra-group .btn+.btn.btn:hover{color:rgba(61, 77, 47, 1) !important;background:none !important}.module-products-305 .product-list .product-thumb .extra-group .btn + .btn.btn:active, .module-products-305 .product-list .product-thumb .extra-group .btn + .btn.btn:hover:active, .module-products-305 .product-list .product-thumb .extra-group .btn+.btn.btn:focus:active{background:none !important;box-shadow:none}.module-products-305 .product-list .product-thumb .extra-group .btn+.btn.btn:focus{background:none;box-shadow:none}.desktop .module-products-305 .product-list .product-thumb .extra-group .btn+.btn.btn:hover{box-shadow:none}.module-products-305 .product-list .product-thumb .extra-group .btn+.btn.btn.btn.disabled::after{font-size:20px}.module-products-305 .product-list.product-grid .product-thumb .extra-group{position:static;margin-top:initial}.module-products-305 .product-list.product-grid .product-thumb .extra-group>div{position:static;transform:none;opacity:1}.module-products-305 .product-list.product-grid .product-thumb .buttons-wrapper{position:static;width:auto;overflow:visible;order:initial;margin-top:auto;transform:none}.module-products-305 .product-list.product-grid .product-thumb .buttons-wrapper .button-group{position:static;opacity:1;visibility:visible;transform:none}.module-products-305 .product-list.product-grid .product-thumb:hover .buttons-wrapper .button-group{transform:none}.module-products-305 .product-list.product-grid .wish-group{justify-content:flex-start}.module-products-305 .module-body{background:rgba(255, 255, 255, 1);padding:20px;margin-right:-30px;margin-left:-60px}@media (max-width: 1024px){.module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 3 * 20px) / 4 - 0.01px)}.module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 4 - 0.01px)}.one-column #content .module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 1 * 20px) / 2 - 0.01px)}.one-column #content .module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 2 - 0.01px)}}@media (max-width: 769px){.module-products-305 .product-list.product-list .product-layout
+.image{float:none;height:auto}.module-products-305 .product-list .product-thumb
+.caption{padding-top:20px;padding-left:0px}.module-products-305 .product-list .product-thumb
+.rating{justify-content:flex-start}.module-products-305 .product-list .product-thumb .rating-stars{margin-top:0px}}@media (max-width: 760px){.module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 2 * 20px) / 3 - 0.01px)}.module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 3 - 0.01px)}.module-products-305 .product-grid .product-thumb .extra-group>div{padding-top:10px}.module-products-305 .product-grid .product-thumb .extra-group .btn.btn, .module-products-305 .product-grid .product-thumb .extra-group .btn.btn:visited{font-size:16px}.module-products-305 .product-grid .product-thumb .extra-group .btn + .btn.btn, .module-products-305 .product-grid .product-thumb .extra-group .btn+.btn.btn:visited{font-size:16px}.module-products-305 .product-list .product-thumb
+.stats{margin-top:5px;margin-bottom:10px}.module-products-305 .product-list .product-thumb .extra-group .btn.btn, .module-products-305 .product-list .product-thumb .extra-group .btn.btn:visited{font-size:16px}.module-products-305 .product-list .product-thumb .extra-group .btn + .btn.btn, .module-products-305 .product-list .product-thumb .extra-group .btn+.btn.btn:visited{font-size:16px}.module-products-305 .module-body{margin:0px}}@media (max-width: 470px){.module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 1 * 20px) / 2 - 0.01px)}.module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 2 - 0.01px)}.one-column #content .module-products-305 .product-layout.swiper-slide{margin-right:20px;width:calc((100% - 1 * 20px) / 2 - 0.01px)}.one-column #content .module-products-305 .product-layout:not(.swiper-slide){padding:10px;width:calc(100% / 2 - 0.01px)}.two-column #content .module-products-305 .product-layout.swiper-slide{margin-right:0px;width:calc((100% - 1 * 0px) / 2 - 0.01px)}.two-column #content .module-products-305 .product-layout:not(.swiper-slide){padding:0px;width:calc(100% / 2 - 0.01px)}.module-products-305 .product-grid .product-thumb .button-group{justify-content:flex-start}.module-products-305 .product-grid .product-thumb .btn-cart{width:32px}.module-products-305 .product-grid .product-thumb .btn-cart::before{display:none}.module-products-305 .product-grid .product-thumb .btn-cart .btn-text{display:inline-block;padding:0}.module-products-305 .product-grid .product-thumb .extra-group .btn + .btn .btn-text{display:none}.module-products-305 .product-grid .product-thumb .extra-group .btn+.btn::before{display:inline-block}}',
+  'fonts' => 
+  array (
+    'fonts' => 
+    array (
+      'Noto Serif' => 
+      array (
+        400 => '400',
+      ),
+      'Overpass' => 
+      array (
+        400 => '400',
+      ),
+    ),
+    'subsets' => 
+    array (
+      'latin-ext' => 'latin-ext',
+    ),
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'display' => 'grid',
+    'sectionsDisplay' => 'tabs',
+    'sectionsDisplayTablet' => '',
+    'sectionsDisplayPhone' => 'accordion',
+    'carousel' => true,
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 5,
+          'spacing' => 20,
+        ),
+        1024 => 
+        array (
+          'spacing' => 20,
+          'items' => 4,
+        ),
+        760 => 
+        array (
+          'spacing' => 20,
+          'items' => 3,
+        ),
+        470 => 
+        array (
+          'items' => 2,
+          'spacing' => 20,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 4,
+          'spacing' => 20,
+        ),
+        1024 => 
+        array (
+          'items' => 2,
+          'spacing' => 20,
+        ),
+        470 => 
+        array (
+          'items' => 2,
+          'spacing' => 20,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 3,
+          'spacing' => 20,
+        ),
+        470 => 
+        array (
+          'items' => 2,
+          'spacing' => 0,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 20,
+        ),
+      ),
+    ),
+    'default' => 'a7757aed-1a6c-41a3-9733-b22c7afb85c4',
+    'imageDimensions' => 
+    array (
+      'width' => 240,
+      'height' => 280,
+      'resize' => 'fit',
+    ),
+    'moduleProductGridSecondImageStatus' => true,
+    'moduleProductGridQuickviewDisplay' => 'icon',
+    'moduleProductGridQuickviewTooltipStatus' => true,
+    'moduleProductGridQuickviewTooltipPosition' => 'top',
+    'moduleProductGridRatingPosition' => 'hover',
+    'moduleProductGridRatingVisibility' => true,
+    'moduleProductGridNamePosition' => 'default',
+    'moduleProductGridCartDisplay' => 'text',
+    'moduleProductGridCartTooltipStatus' => true,
+    'moduleProductGridCartTooltipPosition' => 'top',
+    'moduleProductGridWishlistDisplay' => 'icon',
+    'moduleProductGridWishlistTooltipStatus' => true,
+    'moduleProductGridWishlistTooltipPosition' => 'top',
+    'moduleProductGridCompareDisplay' => 'icon',
+    'moduleProductGridCompareTooltipStatus' => true,
+    'moduleProductGridCompareTooltipPosition' => 'top',
+    'moduleProductGridExtraButtonDisplay1' => 'both',
+    'moduleProductGridExtraButtonDisplay2' => 'both',
+    'moduleProductGridExtraButtonTooltipStatus' => false,
+    'moduleProductGridExtraButtonTooltipPosition' => 'top',
+    'moduleProductGridExtraPosition' => 'bottom',
+    'moduleProductGridButtonsPosition' => 'bottom',
+    'moduleProductListSecondImageStatus' => true,
+    'moduleProductListQuickviewDisplay' => 'icon',
+    'moduleProductListQuickviewTooltipStatus' => true,
+    'moduleProductListQuickviewTooltipPosition' => 'top',
+    'moduleProductListRatingPosition' => 'top',
+    'moduleProductListRatingVisibility' => true,
+    'moduleProductListNamePosition' => 'default',
+    'moduleProductListCartDisplay' => 'both',
+    'moduleProductListCartTooltipStatus' => true,
+    'moduleProductListCartTooltipPosition' => 'top',
+    'moduleProductListWishlistDisplay' => 'icon',
+    'moduleProductListWishlistTooltipStatus' => true,
+    'moduleProductListWishlistTooltipPosition' => 'top',
+    'moduleProductListCompareDisplay' => 'icon',
+    'moduleProductListCompareTooltipStatus' => true,
+    'moduleProductListCompareTooltipPosition' => 'top',
+    'moduleProductListExtraButtonDisplay1' => 'both',
+    'moduleProductListExtraButtonDisplay2' => 'both',
+    'moduleProductListExtraButtonTooltipStatus' => true,
+    'moduleProductListExtraButtonTooltipPosition' => 'top',
+    'moduleProductListExtraPosition' => 'bottom',
+    'moduleProductListButtonsPosition' => 'bottom',
+    'moduleProductDescriptionLimit' => '75',
+    'moduleProductStat1' => 'none',
+    'moduleProductStat2' => 'none',
+    'status' => true,
+    'id' => 'products-692ef1175ae0e',
+    'module_id' => 305,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-products',
+      2 => 'module-products-305',
+      3 => 'module-products-grid',
+      'carousel-mode' => true,
+      'isotope' => false,
+    ),
+    'image_width' => 240,
+    'image_height' => 280,
+    'image_resize' => 'fit',
+    'carouselOptions' => 
+    array (
+      'speed' => 500,
+      'autoplay' => false,
+      'pauseOnHover' => true,
+      'loop' => false,
+    ),
+    'dummy_image' => 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAAEYAQMAAABY++mKAAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAB9JREFUaN7twQENAAAAwqD3T20ON6AAAAAAAAAAAHgwIegAAUbonCEAAAAASUVORK5CYII=',
+    'text_tax' => 'Ex Tax:',
+    'button_cart' => 'Add to Cart',
+    'button_wishlist' => 'Add to Wish List',
+    'button_compare' => 'Compare this Product',
+    'default_index' => 1,
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Best Sellers',
+        'tabType' => 'content',
+        'link' => 
+        array (
+          'type' => '',
+          'id' => '',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'filter' => 
+        array (
+          'sort' => 'p.sort_order',
+          'order' => 'ASC',
+          'start' => 0,
+          'limit' => 7,
+          'preset' => 'custom',
+          'products' => 
+          array (
+            0 => '17886',
+            1 => '12409',
+            2 => '14637',
+            3 => '14673',
+            4 => '15426',
+            5 => '14491',
+          ),
+          'custom' => true,
+        ),
+        'id' => '305-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          'tab-pane' => true,
+          'panel' => false,
+          'swiper-slide' => false,
+        ),
+        'tab_classes' => 
+        array (
+          0 => 'tab-1',
+        ),
+        'panel_classes' => 
+        array (
+          0 => 'panel-collapse',
+          1 => 'collapse',
+        ),
+        'products' => 
+        array (
+          17886 => 
+          array (
+            'product_id' => '17886',
+            'name' => 'Madagascar Centella Soothing Cream 75ml',
+            'description' => '&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Product Details&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;An incredibly effective soothing facial cream that strengthens the skin\'s protective barrier and helps improve skin hydration. With a whopping 72% Centella Asiatica Extract, it intensely moisturizes, soothes irritations, and supports skin healing processes. It provides a pleasant feeling of refreshment and coolness to sensitive and irritated skin. The rich but quickly absorbing formula ensures easy application and a lightweight finish.&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Features and Benefits&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- 72% Centella Asiatica Extract – Calms redness, irritation, and supports skin healing&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Triple Barrier Complex – Ceramide NP, cholesterol, and fatty acids reinforce the skin barrier&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Hydrating &amp;amp; Lightweight – Gel-cream texture absorbs quickly without stickiness&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Cooling Sensation – Instantly soothes overheated or inflamed skin&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Low pH Formula – Balances skin and supports a healthy microbiome&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Ideal for Sensitive &amp;amp; Acne-Prone Skin – Free from parabens, sulfates, and artificial fragrance&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;How to Use&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Cleanse and tone your face&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Apply a small amount after serum or ampoule&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Gently pat into skin until fully absorbed&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Use morning and night as the final step in your skincare routine&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Pair with Centella Ampoule for enhanced soothing benefits&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Ingredients&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Centella Asiatica (72%) – Rich in madecassic acid and asiaticoside for healing and anti-inflammatory benefits&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Trehalose – Prevents moisture loss and protects against environmental stress&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Sodium Hyaluronate – Deep hydration and plumping effect&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Ceramide NP &amp;amp; Cholesterol – Strengthen and repair the skin barrier&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Peppermint &amp;amp; Ginger Extracts – Provide a refreshing, calming effect&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Tranexamic Acid &amp;amp; Beta-Glucan – Brighten and soothe skin tone irregularities&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;',
+            'meta_title' => 'Madagascar Centella Soothing Cream 75ml - Portal Pharmacy',
+            'meta_description' => 'Soothe, hydrate, and restore your skin with SKIN1004 Madagascar Centella Soothing Cream a lightweight gel-cream infused with Centella Asiatica, ceramides, and hyaluronic acid to calm irritation, strengthen the barrier, and lock in moisture.
+',
+            'meta_keyword' => 'Madagascar Centella Soothing Cream Kenya, SKIN1004 Centella moisturizer, calming cream for sensitive skin, Centella Asiatica face cream, Korean soothing gel cream, barrier repair moisturizer, lightweight hydrating cream',
+            'tag' => '8809576261134, black november',
+            'model' => 'MADAGASCAR  CENTELLA  SOOTHING',
+            'sku' => '',
+            'upc' => '',
+            'ean' => '',
+            'jan' => '',
+            'isbn' => '',
+            'mpn' => '',
+            'location' => '',
+            'quantity' => '1',
+            'stock_status' => 'Sold Out',
+            'image' => 'catalog/cde6.jpg',
+            'manufacturer_id' => NULL,
+            'manufacturer' => NULL,
+            'price' => '3500.0000',
+            'special' => NULL,
+            'reward' => NULL,
+            'points' => '0',
+            'tax_class_id' => '1',
+            'date_available' => '2025-12-02',
+            'weight' => '0.00000000',
+            'weight_class_id' => '1',
+            'length' => '0.00000000',
+            'width' => '0.00000000',
+            'height' => '0.00000000',
+            'length_class_id' => '1',
+            'subtract' => '1',
+            'rating' => 0.0,
+            'reviews' => 0,
+            'minimum' => '1',
+            'sort_order' => '1',
+            'status' => '1',
+            'date_added' => '2025-03-16 18:31:07',
+            'date_modified' => '2025-12-02 13:33:07',
+            'viewed' => '1461',
+          ),
+          12409 => 
+          array (
+            'product_id' => '12409',
+            'name' => 'La Roche-Posay Anthelios UVMune 400 Ultra-Light Invisible Fluid Spf 50+ 50ml',
+            'description' => '&lt;p&gt;&lt;b&gt;&lt;u&gt;&lt;span style=&quot;font-size: 16px; font-family: Verdana;&quot;&gt;Product Details&lt;/span&gt;&lt;/u&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;A very high protection, broad spectrum (SPF 50+) comfortable fluid formula that is ultra water, sweat and sand resistant.&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-size: 14px; font-family: Verdana;&quot;&gt;Optimal SPF 50+ protection reinforced against UVA rays (stricter than the European recommendation) thanks to patented filtering system Mexoplex combined with La Roche-Posay Thermal Spring Water.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Also suitable for patients undergoing cancer treatment. Helps protect sensitive skin.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Features and Benefits&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Provides SPF 50+ broad-spectrum UVA/UVB protection&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Formulated with Mexoryl 400, the latest UV filter for ultra-long UVA protection&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Ultra-light, invisible fluid that leaves no white cast&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Non-greasy, fast-absorbing texture suitable for daily wear under makeup&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Helps prevent sunburn, premature aging, and hyperpigmentation&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Dermatologist-tested, fragrance-free, and suitable for sensitive skin&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Packaged in a 50ml bottle&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;How to Use&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Apply generously to face and neck 15 minutes before sun exposure&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Reapply every 2 hours or after swimming/sweating&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Use daily as part of your skincare routine&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Store in a cool, dry place away from direct sunlight&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Ingredients&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Mexoryl 400 – Protects against ultra-long UVA rays&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- XL-Protect Technology – Provides broad-spectrum UVA/UVB protection and antioxidant defense&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Thermal Spring Water – Soothes and calms sensitive skin&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Glycerin – Hydrates and locks in moisture&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Purified Water – Acts as a base and hydrates skin&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;',
+            'meta_title' => ' La Roche-Posay Anthelios UVMune 400 Ultra-Light Invisible Fluid Spf 50+ - Portal Pharmacy',
+            'meta_description' => 'Advanced sunscreen with SPF 50+ and Mexoryl 400 to protect against UVA/UVB rays and prevent sun damage. 50ml. Shop now from Portal Pharmacy Nairobi.',
+            'meta_keyword' => 'La Roche-Posay Anthelios UVMune 400 SPF 50+ Kenya, La Roche-Posay invisible fluid sunscreen, Anthelios ultra-light sunblock for sensitive skin, buy La Roche-Posay sunscreen online from Portal Pharmacy Nairobi',
+            'tag' => '30162662, La Roche Posay',
+            'model' => 'LA ROCHE ANTHELIOS FLUID SPF50',
+            'sku' => '',
+            'upc' => '',
+            'ean' => '',
+            'jan' => '',
+            'isbn' => '',
+            'mpn' => '',
+            'location' => '',
+            'quantity' => '63',
+            'stock_status' => 'Sold Out',
+            'image' => 'catalog/know70.jpg',
+            'manufacturer_id' => NULL,
+            'manufacturer' => NULL,
+            'price' => '3350.0000',
+            'special' => NULL,
+            'reward' => NULL,
+            'points' => '0',
+            'tax_class_id' => '1',
+            'date_available' => '2025-12-02',
+            'weight' => '0.00000000',
+            'weight_class_id' => '1',
+            'length' => '0.00000000',
+            'width' => '0.00000000',
+            'height' => '0.00000000',
+            'length_class_id' => '1',
+            'subtract' => '1',
+            'rating' => 5.0,
+            'reviews' => '6',
+            'minimum' => '1',
+            'sort_order' => '1',
+            'status' => '1',
+            'date_added' => '2020-07-14 14:10:00',
+            'date_modified' => '2025-12-02 13:44:29',
+            'viewed' => '18768',
+          ),
+          14637 => 
+          array (
+            'product_id' => '14637',
+            'name' => 'Magnesium Glycinate Supplements 1500mg &amp; Vitamin B6 120 High Strength Capsules',
+            'description' => '&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Product Details&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Magnesium is an essential mineral that plays a crucial role in many bodily functions, including energy production. It is involved in the metabolism of ATP, the main energy currency of cells, and also helps to regulate muscle and nerve function. However, magnesium deficiency can lead to tiredness and fatigue as it impairs the body\'s ability to produce and utilize energy efficiently.&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Features and Benefits&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Provides bioavailable magnesium glycinate for optimal absorption and effectiveness&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Supports muscle function, relaxation, and recovery&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Helps reduce fatigue, stress, and tension&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Contributes to healthy bones and cardiovascular function&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Gentle on the stomach compared to other magnesium forms&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Pack contains 120 high strength capsules for long-lasting supply&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;How to Use&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- &lt;b&gt;Adults:&lt;/b&gt; Take 1–2 capsules daily with water, preferably with meals&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Do not exceed the recommended dose unless advised by a healthcare professional&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Store in a cool, dry place away from direct sunlight&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Ingredients&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Magnesium Glycinate – Highly bioavailable form of magnesium that supports relaxation, muscle recovery, and bone health&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Vegetable Capsule Shell – Provides safe encapsulation for easy swallowing&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Microcrystalline Cellulose – Acts as a stabilizer and filler for consistency&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;',
+            'meta_title' => 'Magnesium Glycinate Supplements 1500mg &amp; Vitamin B6 120 High Strength Capsules - Portal Pharmacy',
+            'meta_description' => 'High strength magnesium glycinate supplement to support muscle function, relaxation, and overall wellness. 120 capsules. Shop now from Portal Pharmacy Nairobi.',
+            'meta_keyword' => 'Magnesium Glycinate Supplements 120 capsules Kenya, high strength magnesium supplement for sleep and relaxation, magnesium glycinate for muscle health, buy Magnesium Glycinate online from Portal Pharmacy Nairobi',
+            'tag' => 'X001P1JSUT, magnesium, glycinate, supplement, black november',
+            'model' => 'SS MAGNESIUM GLYCINATE 120`S',
+            'sku' => '',
+            'upc' => '',
+            'ean' => '',
+            'jan' => '',
+            'isbn' => '',
+            'mpn' => '',
+            'location' => '',
+            'quantity' => '8',
+            'stock_status' => 'Sold Out',
+            'image' => 'catalog/exper5.jpg',
+            'manufacturer_id' => NULL,
+            'manufacturer' => NULL,
+            'price' => '4500.0000',
+            'special' => '4000.0000',
+            'reward' => NULL,
+            'points' => '0',
+            'tax_class_id' => '3',
+            'date_available' => '2025-12-02',
+            'weight' => '0.00000000',
+            'weight_class_id' => '1',
+            'length' => '0.00000000',
+            'width' => '0.00000000',
+            'height' => '0.00000000',
+            'length_class_id' => '1',
+            'subtract' => '1',
+            'rating' => 5.0,
+            'reviews' => '2',
+            'minimum' => '1',
+            'sort_order' => '1',
+            'status' => '1',
+            'date_added' => '2023-04-27 15:25:37',
+            'date_modified' => '2025-12-02 13:45:20',
+            'viewed' => '18039',
+          ),
+          14673 => 
+          array (
+            'product_id' => '14673',
+            'name' => 'CeraVe AM Facial Moisturizing Lotion SPF50 52ml',
+            'description' => '&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Product Details&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;CeraVe AM Facial Moisturizing Lotion SPF50 is a daily lightweight facial moisturizer, with SPF 50+ UVB/UVA protection, hyaluronic acid and 3 essential ceramides, helping to protect the skin’s natural barrier and leave skin feeling soothed and hydrated for up to 24 hours.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;For Normal to Dry Skin.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Features and Benefits&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Developed with dermatologists.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Daily lightweight facial moisturizer with SPF 50+ UVB/UVA protection, hyaluronic acid and 3 essential ceramides​.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Hydrates for up to 24 hours &amp;amp; provides broad spectrum UV protection.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Fast-absorbing, non-greasy, leaves no white residue.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Non-comedogenic.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Suitable for all skin types.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;How to Use&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Cleanse skin and pat dry.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Unlock pump by twisting left and press several times to dispense.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Apply liberally to face and neck 15 minutes before sun exposure.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Reapply every 2 hours, especially after swimming or sweating.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Avoid contact with eyes; rinse thoroughly if contact occurs.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Store in a cool, dry place away from direct sunlight.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Ingredients&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Ceramide NP, AP, EOP – Skin-identical lipids for barrier repair&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Niacinamide – Anti-inflammatory and brightening agent&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Sodium Hyaluronate – Hydrating humectant&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Zinc Oxide, Homosalate, Octisalate, Octocrylene – UV filters for sun protection&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;- Glycerin, Dimethicone, Cholesterol, Phytosphingosine – Moisturizers and skin conditioners&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;(Free from parabens, fragrance, and harsh alcohols)&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;',
+            'meta_title' => 'CeraVe AM Facial Moisturizing Lotion SPF50 52ml - Portal Pharmacy',
+            'meta_description' => 'Designed for normal to dry skin, it offers broad-spectrum UVA/UVB protection, strengthens the skin barrier, and layers seamlessly under makeup. Shop now from Portal Pharmacy.',
+            'meta_keyword' => 'CeraVe SPF50 moisturizer Kenya, AM facial sunscreen lotion, niacinamide face cream, ceramide-rich sunblock, hyaluronic acid day cream, broad-spectrum SPF50 face lotion, buy online in Kenya from Portal Pharmacy, we deliver countrywide, best prices',
+            'tag' => '3337875814652',
+            'model' => 'CERAVE AM FACIAL MOIST SPF50+',
+            'sku' => '',
+            'upc' => '',
+            'ean' => '',
+            'jan' => '',
+            'isbn' => '',
+            'mpn' => '',
+            'location' => '',
+            'quantity' => '10',
+            'stock_status' => 'Sold Out',
+            'image' => 'catalog/hig16.jpg',
+            'manufacturer_id' => NULL,
+            'manufacturer' => NULL,
+            'price' => '2800.0000',
+            'special' => NULL,
+            'reward' => NULL,
+            'points' => '0',
+            'tax_class_id' => '1',
+            'date_available' => '2025-12-02',
+            'weight' => '0.00000000',
+            'weight_class_id' => '1',
+            'length' => '0.00000000',
+            'width' => '0.00000000',
+            'height' => '0.00000000',
+            'length_class_id' => '1',
+            'subtract' => '1',
+            'rating' => 0.0,
+            'reviews' => 0,
+            'minimum' => '1',
+            'sort_order' => '1',
+            'status' => '1',
+            'date_added' => '2023-05-16 18:51:17',
+            'date_modified' => '2025-12-02 13:40:30',
+            'viewed' => '7392',
+          ),
+          15426 => 
+          array (
+            'product_id' => '15426',
+            'name' => 'The Ordinary Glycolic Acid 7% Exfoliating Toner 100ml',
+            'description' => '&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;u&gt;&lt;b&gt;Product Details&lt;/b&gt;&lt;/u&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot; style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;A daily glycolic acid toner that smooths skin texture, evens tone, and enhances luminosity.&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Glycolic Acid 7% Exfoliating Toner is a water-based, exfoliating toner formulated with 7% glycolic acid, a proven alpha-hydroxy acid (AHA) that effectively exfoliates the skin. It helps to remove dead skin cells, revealing a smoother, more even texture. Regular use of this glycolic acid toner promotes the appearance of more luminous and radiant skin while reducing the visibility of fine lines, wrinkles, and other signs of aging.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Features and Benefits&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Gently exfoliates the skin to improve texture and radiance.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Helps fade dark spots and uneven skin tone.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Promotes cell turnover for a smoother complexion.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Contains soothing botanical extracts to reduce irritation.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Suitable for most skin types except sensitive skin.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;How to Use&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Face/Neck Application:&lt;/b&gt; Apply once daily, ideally in the evening. Apply to the face and neck using a cotton pad or ﬁngers.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Scalp Application:&lt;/b&gt; Apply to dry scalp, three times a week. Tilt your head back and use the nozzle to gently dispense product from the front to the back of the head in a sweeping motion. Massage well.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Do not rinse oﬀ.&lt;/b&gt; Do not use on sensitive, peeling, or compromised skin. Avoid the eye contour and contact with eyes.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Contact of the product with the skin must be of limited frequency or duration.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;If eye or skin irritation occurs, rinse thoroughly, cease use, and consult a physician. Use only as directed on unbroken skin. Patch testing prior to use is advised. Keep out of reach of children.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Sunburn Alert:&lt;/b&gt; This product contains an alpha hydroxy acid (AHA) that may increase your skin’s sensitivity to the sun and particularly the possibility of sunburn. Use a sunscreen, wear protective clothing, and limit sun exposure while using this product and for a week afterwards.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Product Safety and Guidelines&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Apply a small amount of the product onto a clean area of skin on the upper forearm.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Keep the area dry.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;If the product has a specified duration of use, rinse off after this time has elapsed. Otherwise rinse off after 24 hours.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;If any redness, burning, itching, blistering or irritation is observed at any time throughout the test, do not use the product.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Ingredients&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Glycolic Acid (7%) – Alpha hydroxy acid that exfoliates and brightens skin.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;font-size: 14px; font-family: Verdana;&quot;&gt;Aloe Vera Leaf Water – Soothes and hydrates the skin.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Ginseng Root Extract – Improves skin radiance and vitality.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Tasmanian Pepperberry Extract – Reduces redness and irritation from acid use.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Aqua (Water) – Serves as the hydrating base for the toner.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;',
+            'meta_title' => 'The Ordinary Glycolic Acid 7% Exfoliating Toner 100ml - Portal Pharmacy',
+            'meta_description' => 'Exfoliate and brighten your skin with The Ordinary Glycolic Acid 7% Exfoliating Toner 100ml, designed to smooth texture and fade dark spots. Shop now from Portal Pharmacy.',
+            'meta_keyword' => 'The Ordinary Glycolic Acid 7% Exfoliating Toner 100ml, glycolic acid toner, skin brightening toner, exfoliating facial toner, dark spot remover toner, alpha hydroxy acid skincare, radiance boosting toner, evening skin tone toner, smooth skin exfoliant, ge',
+            'tag' => '769915233339, korean skincare, black november',
+            'model' => 'THE ORDINARY GLYCOLIC 7% 100ML',
+            'sku' => '',
+            'upc' => '',
+            'ean' => '',
+            'jan' => '',
+            'isbn' => '',
+            'mpn' => '',
+            'location' => '',
+            'quantity' => '10',
+            'stock_status' => 'Sold Out',
+            'image' => 'catalog/2022/ordinary-glycolic-7.jpg',
+            'manufacturer_id' => NULL,
+            'manufacturer' => NULL,
+            'price' => '3150.0000',
+            'special' => NULL,
+            'reward' => NULL,
+            'points' => '0',
+            'tax_class_id' => '1',
+            'date_available' => '2025-12-02',
+            'weight' => '0.00000000',
+            'weight_class_id' => '1',
+            'length' => '0.00000000',
+            'width' => '0.00000000',
+            'height' => '0.00000000',
+            'length_class_id' => '1',
+            'subtract' => '1',
+            'rating' => 5.0,
+            'reviews' => '1',
+            'minimum' => '1',
+            'sort_order' => '1',
+            'status' => '1',
+            'date_added' => '2024-05-04 18:36:47',
+            'date_modified' => '2025-12-02 13:45:05',
+            'viewed' => '6962',
+          ),
+          14491 => 
+          array (
+            'product_id' => '14491',
+            'name' => 'Mielle Rosemary Mint Conditioner',
+            'description' => '&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Product Details&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Our Rosemary Mint Strengthening Conditioner provides the perfect balance of strength and moisture to improve the overall condition of the hair and scalp. Instantly softens and detangles for increased manageability. Supports longer, healthier hair.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Features and Benefits&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;From the #1 Selling Scalp &amp;amp; Hair Strengthening Oil.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Provides the Perfect Balance of Strength and Moisture.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Infused with Biotin and Delivers Amazing Shine.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Instantly Softens and Detangles.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Supports Longer, Healthier Hair.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;NO: Parabens, Sulfates, Paraffins, Mineral Oil, DEA, Animal Testing.&lt;/span&gt;&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;How to Use&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;After shampooing with Rosemary Mint Shampoo, apply Rosemary Mint Strengthening Conditioner to damp hair. Gently detangle with wide tooth comb from ends to root for even distribution. Leave on hair for 5 - 10 minutes. Rinse thoroughly. Follow with Rosemary Mint Strengthening Leave-In Conditioner.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: Verdana; font-size: 16px;&quot;&gt;&lt;b&gt;&lt;u&gt;Key Ingredients&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;font face=&quot;Verdana&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Water, Cetearyl Alcohol, Polyquaternium-7, Caprylic/Capric Triglyceride, Behentrimonium Chloride, C12-15 Alkyl Benzoate, Fragrance (Parfum), Persea Gratissima (Avocado) Oil, PPG-3 Myristyl Ether, Biotin, Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil, Rosmarinus Officinalis (Rosemary) Leaf Oil, Mentha Piperita (Peppermint) Oil, Olea Europaea (Olive) Fruit Oil, Panthenol, Behentrimonium Methosulfate, Diheptyl Succinate Capryloyl Glycerin/Sebacic Acid Copolymer, Cetyl Alcohol, C10-40 Isoalkylamidopropylethyldimonium Ethosulfate, Phenoxyethanol, Benzoic Acid, Ethylhexylglycerin, Glycereth-2 Cocoate, Disodium EDTA, Tocopherol&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;',
+            'meta_title' => 'Mielle Rosemary Mint Conditioner - Portal Pharmacy',
+            'meta_description' => 'Rosemary Mint Strengthening Conditioner provides the perfect balance of strength and moisture to improve the overall condition of the hair and scalp. Instantly softens and detangles for increased manageability. Shop now from Portal Pharmacy.',
+            'meta_keyword' => 'rosemary mint conditioner, strengthening conditioner, biotin conditioner, hair growth conditioner, scalp care conditioner, moisturizing conditioner, sulfate-free conditioner, natural hair conditioner, curly hair conditioner, dry hair conditioner, lightwei',
+            'tag' => '850035582251, black november',
+            'model' => 'MIELLE ROSEMARY COND 12OZ',
+            'sku' => '',
+            'upc' => '',
+            'ean' => '',
+            'jan' => '',
+            'isbn' => '',
+            'mpn' => '',
+            'location' => '',
+            'quantity' => '4',
+            'stock_status' => 'Sold Out',
+            'image' => 'catalog/July Images/rosemarymintconditioner.jpeg',
+            'manufacturer_id' => NULL,
+            'manufacturer' => NULL,
+            'price' => '4500.0000',
+            'special' => NULL,
+            'reward' => NULL,
+            'points' => '0',
+            'tax_class_id' => '1',
+            'date_available' => '2025-12-02',
+            'weight' => '0.00000000',
+            'weight_class_id' => '1',
+            'length' => '0.00000000',
+            'width' => '0.00000000',
+            'height' => '0.00000000',
+            'length_class_id' => '1',
+            'subtract' => '1',
+            'rating' => 0.0,
+            'reviews' => 0,
+            'minimum' => '1',
+            'sort_order' => '1',
+            'status' => '1',
+            'date_added' => '2023-02-25 19:34:59',
+            'date_modified' => '2025-12-02 13:50:59',
+            'viewed' => '5843',
+          ),
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

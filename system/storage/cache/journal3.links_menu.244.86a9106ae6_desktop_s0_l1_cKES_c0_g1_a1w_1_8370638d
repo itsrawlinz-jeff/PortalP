@@ -1,0 +1,245 @@
+<?php $val = array (
+  'css' => 'div.links-menu-244 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-244 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-244 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-244 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-244 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-244 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-244 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-244 .menu-item
+a{padding:7px}div.links-menu-244 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-244 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-244 .module-title::before{display:none}.phone footer  div.links-menu-244 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef12c6de52',
+    'module_id' => 244,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-244',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Intimate Wash',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10097',
+          'href' => 'http://localhost/datapp/intimate-wash',
+          'name' => 'Intimate Wash',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Pads',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10096',
+          'href' => 'http://localhost/datapp/pads',
+          'name' => 'Pads',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Panty Liners',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10098',
+          'href' => 'http://localhost/datapp/panty-liners',
+          'name' => 'Panty Liners',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Shaving & Grooming',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100144',
+          'href' => 'http://localhost/datapp/shaving-grooming',
+          'name' => 'Shaving &amp;grooming',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Tampons',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10095',
+          'href' => 'http://localhost/datapp/tampons',
+          'name' => 'Tampons',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Treatments',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10',
+          'href' => 'http://localhost/datapp/medicine-treatment',
+          'name' => 'Medicine &amp;treatment',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Vaginal Creams',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10099',
+          'href' => 'http://localhost/datapp/vaginal-creams--moisturizers',
+          'name' => 'Vaginal Creams &amp; Moisturizers',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

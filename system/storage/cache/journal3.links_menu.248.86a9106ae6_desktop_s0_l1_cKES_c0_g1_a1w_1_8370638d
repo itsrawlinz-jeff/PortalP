@@ -1,0 +1,338 @@
+<?php $val = array (
+  'css' => 'div.links-menu-248 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-248 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-248 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-248 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-248 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-248 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-248 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-248 .menu-item
+a{padding:7px}div.links-menu-248 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-248 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-248 .module-title::before{display:none}.phone footer  div.links-menu-248 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef12a7d2d0',
+    'module_id' => 248,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-248',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Pixi',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100244',
+          'href' => 'http://localhost/datapp/pixi',
+          'name' => 'Pixi',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Sebamed',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10018',
+          'href' => 'http://localhost/datapp/sebamed',
+          'name' => 'Sebamed',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Simple',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10019',
+          'href' => 'http://localhost/datapp/simple',
+          'name' => 'Simple',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Scholl',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10080',
+          'href' => 'http://localhost/datapp/scholl',
+          'name' => 'Scholl',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Shea Moisture',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10037',
+          'href' => 'http://localhost/datapp/shea-moisture',
+          'name' => 'Shea Moisture',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Topicals',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100285',
+          'href' => 'http://localhost/datapp/topicals-for-skin',
+          'name' => 'Topicals',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Uncover',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100262',
+          'href' => 'http://localhost/datapp/uncover',
+          'name' => 'Uncover',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Vaseline',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10041',
+          'href' => 'http://localhost/datapp/vaseline',
+          'name' => 'Vaseline',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Vichy',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100199',
+          'href' => 'http://localhost/datapp/vichy',
+          'name' => 'Vichy',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      10 => 
+      array (
+        'title' => 'Victoria\'s Secret',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100237',
+          'href' => 'http://localhost/datapp/victoria-secret',
+          'name' => 'Victoria Secret',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-10',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

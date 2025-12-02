@@ -1,0 +1,338 @@
+<?php $val = array (
+  'css' => 'div.links-menu-259 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-259 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-259 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-259 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-259 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-259 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-259 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-259 .menu-item
+a{padding:7px}div.links-menu-259 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-259 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-259 .module-title::before{display:none}.phone footer  div.links-menu-259 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef1321dce5',
+    'module_id' => 259,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-259',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Animal Parade',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10057',
+          'href' => 'http://localhost/datapp/animal-parade',
+          'name' => 'Animal Parade',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Berocca',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10055',
+          'href' => 'http://localhost/datapp/berocca',
+          'name' => 'Berocca',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Calcium',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100177',
+          'href' => 'http://localhost/datapp/calcium-supplements',
+          'name' => 'Calcium Supplements',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Centrum',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10052',
+          'href' => 'http://localhost/datapp/centrum',
+          'name' => 'Centrum',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Collagen Supplements',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '10052',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Collagen%20Supplements',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Cranberry Supplements',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '10045',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Cranberry',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Digestive Enzymes',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '100188',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Digestive%20Enzymes',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Eye Supplements',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '10053',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Eye%20Supplements',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Fertility Supplements',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '10058',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Fertility%20Supplements',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      10 => 
+      array (
+        'title' => 'Immune Boosters',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '100184',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Immune%C2%A0Boost',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-10',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

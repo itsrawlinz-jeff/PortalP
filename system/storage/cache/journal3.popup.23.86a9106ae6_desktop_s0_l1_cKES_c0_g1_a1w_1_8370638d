@@ -1,0 +1,130 @@
+<?php $val = array (
+  'css' => '.module-popup-23 .popup-inner-body{max-height:calc(100vh - 45px * 2)}.module-popup-23 .popup-container{max-width:calc(100% - 20px * 2);width:600px}.module-popup-23 .popup-bg{background:rgba(0, 0, 0, 0.75)}.module-popup-23 .popup-body, .module-popup-23
+.popup{background:rgba(255, 255, 255, 1)}.module-popup-23 .popup-content, .module-popup-23 .popup .site-wrapper{padding:20px}.module-popup-23 .popup-body{border-radius:3px;box-shadow:0 5px 60px -10px rgba(0, 0, 0, 0.3)}.module-popup-23 .popup-container .popup-close::before{content:\'\\e5cd\' !important;font-family:icomoon !important}.module-popup-23 .popup-close{width:30px;height:30px;margin-right:-12px;margin-top:12px}.module-popup-23 .popup-container>.btn{background:rgba(248, 86, 57, 1);padding:10px;border-radius:50px !important;min-width:25px;min-height:25px}.module-popup-23 .popup-container>.btn:hover{background:rgba(85, 151, 26, 1) !important}.module-popup-23 .popup-container>.btn.btn.disabled::after{font-size:20px}.module-popup-23 .popup-header{font-family:\'Overpass\';font-weight:700;font-size:22px;color:rgba(61, 77, 47, 1);text-align:left;padding:0px;margin-bottom:15px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}.module-popup-23 .popup-header::after{content:\'\';display:block;position:relative;margin-top:7px;left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}.module-popup-23 .popup-header.page-title>span::after{content:\'\';display:block;position:relative;margin-top:7px;left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}.module-popup-23 .popup-header::after, .module-popup-23 .popup-header.page-title>span::after{width:50px;height:3px;background:rgba(248, 86, 57, 1)}.module-popup-23 .popup-footer{background:rgba(245, 245, 245, 1);border-width:0;border-top-width:1px;border-style:solid;border-color:rgba(241, 254, 223, 1);padding:10px}.module-popup-23 .popup-dont-show{padding:3px;padding-right:5px;padding-left:5px;position:absolute;left:5px;right:auto;top:50%;transform:translateY(-50%)}.module-popup-23 .btn-popup-1.btn{background:rgba(255, 0, 0, 1)}.module-popup-23 .btn-popup-1.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-popup-23 .btn-popup-1.btn.btn.disabled::after{font-size:20px}.module-popup-23 .btn-popup-1::after{content:\'\\ea9d\' !important;font-family:icomoon !important;margin-left:5px}.module-popup-23 .btn-popup-2.btn{background:rgba(255, 0, 0, 1)}.module-popup-23 .btn-popup-2.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-popup-23 .btn-popup-2.btn.btn.disabled::after{font-size:20px}@media (max-width: 470px){.module-popup-23 .popup-dont-show{position:relative;left:auto;right:auto;top:auto;transform:translateY(0)}}.module-popup-23 .grid-row-1::before{display:block;left:0;width:100vw}.module-popup-23 .grid-row-1 .grid-col-1{width:100%}.module-popup-23 .grid-row-1 .grid-col-1 .grid-item{height:auto}.module-popup-23 .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '2025-06-17 14:05:04',
+      'to' => '2026-06-17 14:05:04',
+      'between' => true,
+    ),
+    'showAfter' => '3000',
+    'hideAfter' => '',
+    'title' => '',
+    'cookie' => '88c34d39',
+    'closeButton' => true,
+    'footer' => true,
+    'headerText' => '',
+    'contentType' => 'grid',
+    'imageDimensions' => 
+    array (
+      'width' => NULL,
+      'height' => NULL,
+      'resize' => 'crop',
+    ),
+    'text' => '',
+    'doNotShowAgain' => true,
+    'doNotShowAgainChecked' => true,
+    'doNotShowAgainText' => 'Don\'t show again.',
+    'button1' => true,
+    'button1Text' => 'Shop Now',
+    'button1Link' => 
+    array (
+      'type' => 'page',
+      'id' => '100266',
+      'href' => 'http://localhost/datapp/index.php?route=product/special',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'button2' => false,
+    'button2Text' => 'No',
+    'button2Link' => 
+    array (
+      'type' => 'custom',
+      'id' => '',
+      'href' => 'https://www.journal-theme.com/',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+        'target' => 'target="_blank"',
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'status' => false,
+    'id' => 'popup-692ef11f08283',
+    'module_id' => 23,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-popup',
+      2 => 'module-popup-23',
+      'popup-iframe' => false,
+    ),
+    'grid_classes' => 
+    array (
+      0 => 'grid-rows',
+    ),
+    'ajax' => false,
+    'options' => 
+    array (
+      'showAfter' => '3000',
+      'hideAfter' => '',
+      'cookie' => '88c34d39',
+      'doNotShowAgain' => true,
+      'doNotShowAgainChecked' => true,
+    ),
+    'rows' => 
+    array (
+      1 => 
+      array (
+        'classes' => 
+        array (
+          0 => 'grid-row',
+          1 => 'grid-row-1',
+        ),
+        'columns' => 
+        array (
+          1 => 
+          array (
+            'name' => 'New Column',
+            'classes' => 
+            array (
+              0 => 'grid-col',
+              1 => 'grid-col-1',
+            ),
+            'items' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-item',
+                  1 => 'grid-item-1',
+                ),
+                'item' => 
+                array (
+                  'id' => '158',
+                  'name' => 'Deals Banner',
+                  'type' => 'banners',
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    ),
+  ),
+);

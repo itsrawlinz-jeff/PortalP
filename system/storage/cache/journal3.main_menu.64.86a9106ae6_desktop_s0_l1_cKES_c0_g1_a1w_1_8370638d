@@ -1,0 +1,176 @@
+<?php $val = array (
+  'css' => 'div.main-menu.main-menu-64 > .j-menu .menu-item.main-menu-item-1>a::before{content:\'\\eb97\' !important;font-family:icomoon !important;font-size:20px;margin-right:7px}div.main-menu.main-menu-64 > .j-menu li.main-menu-item-1>a{background:rgba(85, 151, 26, 1)}.desktop-main-menu-wrapper .main-menu-64 .mega-custom.main-menu-item-1 .mega-menu-content{width:500px;position:relative;left:0;transform:none}.desktop-main-menu-wrapper .main-menu-64 .mega-custom.main-menu-item-1>.dropdown-menu::before{left:0;transform:none}.desktop-main-menu-wrapper .main-menu-64 > .j-menu li.main-menu-item-1:not(.mega-fullwidth)>.dropdown-menu::before{display:block;margin-top:-10px}.desktop-main-menu-wrapper .main-menu-64 > .j-menu li.main-menu-item-1.multi-level .dropdown-menu ul li .dropdown-menu{left:100%}.main-menu-64 .mega-menu.main-menu-item-2 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-64 .main-menu-item-2.multi-level .dropdown-menu{left:100%}.main-menu-64 .mega-menu.main-menu-item-3 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-64 .main-menu-item-3.multi-level .dropdown-menu{left:100%}.main-menu-64 .mega-menu.main-menu-item-4 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-64 .main-menu-item-4.multi-level .dropdown-menu{left:100%}div.main-menu.main-menu-64 > .j-menu .menu-item.main-menu-item-5>a::before{content:\'\\ead9\' !important;font-family:icomoon !important;margin-right:5px}.desktop-main-menu-wrapper .main-menu-64 .mega-custom.main-menu-item-5 .mega-menu-content{width:500px;position:relative;left:0;transform:none}.desktop-main-menu-wrapper .main-menu-64 .mega-custom.main-menu-item-5>.dropdown-menu::before{left:0;transform:none}.desktop-main-menu-wrapper .main-menu-64 > .j-menu li.main-menu-item-5:not(.mega-fullwidth)>.dropdown-menu::before{display:block;margin-top:-10px}.desktop-main-menu-wrapper .main-menu-64 > .j-menu li.main-menu-item-5.multi-level .dropdown-menu ul li .dropdown-menu{left:100%}.main-menu-64 .main-menu-item-6>a::before{content:\'\\e98a\' !important;font-family:icomoon !important;color:rgba(85, 151, 26, 1);margin-right:5px}.main-menu-64 .mega-menu.main-menu-item-6 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-64 .main-menu-item-6.multi-level .dropdown-menu{left:100%}.main-menu-64 .main-menu-item-7>a::before{content:\'\\e91c\' !important;font-family:icomoon !important;color:rgba(85, 151, 26, 1);margin-right:5px}.main-menu-64 .mega-menu.main-menu-item-7 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-64 .main-menu-item-7.multi-level .dropdown-menu{left:100%}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'status' => true,
+    'id' => 'main-menu-2',
+    'module_id' => 64,
+    'classes' => 
+    array (
+      0 => 'main-menu',
+      1 => 'main-menu-64',
+      'accordion-menu' => false,
+    ),
+    'display' => 'dropdown',
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => '0740 637700',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '59',
+          'href' => 'tel:+254740637700',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => '',
+        'mobileOpen' => false,
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'main-menu-item',
+          2 => 'main-menu-item-1',
+          'multi-level' => true,
+          'dropdown' => true,
+          'drop-menu' => 
+          array (
+            0 => false,
+            1 => false,
+          ),
+          'icon-only' => false,
+          'menu-fullwidth' => false,
+          'mega-fullwidth' => false,
+          'mega-custom' => false,
+        ),
+        'items' => 
+        array (
+        ),
+        'isOpen' => false,
+      ),
+      5 => 
+      array (
+        'title' => 'ACCOUNT',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'page',
+          'id' => '',
+          'href' => 'http://localhost/datapp/index.php?route=account/account',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'multilevel',
+        'mobileOpen' => false,
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'main-menu-item',
+          2 => 'main-menu-item-5',
+          'multi-level' => true,
+          'dropdown' => true,
+          'drop-menu' => 
+          array (
+            0 => false,
+            1 => true,
+          ),
+          'icon-only' => false,
+          'menu-fullwidth' => false,
+          'mega-fullwidth' => false,
+          'mega-custom' => false,
+        ),
+        'items' => 
+        array (
+          6 => 
+          array (
+            'title' => 'Sign in',
+            'link' => 
+            array (
+              'type' => 'login_popup',
+              'id' => '',
+              'href' => 'javascript:open_login_popup()',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'type' => 'multilevel',
+            'position' => 'left',
+            'classes' => 
+            array (
+              0 => 'menu-item',
+              1 => 'main-menu-item-6',
+              'dropdown' => false,
+              'icon-only' => NULL,
+              'menu-fullwidth' => false,
+              'mega-fullwidth' => false,
+              'mega-custom' => false,
+              'drop-menu' => true,
+            ),
+            'items' => 
+            array (
+            ),
+            'isOpen' => false,
+          ),
+          7 => 
+          array (
+            'title' => 'Register',
+            'link' => 
+            array (
+              'type' => 'register_popup',
+              'id' => '',
+              'href' => 'javascript:open_register_popup()',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'type' => 'multilevel',
+            'position' => 'left',
+            'classes' => 
+            array (
+              0 => 'menu-item',
+              1 => 'main-menu-item-7',
+              'dropdown' => false,
+              'icon-only' => NULL,
+              'menu-fullwidth' => false,
+              'mega-fullwidth' => false,
+              'mega-custom' => false,
+              'drop-menu' => true,
+            ),
+            'items' => 
+            array (
+            ),
+            'isOpen' => false,
+          ),
+        ),
+        'isOpen' => false,
+      ),
+    ),
+  ),
+);

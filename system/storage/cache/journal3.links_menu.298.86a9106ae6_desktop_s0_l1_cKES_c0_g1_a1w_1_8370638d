@@ -1,0 +1,69 @@
+<?php $val = array (
+  'css' => 'div.links-menu-298 .title.module-title{font-family:\'Overpass\';font-weight:700;font-size:15px;text-transform:uppercase;margin-bottom:15px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-298 .title.module-title::after{content:\'\';display:block;position:relative;margin-top:7px;left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-298 .title.module-title.page-title>span::after{content:\'\';display:block;position:relative;margin-top:7px;left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-298 .title.module-title::after, div.links-menu-298 .title.module-title.page-title>span::after{width:50px;height:3px;background:rgba(248, 86, 57, 1)}div.links-menu-298 .module-body{padding-top:7px;display:flex;flex-direction:row;justify-content:flex-end;;-webkit-overflow-scrolling:touch}div.links-menu-298 .menu-item{border-width:0 0 0 1px;flex-grow:0}div.links-menu-298 .menu-item a .links-text{white-space:nowrap;font-size:14px;color:rgba(241, 254, 223, 1)}.phone footer  div.links-menu-298 .module-title::before{display:none}.phone footer  div.links-menu-298 .module-title+.module-body>li{display:flex}@media (max-width: 760px){div.links-menu-298 .menu-item{flex-grow:0}div.links-menu-298 .module-body{justify-content:center}}div.links-menu-298 .links-menu-item-1 a .links-text{font-size:11px;color:rgba(187, 198, 221, 1)}div.links-menu-298 .links-menu-item-1:hover a .links-text{font-size:11px;color:rgba(255, 255, 255, 1)}',
+  'fonts' => 
+  array (
+    'fonts' => 
+    array (
+      'Overpass' => 
+      array (
+        700 => '700',
+      ),
+    ),
+    'subsets' => 
+    array (
+      'latin-ext' => 'latin-ext',
+    ),
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef14a9832b',
+    'module_id' => 298,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-298',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Designed by Tazamali',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '',
+          'href' => 'https://tazamali.com',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

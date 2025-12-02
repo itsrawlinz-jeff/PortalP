@@ -1,0 +1,3431 @@
+<?php $val = array (
+  'category_id' => '6',
+  'parent_id' => '0',
+  'title' => 'Skin Care Products',
+  'items' => 
+  array (
+    10068 => 
+    array (
+      'category_id' => '10068',
+      'parent_id' => '6',
+      'title' => 'Accessories',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10068',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/accessories',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100193 => 
+    array (
+      'category_id' => '100193',
+      'parent_id' => '6',
+      'title' => 'Acne Skin Care',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100193',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/acne-skin-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100220 => 
+    array (
+      'category_id' => '100220',
+      'parent_id' => '6',
+      'title' => 'Acnes',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100220',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/acnes',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100292 => 
+    array (
+      'category_id' => '100292',
+      'parent_id' => '6',
+      'title' => 'Advanced Clinicals',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100292',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/index.php?route=product/category&amp;path=6_100292',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100279 => 
+    array (
+      'category_id' => '100279',
+      'parent_id' => '6',
+      'title' => 'Anua',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100279',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/anua-skincare',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10034 => 
+    array (
+      'category_id' => '10034',
+      'parent_id' => '6',
+      'title' => 'Aquaphor',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10034',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/aquaphor',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    1007 => 
+    array (
+      'category_id' => '1007',
+      'parent_id' => '6',
+      'title' => 'Aveeno',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c1007',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/aveeno',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10036 => 
+    array (
+      'category_id' => '10036',
+      'parent_id' => '6',
+      'title' => 'Avene',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10036',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/avene',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10059 => 
+    array (
+      'category_id' => '10059',
+      'parent_id' => '6',
+      'title' => 'Avent',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10059',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/avent-skin-care-products',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10039 => 
+    array (
+      'category_id' => '10039',
+      'parent_id' => '6',
+      'title' => 'Bath &amp; Bodyworks',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10039',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/bath-and-body-works',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100221 => 
+    array (
+      'category_id' => '100221',
+      'parent_id' => '6',
+      'title' => 'Beauty Formula',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100221',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/beauty-formula',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100265 => 
+    array (
+      'category_id' => '100265',
+      'parent_id' => '6',
+      'title' => 'Beauty Of Joseon',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100265',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/beauty-of-joseon',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100280 => 
+    array (
+      'category_id' => '100280',
+      'parent_id' => '6',
+      'title' => 'Beauty Of Joseon',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100280',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/beauty-of-joseon-',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10043 => 
+    array (
+      'category_id' => '10043',
+      'parent_id' => '6',
+      'title' => 'Bennets',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10043',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/bennets',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10060 => 
+    array (
+      'category_id' => '10060',
+      'parent_id' => '6',
+      'title' => 'Bepanthen',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10060',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/bepanthen',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100166 => 
+    array (
+      'category_id' => '100166',
+      'parent_id' => '6',
+      'title' => 'Bioderma',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100166',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/bioderma',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100271 => 
+    array (
+      'category_id' => '100271',
+      'parent_id' => '6',
+      'title' => 'Biretix',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100271',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/biretix',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10069 => 
+    array (
+      'category_id' => '10069',
+      'parent_id' => '6',
+      'title' => 'Blistex',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10069',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/blistex',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10042 => 
+    array (
+      'category_id' => '10042',
+      'parent_id' => '6',
+      'title' => 'Body Shop',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10042',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/body-shop',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100198 => 
+    array (
+      'category_id' => '100198',
+      'parent_id' => '6',
+      'title' => 'Cerave',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100198',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/cerave',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10070 => 
+    array (
+      'category_id' => '10070',
+      'parent_id' => '6',
+      'title' => 'Cetaphil',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10070',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/cetaphil',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100169 => 
+    array (
+      'category_id' => '100169',
+      'parent_id' => '6',
+      'title' => 'Children Personal Care',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100169',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/children-personal-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100222 => 
+    array (
+      'category_id' => '100222',
+      'parent_id' => '6',
+      'title' => 'Clean And Clear',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100222',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/clean-and-clear',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100195 => 
+    array (
+      'category_id' => '100195',
+      'parent_id' => '6',
+      'title' => 'Cosrx',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100195',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/cosrx',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    1009 => 
+    array (
+      'category_id' => '1009',
+      'parent_id' => '6',
+      'title' => 'Dove',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c1009',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/dove',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10010 => 
+    array (
+      'category_id' => '10010',
+      'parent_id' => '6',
+      'title' => 'Dr Organic',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10010',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/dr-organic',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10011 => 
+    array (
+      'category_id' => '10011',
+      'parent_id' => '6',
+      'title' => 'E 45',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10011',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/e-45',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100294 => 
+    array (
+      'category_id' => '100294',
+      'parent_id' => '6',
+      'title' => 'Eos',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100294',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/index.php?route=product/category&amp;path=6_100294',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100203 => 
+    array (
+      'category_id' => '100203',
+      'parent_id' => '6',
+      'title' => 'Epimax',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100203',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/epimax',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10035 => 
+    array (
+      'category_id' => '10035',
+      'parent_id' => '6',
+      'title' => 'Eucerin',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10035',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/eucerin',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10072 => 
+    array (
+      'category_id' => '10072',
+      'parent_id' => '6',
+      'title' => 'Forever',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10072',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/forever',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10012 => 
+    array (
+      'category_id' => '10012',
+      'parent_id' => '6',
+      'title' => 'Garnier',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10012',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/garnier',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100197 => 
+    array (
+      'category_id' => '100197',
+      'parent_id' => '6',
+      'title' => 'Gnld Skincare',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100197',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/gnld-skin-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100270 => 
+    array (
+      'category_id' => '100270',
+      'parent_id' => '6',
+      'title' => 'Heliocare',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100270',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/heliocare',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100264 => 
+    array (
+      'category_id' => '100264',
+      'parent_id' => '6',
+      'title' => 'Isntree',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100264',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/isntree',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10062 => 
+    array (
+      'category_id' => '10062',
+      'parent_id' => '6',
+      'title' => 'Johnson\'s',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10062',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/johnsons',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100266 => 
+    array (
+      'category_id' => '100266',
+      'parent_id' => '6',
+      'title' => 'Korean Skin Products',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100266',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/korean-skin-products',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100201 => 
+    array (
+      'category_id' => '100201',
+      'parent_id' => '6',
+      'title' => 'La Roche-posay',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100201',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/la-roche-posay',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100223 => 
+    array (
+      'category_id' => '100223',
+      'parent_id' => '6',
+      'title' => 'Lip Care',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100223',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/lip-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10014 => 
+    array (
+      'category_id' => '10014',
+      'parent_id' => '6',
+      'title' => 'Loreal',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10014',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/loreal-skin',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100281 => 
+    array (
+      'category_id' => '100281',
+      'parent_id' => '6',
+      'title' => 'Medicube',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100281',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/medicube',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10074 => 
+    array (
+      'category_id' => '10074',
+      'parent_id' => '6',
+      'title' => 'MIELLE',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10074',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/mielle-hair',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100267 => 
+    array (
+      'category_id' => '100267',
+      'parent_id' => '6',
+      'title' => 'Naturium',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100267',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/naturium',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10015 => 
+    array (
+      'category_id' => '10015',
+      'parent_id' => '6',
+      'title' => 'Neutrogena',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10015',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/neutrogena',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10016 => 
+    array (
+      'category_id' => '10016',
+      'parent_id' => '6',
+      'title' => 'Nivea',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10016',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/nivea-',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100269 => 
+    array (
+      'category_id' => '100269',
+      'parent_id' => '6',
+      'title' => 'Oatveen',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100269',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/oatveen',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10078 => 
+    array (
+      'category_id' => '10078',
+      'parent_id' => '6',
+      'title' => 'Oilatum',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10078',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/oilatum',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10017 => 
+    array (
+      'category_id' => '10017',
+      'parent_id' => '6',
+      'title' => 'Olay',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10017',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/olay',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10075 => 
+    array (
+      'category_id' => '10075',
+      'parent_id' => '6',
+      'title' => 'Others',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10075',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/others',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100275 => 
+    array (
+      'category_id' => '100275',
+      'parent_id' => '6',
+      'title' => 'Oxygen Botanicals',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100275',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/oxygen-botanicals',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10063 => 
+    array (
+      'category_id' => '10063',
+      'parent_id' => '6',
+      'title' => 'Palmer\'s',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10063',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/palmers',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100268 => 
+    array (
+      'category_id' => '100268',
+      'parent_id' => '6',
+      'title' => 'Panoxyl ',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100268',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/panoxyl',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100202 => 
+    array (
+      'category_id' => '100202',
+      'parent_id' => '6',
+      'title' => 'Paulas Choice',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100202',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/paula-s-choice',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100244 => 
+    array (
+      'category_id' => '100244',
+      'parent_id' => '6',
+      'title' => 'Pixi',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100244',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/pixi',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100141 => 
+    array (
+      'category_id' => '100141',
+      'parent_id' => '6',
+      'title' => 'Radox',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100141',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/radox',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100293 => 
+    array (
+      'category_id' => '100293',
+      'parent_id' => '6',
+      'title' => 'Reedle Shot',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100293',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/index.php?route=product/category&amp;path=6_100293',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10080 => 
+    array (
+      'category_id' => '10080',
+      'parent_id' => '6',
+      'title' => 'Scholl',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10080',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/scholl',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10018 => 
+    array (
+      'category_id' => '10018',
+      'parent_id' => '6',
+      'title' => 'Sebamed',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10018',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/sebamed',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10037 => 
+    array (
+      'category_id' => '10037',
+      'parent_id' => '6',
+      'title' => 'Shea Moisture',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10037',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/shea-moisture',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100207 => 
+    array (
+      'category_id' => '100207',
+      'parent_id' => '6',
+      'title' => 'Shea Moisture',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100207',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/shea',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10019 => 
+    array (
+      'category_id' => '10019',
+      'parent_id' => '6',
+      'title' => 'Simple',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10019',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/simple',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100272 => 
+    array (
+      'category_id' => '100272',
+      'parent_id' => '6',
+      'title' => 'Sinoz',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100272',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/sinoz',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10077 => 
+    array (
+      'category_id' => '10077',
+      'parent_id' => '6',
+      'title' => 'St Ives',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10077',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/st-ives',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100219 => 
+    array (
+      'category_id' => '100219',
+      'parent_id' => '6',
+      'title' => 'The Inkey List',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100219',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/the-inkey-list',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100196 => 
+    array (
+      'category_id' => '100196',
+      'parent_id' => '6',
+      'title' => 'The Ordinary',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100196',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/the-ordinary',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100285 => 
+    array (
+      'category_id' => '100285',
+      'parent_id' => '6',
+      'title' => 'Topicals',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100285',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/topicals-for-skin',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100262 => 
+    array (
+      'category_id' => '100262',
+      'parent_id' => '6',
+      'title' => 'Uncover',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100262',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/uncover',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10041 => 
+    array (
+      'category_id' => '10041',
+      'parent_id' => '6',
+      'title' => 'Vaseline',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10041',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/vaseline',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100199 => 
+    array (
+      'category_id' => '100199',
+      'parent_id' => '6',
+      'title' => 'Vichy',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100199',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/vichy',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100237 => 
+    array (
+      'category_id' => '100237',
+      'parent_id' => '6',
+      'title' => 'Victoria Secret',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100237',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/victoria-secret',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10067 => 
+    array (
+      'category_id' => '10067',
+      'parent_id' => '6',
+      'title' => 'Yardley',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10067',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/skin-care-products/yardley',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  'classes' => 
+  array (
+    0 => 'menu-item menu-item-c6',
+    'dropdown' => 
+    array (
+      10068 => 
+      array (
+        'category_id' => '10068',
+        'parent_id' => '6',
+        'title' => 'Accessories',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10068',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/accessories',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100193 => 
+      array (
+        'category_id' => '100193',
+        'parent_id' => '6',
+        'title' => 'Acne Skin Care',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100193',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/acne-skin-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100220 => 
+      array (
+        'category_id' => '100220',
+        'parent_id' => '6',
+        'title' => 'Acnes',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100220',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/acnes',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100292 => 
+      array (
+        'category_id' => '100292',
+        'parent_id' => '6',
+        'title' => 'Advanced Clinicals',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100292',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/index.php?route=product/category&amp;path=6_100292',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100279 => 
+      array (
+        'category_id' => '100279',
+        'parent_id' => '6',
+        'title' => 'Anua',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100279',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/anua-skincare',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10034 => 
+      array (
+        'category_id' => '10034',
+        'parent_id' => '6',
+        'title' => 'Aquaphor',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10034',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/aquaphor',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      1007 => 
+      array (
+        'category_id' => '1007',
+        'parent_id' => '6',
+        'title' => 'Aveeno',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c1007',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/aveeno',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10036 => 
+      array (
+        'category_id' => '10036',
+        'parent_id' => '6',
+        'title' => 'Avene',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10036',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/avene',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10059 => 
+      array (
+        'category_id' => '10059',
+        'parent_id' => '6',
+        'title' => 'Avent',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10059',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/avent-skin-care-products',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10039 => 
+      array (
+        'category_id' => '10039',
+        'parent_id' => '6',
+        'title' => 'Bath &amp; Bodyworks',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10039',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/bath-and-body-works',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100221 => 
+      array (
+        'category_id' => '100221',
+        'parent_id' => '6',
+        'title' => 'Beauty Formula',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100221',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/beauty-formula',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100265 => 
+      array (
+        'category_id' => '100265',
+        'parent_id' => '6',
+        'title' => 'Beauty Of Joseon',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100265',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/beauty-of-joseon',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100280 => 
+      array (
+        'category_id' => '100280',
+        'parent_id' => '6',
+        'title' => 'Beauty Of Joseon',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100280',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/beauty-of-joseon-',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10043 => 
+      array (
+        'category_id' => '10043',
+        'parent_id' => '6',
+        'title' => 'Bennets',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10043',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/bennets',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10060 => 
+      array (
+        'category_id' => '10060',
+        'parent_id' => '6',
+        'title' => 'Bepanthen',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10060',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/bepanthen',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100166 => 
+      array (
+        'category_id' => '100166',
+        'parent_id' => '6',
+        'title' => 'Bioderma',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100166',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/bioderma',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100271 => 
+      array (
+        'category_id' => '100271',
+        'parent_id' => '6',
+        'title' => 'Biretix',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100271',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/biretix',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10069 => 
+      array (
+        'category_id' => '10069',
+        'parent_id' => '6',
+        'title' => 'Blistex',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10069',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/blistex',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10042 => 
+      array (
+        'category_id' => '10042',
+        'parent_id' => '6',
+        'title' => 'Body Shop',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10042',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/body-shop',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100198 => 
+      array (
+        'category_id' => '100198',
+        'parent_id' => '6',
+        'title' => 'Cerave',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100198',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/cerave',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10070 => 
+      array (
+        'category_id' => '10070',
+        'parent_id' => '6',
+        'title' => 'Cetaphil',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10070',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/cetaphil',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100169 => 
+      array (
+        'category_id' => '100169',
+        'parent_id' => '6',
+        'title' => 'Children Personal Care',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100169',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/children-personal-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100222 => 
+      array (
+        'category_id' => '100222',
+        'parent_id' => '6',
+        'title' => 'Clean And Clear',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100222',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/clean-and-clear',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100195 => 
+      array (
+        'category_id' => '100195',
+        'parent_id' => '6',
+        'title' => 'Cosrx',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100195',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/cosrx',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      1009 => 
+      array (
+        'category_id' => '1009',
+        'parent_id' => '6',
+        'title' => 'Dove',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c1009',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/dove',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10010 => 
+      array (
+        'category_id' => '10010',
+        'parent_id' => '6',
+        'title' => 'Dr Organic',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10010',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/dr-organic',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10011 => 
+      array (
+        'category_id' => '10011',
+        'parent_id' => '6',
+        'title' => 'E 45',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10011',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/e-45',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100294 => 
+      array (
+        'category_id' => '100294',
+        'parent_id' => '6',
+        'title' => 'Eos',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100294',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/index.php?route=product/category&amp;path=6_100294',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100203 => 
+      array (
+        'category_id' => '100203',
+        'parent_id' => '6',
+        'title' => 'Epimax',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100203',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/epimax',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10035 => 
+      array (
+        'category_id' => '10035',
+        'parent_id' => '6',
+        'title' => 'Eucerin',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10035',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/eucerin',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10072 => 
+      array (
+        'category_id' => '10072',
+        'parent_id' => '6',
+        'title' => 'Forever',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10072',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/forever',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10012 => 
+      array (
+        'category_id' => '10012',
+        'parent_id' => '6',
+        'title' => 'Garnier',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10012',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/garnier',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100197 => 
+      array (
+        'category_id' => '100197',
+        'parent_id' => '6',
+        'title' => 'Gnld Skincare',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100197',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/gnld-skin-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100270 => 
+      array (
+        'category_id' => '100270',
+        'parent_id' => '6',
+        'title' => 'Heliocare',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100270',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/heliocare',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100264 => 
+      array (
+        'category_id' => '100264',
+        'parent_id' => '6',
+        'title' => 'Isntree',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100264',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/isntree',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10062 => 
+      array (
+        'category_id' => '10062',
+        'parent_id' => '6',
+        'title' => 'Johnson\'s',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10062',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/johnsons',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100266 => 
+      array (
+        'category_id' => '100266',
+        'parent_id' => '6',
+        'title' => 'Korean Skin Products',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100266',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/korean-skin-products',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100201 => 
+      array (
+        'category_id' => '100201',
+        'parent_id' => '6',
+        'title' => 'La Roche-posay',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100201',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/la-roche-posay',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100223 => 
+      array (
+        'category_id' => '100223',
+        'parent_id' => '6',
+        'title' => 'Lip Care',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100223',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/lip-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10014 => 
+      array (
+        'category_id' => '10014',
+        'parent_id' => '6',
+        'title' => 'Loreal',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10014',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/loreal-skin',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100281 => 
+      array (
+        'category_id' => '100281',
+        'parent_id' => '6',
+        'title' => 'Medicube',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100281',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/medicube',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10074 => 
+      array (
+        'category_id' => '10074',
+        'parent_id' => '6',
+        'title' => 'MIELLE',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10074',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/mielle-hair',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100267 => 
+      array (
+        'category_id' => '100267',
+        'parent_id' => '6',
+        'title' => 'Naturium',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100267',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/naturium',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10015 => 
+      array (
+        'category_id' => '10015',
+        'parent_id' => '6',
+        'title' => 'Neutrogena',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10015',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/neutrogena',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10016 => 
+      array (
+        'category_id' => '10016',
+        'parent_id' => '6',
+        'title' => 'Nivea',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10016',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/nivea-',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100269 => 
+      array (
+        'category_id' => '100269',
+        'parent_id' => '6',
+        'title' => 'Oatveen',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100269',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/oatveen',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10078 => 
+      array (
+        'category_id' => '10078',
+        'parent_id' => '6',
+        'title' => 'Oilatum',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10078',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/oilatum',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10017 => 
+      array (
+        'category_id' => '10017',
+        'parent_id' => '6',
+        'title' => 'Olay',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10017',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/olay',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10075 => 
+      array (
+        'category_id' => '10075',
+        'parent_id' => '6',
+        'title' => 'Others',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10075',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/others',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100275 => 
+      array (
+        'category_id' => '100275',
+        'parent_id' => '6',
+        'title' => 'Oxygen Botanicals',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100275',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/oxygen-botanicals',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10063 => 
+      array (
+        'category_id' => '10063',
+        'parent_id' => '6',
+        'title' => 'Palmer\'s',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10063',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/palmers',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100268 => 
+      array (
+        'category_id' => '100268',
+        'parent_id' => '6',
+        'title' => 'Panoxyl ',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100268',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/panoxyl',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100202 => 
+      array (
+        'category_id' => '100202',
+        'parent_id' => '6',
+        'title' => 'Paulas Choice',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100202',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/paula-s-choice',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100244 => 
+      array (
+        'category_id' => '100244',
+        'parent_id' => '6',
+        'title' => 'Pixi',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100244',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/pixi',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100141 => 
+      array (
+        'category_id' => '100141',
+        'parent_id' => '6',
+        'title' => 'Radox',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100141',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/radox',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100293 => 
+      array (
+        'category_id' => '100293',
+        'parent_id' => '6',
+        'title' => 'Reedle Shot',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100293',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/index.php?route=product/category&amp;path=6_100293',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10080 => 
+      array (
+        'category_id' => '10080',
+        'parent_id' => '6',
+        'title' => 'Scholl',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10080',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/scholl',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10018 => 
+      array (
+        'category_id' => '10018',
+        'parent_id' => '6',
+        'title' => 'Sebamed',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10018',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/sebamed',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10037 => 
+      array (
+        'category_id' => '10037',
+        'parent_id' => '6',
+        'title' => 'Shea Moisture',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10037',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/shea-moisture',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100207 => 
+      array (
+        'category_id' => '100207',
+        'parent_id' => '6',
+        'title' => 'Shea Moisture',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100207',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/shea',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10019 => 
+      array (
+        'category_id' => '10019',
+        'parent_id' => '6',
+        'title' => 'Simple',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10019',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/simple',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100272 => 
+      array (
+        'category_id' => '100272',
+        'parent_id' => '6',
+        'title' => 'Sinoz',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100272',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/sinoz',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10077 => 
+      array (
+        'category_id' => '10077',
+        'parent_id' => '6',
+        'title' => 'St Ives',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10077',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/st-ives',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100219 => 
+      array (
+        'category_id' => '100219',
+        'parent_id' => '6',
+        'title' => 'The Inkey List',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100219',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/the-inkey-list',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100196 => 
+      array (
+        'category_id' => '100196',
+        'parent_id' => '6',
+        'title' => 'The Ordinary',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100196',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/the-ordinary',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100285 => 
+      array (
+        'category_id' => '100285',
+        'parent_id' => '6',
+        'title' => 'Topicals',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100285',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/topicals-for-skin',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100262 => 
+      array (
+        'category_id' => '100262',
+        'parent_id' => '6',
+        'title' => 'Uncover',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100262',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/uncover',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10041 => 
+      array (
+        'category_id' => '10041',
+        'parent_id' => '6',
+        'title' => 'Vaseline',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10041',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/vaseline',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100199 => 
+      array (
+        'category_id' => '100199',
+        'parent_id' => '6',
+        'title' => 'Vichy',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100199',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/vichy',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100237 => 
+      array (
+        'category_id' => '100237',
+        'parent_id' => '6',
+        'title' => 'Victoria Secret',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100237',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/victoria-secret',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10067 => 
+      array (
+        'category_id' => '10067',
+        'parent_id' => '6',
+        'title' => 'Yardley',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10067',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/skin-care-products/yardley',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+    ),
+  ),
+  'link' => 
+  array (
+    'href' => 'http://localhost/datapp/skin-care-products',
+    'total' => NULL,
+    'classes' => 
+    array (
+    ),
+  ),
+);

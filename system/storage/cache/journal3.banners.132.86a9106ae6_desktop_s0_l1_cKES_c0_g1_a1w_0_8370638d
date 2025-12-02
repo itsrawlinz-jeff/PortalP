@@ -1,0 +1,149 @@
+<?php $val = array (
+  'css' => '.module-banners-132 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 1 * 0px) / 2 - 0.01px)}.module-banners-132 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 2 - 0.01px)}.one-column #content .module-banners-132 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 1 * 0px) / 2 - 0.01px)}.one-column #content .module-banners-132 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 2 - 0.01px)}.two-column #content .module-banners-132 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 1 * 0px) / 2 - 0.01px)}.two-column #content .module-banners-132 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 2 - 0.01px)}.side-column .module-banners-132 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 1 * 0px) / 2 - 0.01px)}.side-column .module-banners-132 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 2 - 0.01px)}.module-banners-132 a
+img{transform:scale(1)}.module-banners-132 .module-item>a{background:rgba(250, 250, 250, 1)}.module-banners-132 .module-item>a::before{background:rgba(6, 30, 187, 0.2)}.module-banners-132 a::before{opacity:0}.desktop .module-banners-132 a:hover::before{opacity:1}.module-banners-132 .banner-caption{visibility:hidden;opacity:0;display:block;top:auto;left:0;right:auto;bottom:0;transform:translate3d(0, 0, 0)}.desktop .module-banners-132 a:hover .banner-caption{visibility:visible;opacity:1}.module-banners-132 a .banner-caption{width:100%}.module-banners-132 .banner-caption
+span{color:rgba(255, 255, 255, 1);text-align:center;background:rgba(33, 200, 168, 1);padding:12px}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'carousel' => false,
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 2,
+          'spacing' => 0,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 2,
+          'spacing' => 0,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 2,
+          'spacing' => 0,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 2,
+          'spacing' => 0,
+        ),
+      ),
+    ),
+    'imageDimensions' => 
+    array (
+      'width' => 256,
+      'height' => 250,
+      'resize' => 'fill',
+    ),
+    'lazyLoad' => false,
+    'status' => true,
+    'id' => 'banners-692d8468cff7c',
+    'module_id' => 132,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-banners',
+      2 => 'module-banners-132',
+      'carousel-mode' => false,
+    ),
+    'carouselOptions' => 
+    array (
+      'speed' => 0,
+      'autoplay' => false,
+      'pauseOnHover' => false,
+      'loop' => false,
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Sample banner caption',
+        'title2' => '',
+        'title3' => '',
+        'alt' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '59',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '132-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          'swiper-slide' => false,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-256x250w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-512x500w.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Sample banner caption',
+        'title2' => '',
+        'title3' => '',
+        'alt' => '',
+        'link' => 
+        array (
+          'type' => 'popup',
+          'id' => '195',
+          'href' => 'javascript:open_popup(195)',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '132-2',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-2',
+          'swiper-slide' => false,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-256x250w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-512x500w.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

@@ -1,0 +1,23 @@
+<?php $val = array (
+  'category_id' => '8',
+  'parent_id' => '0',
+  'title' => 'Homeopathy',
+  'items' => 
+  array (
+  ),
+  'classes' => 
+  array (
+    0 => 'menu-item menu-item-c8',
+    'dropdown' => 
+    array (
+    ),
+  ),
+  'link' => 
+  array (
+    'href' => 'http://localhost/datapp/homeopathy',
+    'total' => NULL,
+    'classes' => 
+    array (
+    ),
+  ),
+);

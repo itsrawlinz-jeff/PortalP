@@ -1,0 +1,307 @@
+<?php $val = array (
+  'css' => 'div.links-menu-199 .title.module-title{font-size:12px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-199 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-199 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-199 .module-body{display:block;justify-content:flex-start;;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}div.links-menu-199 .menu-item{border-width:1px 0 0 0;flex-grow:0;background:rgba(225, 238, 250, 1);white-space:nowrap}div.links-menu-199 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-199 .menu-item:hover{background:rgba(254, 225, 91, 1)}div.links-menu-199 .menu-item
+a{padding:7px}div.links-menu-199 .menu-item a:hover .links-text{color:rgba(35, 56, 81, 1)}div.links-menu-199 .menu-item a::before{content:\'\\e93f\' !important;font-family:icomoon !important;font-size:10px;color:rgba(35, 56, 81, 1);margin-right:7px}.mobile.touchevents div.links-menu-199 .module-body{overflow-x:scroll}div.links-menu-199 .module-body::-webkit-scrollbar{-webkit-appearance:none;height:1px}div.links-menu-199 .module-body::-webkit-scrollbar-track{background-color:white}div.links-menu-199 .module-body::-webkit-scrollbar-thumb{background-color:#999}.phone footer  div.links-menu-199 .module-title::before{display:none}.phone footer  div.links-menu-199 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692d846ee5775',
+    'module_id' => 199,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-199',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Apple',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '8',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Awesome Brand',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '12',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Chic D\'or',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '13',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Ericksson',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '15',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Fort Cane',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '17',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Melissa Johnson',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '18',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'NY Fashion',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '16',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Olivia Smith',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '19',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Sarah Bell',
+        'link' => 
+        array (
+          'type' => 'manufacturer',
+          'id' => '20',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

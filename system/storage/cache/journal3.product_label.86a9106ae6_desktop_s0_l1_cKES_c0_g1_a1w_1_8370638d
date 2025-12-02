@@ -1,0 +1,52 @@
+<?php $val = array (
+  'data' => 
+  array (
+    233 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'special',
+        'label' => 'Label',
+        'display' => 'default',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+      ),
+      'css' => '.product-label-default.product-label-233{display:flex;margin-top:5px;margin-right:5px;position:relative;top:0;right:0;bottom:initial;left:initial;justify-content:flex-end}.product-label-diagonal.product-label-233{display:block}.product-label-diagonal.product-label-233>b{transform:scale(calc(10 / 10))}.product-info .product-label-diagonal.product-label-233>b{transform:scale(calc(10 / 10))}',
+    ),
+    30 => 
+    array (
+      'php' => 
+      array (
+        'type' => 'outofstock',
+        'label' => 'New',
+        'display' => 'diagonal',
+      ),
+      'js' => 
+      array (
+      ),
+      'fonts' => 
+      array (
+      ),
+      'css' => '.product-label-default.product-label-30{display:flex;position:relative;top:0;right:0;bottom:initial;left:initial;justify-content:flex-end}.product-label-diagonal.product-label-30{display:block;margin:15px}.product-label-diagonal.product-label-30>b{transform:scale(calc(10 / 10))}.product-label-30
+b{color:rgba(255, 255, 255, 1);background:rgba(14, 40, 90, 1)}.product-info .product-label-diagonal.product-label-30>b{transform:scale(calc(10 / 10))}',
+    ),
+  ),
+  'all' => 
+  array (
+  ),
+  'special' => 
+  array (
+    233 => 233,
+  ),
+  'outofstock' => 
+  array (
+    30 => 30,
+  ),
+  'custom' => 
+  array (
+  ),
+);

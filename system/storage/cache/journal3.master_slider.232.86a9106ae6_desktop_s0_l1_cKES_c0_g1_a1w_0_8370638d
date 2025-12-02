@@ -1,0 +1,624 @@
+<?php $val = array (
+  'css' => '.module-master_slider-232 .static-text-1{top:0;left:0;right:auto;bottom:auto;transform:none}.module-master_slider-232 .static-text-1
+span{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-232 .static-text-2{top:auto;left:0;right:auto;bottom:0;transform:translate3d(0, 0, 0)}.module-master_slider-232 .static-text-2
+span{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider>img{width:100%}.desktop .module-master_slider-232 .ms-nav-next{opacity:0}.desktop .module-master_slider-232 .ms-nav-prev{opacity:0}.desktop .module-master_slider-232 .ms-container:hover .ms-nav-next{opacity:1}.desktop .module-master_slider-232 .ms-container:hover .ms-nav-prev{opacity:1}.module-master_slider-232 .ms-nav-next{display:flex;left:auto;right:0;top:50%;bottom:auto;transform:translateY(-100%)}.module-master_slider-232 .ms-nav-prev{display:flex;left:auto;right:0;top:50%;bottom:auto;transform:translateY(0)}.module-master_slider-232 .ms-nav-next::before, .module-master_slider-232 .ms-nav-prev::before{content:\'\\e5c8\' !important;font-family:icomoon !important}.module-master_slider-232 .ms-nav-next, .module-master_slider-232 .ms-nav-prev{width:50px;height:50px;background:rgba(255, 255, 255, 1)}.module-master_slider-232 .ms-nav-next:hover, .module-master_slider-232 .ms-nav-prev:hover{background:rgba(143, 210, 238, 1)}.module-master_slider-232 .ms-bullets{display:none;top:auto;bottom:0;left:50%;right:auto;transform:translateX(-50%);;background:rgba(255, 255, 255, 1);padding:5px}.module-master_slider-232 .ms-bullets .ms-bullets-count{flex-direction:row}.module-master_slider-232 .ms-bullets .ms-bullet{margin:calc(7px / 2) !important;background:rgba(143, 210, 238, 1);border-radius:10px}.module-master_slider-232 .ms-bullet{width:8px;height:8px}.desktop .module-master_slider-232 .ms-bullets .ms-bullet:hover, .module-master_slider-232 .ms-bullets .ms-bullet-selected{background:rgba(248, 86, 57, 1)}.module-master_slider-232 .ms-thumb-list{display:block;padding:10px
+0;top:auto !important;bottom:0 !important;order:2}.module-master_slider-232 .ms-thumb-list .ms-thumb-frame{margin-right:10px !important;opacity: .75}.module-master_slider-232 .ms-thumb-frame{border-width:0px}.module-master_slider-232 .ms-timerbar{display:none;top:auto !important;bottom:0 !important}.module-master_slider-232 .master-slider .ms-time-bar{background-color:rgba(254, 225, 91, 1) !important;height:4px !important}@media (max-width: 1024px){.module-master_slider-232 .ms-nav-next{display:none}.module-master_slider-232 .ms-nav-prev{display:none}.module-master_slider-232 .ms-bullets{display:block}}.module-master_slider-232 .module-item-1 .module-subitem-1.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-1 .module-subitem-1{display:block;visibility:visible !important}.module-master_slider-232 .module-item-1 .module-subitem-1.ms-layer-button{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-232 .module-item-1 .module-subitem-1.ms-caption{font-size:48px;background:rgba(255, 255, 255, 1);padding-right:15px;padding-bottom:5px;padding-left:15px}.module-master_slider-232 .module-item-1 .module-subitem-1.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-1 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-1 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-232 .module-item-1 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-232 .module-item-1 .module-subitem-2.btn::after{content:\'\\e5c8\' !important;font-family:icomoon !important;font-size:13px;margin-left:5px}.module-master_slider-232 .module-item-1 .module-subitem-2.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-2{background:rgba(255, 255, 255, 1)}.module-master_slider-232 .module-item-2 .module-subitem-1.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-2 .module-subitem-1{display:block;visibility:visible !important}.module-master_slider-232 .module-item-2 .module-subitem-1.ms-layer-button{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-232 .module-item-2 .module-subitem-1.ms-caption{font-size:48px;background:rgba(255, 255, 255, 1);padding-right:15px;padding-bottom:5px;padding-left:15px}.module-master_slider-232 .module-item-2 .module-subitem-1.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-2 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-2 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-232 .module-item-2 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-232 .module-item-2 .module-subitem-2.btn::after{content:\'\\e5c8\' !important;font-family:icomoon !important;font-size:13px;margin-left:5px}.module-master_slider-232 .module-item-2 .module-subitem-2.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-3 .module-subitem-1.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-3 .module-subitem-1{display:block;visibility:visible !important}.module-master_slider-232 .module-item-3 .module-subitem-1.ms-layer-button{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-232 .module-item-3 .module-subitem-1.ms-caption{font-size:48px;background:rgba(255, 255, 255, 1);padding-right:15px;padding-bottom:5px;padding-left:15px}.module-master_slider-232 .module-item-3 .module-subitem-1.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-3 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-3 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-232 .module-item-3 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-232 .module-item-3 .module-subitem-2.btn::after{content:\'\\e5c8\' !important;font-family:icomoon !important;font-size:13px;margin-left:5px}.module-master_slider-232 .module-item-3 .module-subitem-2.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-3 .module-subitem-3.ms-layer-hotspot .ms-point-center::before{content:\'\\eba0\' !important;font-family:icomoon !important;font-size:24px}.module-master_slider-232 .module-item-3 .module-subitem-3.ms-layer-hotspot .ms-point-center{width:35px;height:35px;border-radius:50px;background:rgba(255, 255, 255, 1)}.desktop .module-master_slider-232 .module-item-3 .module-subitem-3.ms-layer-hotspot .ms-point-center:hover{background:rgba(143, 210, 238, 1)}.module-master_slider-232 .ms-tooltip-cont{background:rgba(255, 255, 255, 1);padding:10px}.module-master_slider-232 .ms-tooltip-top .ms-tooltip-arrow{border-top-color:rgba(255, 255, 255, 1)}.module-master_slider-232 .ms-tooltip-right .ms-tooltip-arrow{border-right-color:rgba(255, 255, 255, 1)}.module-master_slider-232 .ms-tooltip-bottom .ms-tooltip-arrow{border-bottom-color:rgba(255, 255, 255, 1)}.module-master_slider-232 .ms-tooltip-left .ms-tooltip-arrow{border-left-color:rgba(255, 255, 255, 1)}.module-master_slider-232 .module-item-3 .module-subitem-3{display:block;visibility:visible !important}.module-master_slider-232 .module-item-3 .module-subitem-3.ms-layer-button{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-232 .module-item-3 .module-subitem-3.ms-layer-video{width:400px;height:225px}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'shuffle' => false,
+    'imageDimensions' => 
+    array (
+      'width' => 768,
+      'height' => 500,
+      'resize' => 'fill',
+    ),
+    'sliderDimensions' => 
+    array (
+      'width' => NULL,
+      'height' => NULL,
+      'resize' => 'fill',
+    ),
+    'parallaxMode' => false,
+    'parallax' => '25',
+    'layout' => 'default',
+    'layoutTablet' => '',
+    'layoutPhone' => '',
+    'bottomOffset' => '',
+    'staticTextType' => 'text',
+    'staticText' => '',
+    'staticTextLink' => 
+    array (
+      'type' => NULL,
+      'id' => NULL,
+      'href' => '',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'static2TextType' => 'text',
+    'static2Text' => '',
+    'static2TextLink' => 
+    array (
+      'type' => NULL,
+      'id' => NULL,
+      'href' => '',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'delay' => '2500',
+    'thumbnails' => false,
+    'thumbnailsDimensions' => 
+    array (
+      'width' => 50,
+      'height' => 50,
+      'resize' => 'fill',
+    ),
+    'lazyLoad' => false,
+    'status' => true,
+    'id' => 'master_slider-692d8467d5d84',
+    'module_id' => 232,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-master_slider',
+      2 => 'module-master_slider-232',
+      'fullscreen-slider' => false,
+    ),
+    'width' => 768,
+    'height' => 500,
+    'options' => 
+    array (
+      'width' => 768,
+      'height' => 500,
+      'layout' => 'default',
+      'smoothHeight' => false,
+      'centerControls' => false,
+      'parallaxMode' => 'swipe',
+      'instantStartLayers' => true,
+      'loop' => true,
+      'dir' => 'h',
+      'autoHeight' => true,
+      'rtl' => false,
+      'startOnAppear' => false,
+      'autoplay' => true,
+      'overPause' => true,
+      'shuffle' => false,
+      'view' => 'fadeFlow',
+      'speed' => '30',
+      'swipe' => true,
+      'mouse' => true,
+      'controls' => 
+      array (
+        'arrows' => 
+        array (
+          'autohide' => false,
+        ),
+        'bullets' => 
+        array (
+          'autohide' => false,
+        ),
+        'timebar' => 
+        array (
+          'autohide' => false,
+          'inset' => true,
+          'align' => 'top',
+        ),
+      ),
+    ),
+    'first_image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+    'first_alt' => '',
+    'items' => 
+    array (
+      1 => 
+      array (
+        'type' => 'image',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => '',
+          'id' => '',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          2 => 'ms-slide',
+        ),
+        'delay' => 2.5,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'thumb' => false,
+        'items' => 
+        array (
+          1 => 
+          array (
+            'type' => 'text',
+            'text' => '#seasonessentials',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => '',
+              'id' => '',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-1-1',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-1',
+              2 => 'ms-layer',
+              3 => 'ms-layer-text',
+              'btn' => false,
+              'no-show-effect' => false,
+              'ms-caption' => true,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="text"',
+              4 => 'data-position="normal"',
+              5 => 'data-effect="skewright(60,200)"',
+              6 => 'data-delay=""',
+              7 => 'data-duration="500"',
+              8 => 'data-ease="easeOutQuart"',
+              9 => 'data-hide-effect="fade"',
+              10 => 'data-hide-delay="0"',
+              11 => 'data-hide-duration="0"',
+            ),
+          ),
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'shop now',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => NULL,
+              'id' => '59',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-1-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-y="100"',
+              6 => 'data-effect="skewleft(60,200)"',
+              7 => 'data-delay="100"',
+              8 => 'data-duration="500"',
+              9 => 'data-ease="easeOutQuart"',
+              10 => 'data-hide-effect="fade"',
+              11 => 'data-hide-delay="0"',
+              12 => 'data-hide-duration="0"',
+            ),
+          ),
+        ),
+      ),
+      2 => 
+      array (
+        'type' => 'video',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => '',
+          'id' => '',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-2',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-2',
+          2 => 'ms-slide',
+        ),
+        'delay' => 2.5,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'videoSrc' => 'image/catalog/journal3/videos/memory.mp4',
+        'items' => 
+        array (
+          1 => 
+          array (
+            'type' => 'text',
+            'text' => '#journal3ishere',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => '',
+              'id' => '',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-2-1',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-1',
+              2 => 'ms-layer',
+              3 => 'ms-layer-text',
+              'btn' => false,
+              'no-show-effect' => false,
+              'ms-caption' => true,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="text"',
+              4 => 'data-position="normal"',
+              5 => 'data-effect="skewright(60,200)"',
+              6 => 'data-delay=""',
+              7 => 'data-duration="500"',
+              8 => 'data-ease="easeOutQuart"',
+              9 => 'data-hide-effect="fade"',
+              10 => 'data-hide-delay="0"',
+              11 => 'data-hide-duration="0"',
+            ),
+          ),
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'shop now',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => NULL,
+              'id' => '59',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-2-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-y="100"',
+              6 => 'data-effect="skewleft(60,200)"',
+              7 => 'data-delay="100"',
+              8 => 'data-duration="500"',
+              9 => 'data-ease="easeOutQuart"',
+              10 => 'data-hide-effect="fade"',
+              11 => 'data-hide-delay="0"',
+              12 => 'data-hide-duration="0"',
+            ),
+          ),
+        ),
+      ),
+      3 => 
+      array (
+        'type' => 'image',
+        'alt' => '',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => '',
+          'id' => '',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-3',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-3',
+          2 => 'ms-slide',
+        ),
+        'delay' => 2.5,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'thumb' => false,
+        'items' => 
+        array (
+          1 => 
+          array (
+            'type' => 'text',
+            'text' => '#bestsound',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => '',
+              'id' => '',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-3-1',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-1',
+              2 => 'ms-layer',
+              3 => 'ms-layer-text',
+              'btn' => false,
+              'no-show-effect' => false,
+              'ms-caption' => true,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="bl"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="text"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="70"',
+              6 => 'data-offset-y="200"',
+              7 => 'data-effect="top(200)"',
+              8 => 'data-delay=""',
+              9 => 'data-duration="500"',
+              10 => 'data-ease="easeOutQuart"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+            ),
+          ),
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'learn more',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => 'product',
+              'id' => '360',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-3-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="bl"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="95"',
+              6 => 'data-offset-y="120"',
+              7 => 'data-effect="bottom(200)"',
+              8 => 'data-delay="100"',
+              9 => 'data-duration="500"',
+              10 => 'data-ease="easeOutQuart"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+            ),
+          ),
+          3 => 
+          array (
+            'type' => 'hotspot',
+            'text' => 'Best noise canceling on the market',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => '',
+              'id' => '',
+              'href' => '',
+              'name' => '',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-3-3',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-3',
+              2 => 'ms-layer',
+              3 => 'ms-layer-hotspot',
+              'btn' => false,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="mc"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="hotspot"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="100"',
+              6 => 'data-offset-y="-40"',
+              7 => 'data-effect="fade"',
+              8 => 'data-delay="400"',
+              9 => 'data-duration="600"',
+              10 => 'data-ease="easeOutBack"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+              14 => 'data-align="top"',
+            ),
+          ),
+        ),
+      ),
+    ),
+    'first_image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+  ),
+);

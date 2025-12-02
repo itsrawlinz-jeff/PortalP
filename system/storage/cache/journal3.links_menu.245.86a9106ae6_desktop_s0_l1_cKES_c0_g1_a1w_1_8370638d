@@ -1,0 +1,338 @@
+<?php $val = array (
+  'css' => 'div.links-menu-245 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-245 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-245 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-245 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-245 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-245 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-245 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-245 .menu-item
+a{padding:7px}div.links-menu-245 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-245 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-245 .module-title::before{display:none}.phone footer  div.links-menu-245 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef128aa171',
+    'module_id' => 245,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-245',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'La Roche Posay',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100201',
+          'href' => 'http://localhost/datapp/la-roche-posay',
+          'name' => 'La Roche-posay',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'CeraVe',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100198',
+          'href' => 'http://localhost/datapp/cerave',
+          'name' => 'Cerave',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'The Ordinary',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100196',
+          'href' => 'http://localhost/datapp/the-ordinary',
+          'name' => 'The Ordinary',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Aveeno',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '1007',
+          'href' => 'http://localhost/datapp/aveeno',
+          'name' => 'Aveeno',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Neutrogena',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10015',
+          'href' => 'http://localhost/datapp/neutrogena',
+          'name' => 'Neutrogena',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Bath & Body Works',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10039',
+          'href' => 'http://localhost/datapp/bath-and-body-works',
+          'name' => 'Bath &amp; Bodyworks',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Cetaphil',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10070',
+          'href' => 'http://localhost/datapp/cetaphil',
+          'name' => 'Cetaphil',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Dove',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '1009',
+          'href' => 'http://localhost/datapp/dove',
+          'name' => 'Dove',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Olay',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10017',
+          'href' => 'http://localhost/datapp/olay',
+          'name' => 'Olay',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      10 => 
+      array (
+        'title' => 'The Body Shop',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10042',
+          'href' => 'http://localhost/datapp/body-shop',
+          'name' => 'Body Shop',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-10',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

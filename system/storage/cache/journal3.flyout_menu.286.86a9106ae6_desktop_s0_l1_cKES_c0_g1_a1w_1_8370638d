@@ -1,0 +1,1372 @@
+<?php $val = array (
+  'css' => 'div.flyout-menu.flyout-menu-286 .j-menu .dropdown>a>.count-badge{margin-right:0}div.flyout-menu.flyout-menu-286 .j-menu .dropdown>a>.count-badge+.open-menu+.menu-label{margin-left:7px}div.flyout-menu.flyout-menu-286 .j-menu .dropdown>a::after{display:block}div.flyout-menu.flyout-menu-286 .j-menu>li>a{font-family:\'Overpass\';font-weight:400;font-size:14px;color:rgba(61, 77, 47, 1);text-transform:none;background:rgba(255, 255, 255, 1);padding:15px;padding-top:12px;padding-bottom:12px}.desktop div.flyout-menu.flyout-menu-286 .j-menu > li:hover > a, div.flyout-menu.flyout-menu-286 .j-menu>li.active>a{color:rgba(61, 77, 47, 1);background:rgba(225, 238, 250, 1)}div.flyout-menu.flyout-menu-286 .j-menu .links-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}div.flyout-menu.flyout-menu-286 .j-menu>li>a::before{margin-right:7px;min-width:20px;font-size:18px}div.flyout-menu.flyout-menu-286 .j-menu > li > a, div.flyout-menu.flyout-menu-286.accordion-menu .menu-item > a + div, div.flyout-menu.flyout-menu-286 .accordion-menu .menu-item>a+div{border-style:solid;border-color:rgba(245, 245, 245, 1)}div.flyout-menu.flyout-menu-286 .j-menu a .count-badge{display:none;position:relative}.flyout-menu-286 .flyout-menu-item.drop-menu>.j-dropdown{left:0;right:auto;transform:translate3d(0, -10px, 0)}.flyout-menu-286 .flyout-menu-item.drop-menu.animating>.j-dropdown{left:0;right:auto;transform:none}.flyout-menu-286 .flyout-menu-item.drop-menu>.j-dropdown::before{left:10px;right:auto;transform:translateX(0)}.flyout-menu-286 .flyout-menu-item.dropdown .j-menu .dropdown>a>.count-badge{margin-right:0}.flyout-menu-286 .flyout-menu-item.dropdown .j-menu .dropdown>a>.count-badge+.open-menu+.menu-label{margin-left:7px}.flyout-menu-286 .flyout-menu-item.dropdown .j-menu .dropdown>a::after{display:block}.flyout-menu-286 .flyout-menu-item.dropdown .j-menu>li>a{font-family:\'Overpass\';font-weight:400;font-size:14px;color:rgba(61, 77, 47, 1);text-transform:none;background:rgba(255, 255, 255, 1);padding:15px;padding-top:12px;padding-bottom:12px}.desktop .flyout-menu-286 .flyout-menu-item.dropdown .j-menu > li:hover > a, .flyout-menu-286 .flyout-menu-item.dropdown .j-menu>li.active>a{color:rgba(61, 77, 47, 1);background:rgba(225, 238, 250, 1)}.flyout-menu-286 .flyout-menu-item.dropdown .j-menu .links-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.flyout-menu-286 .flyout-menu-item.dropdown .j-menu>li>a::before{margin-right:7px;min-width:20px;font-size:18px}.flyout-menu-286 .flyout-menu-item.dropdown .j-menu > li > a, .flyout-menu-286 .flyout-menu-item.dropdown.accordion-menu .menu-item > a + div, .flyout-menu-286 .flyout-menu-item.dropdown .accordion-menu .menu-item>a+div{border-style:solid;border-color:rgba(245, 245, 245, 1)}.flyout-menu-286 .flyout-menu-item.dropdown .j-menu a .count-badge{display:none;position:relative}.flyout-menu-286 .flyout-menu-item.dropdown:not(.mega-menu) .j-dropdown{min-width:200px}.flyout-menu-286 .flyout-menu-item.dropdown:not(.mega-menu) .j-menu>li{min-height:42px}.flyout-menu-286 .flyout-menu-item.dropdown:not(.mega-menu) .j-menu>li>a{min-height:42px}.flyout-menu-286 .flyout-menu-item.dropdown:not(.mega-menu) .j-menu{box-shadow:0 0 85px -10px rgba(0, 0, 0, 0.2)}.flyout-menu-286 .flyout-menu-item.dropdown .j-dropdown::before{display:block;border-bottom-color:rgba(255, 255, 255, 1);margin-top:-10px}.flyout-menu-286 .mega-menu-content{background:rgba(255, 255, 255, 1)}.flyout-menu-286 .j-dropdown>.mega-menu-content{box-shadow:30px 25px 50px -10px rgba(0, 0, 0, 0.15);max-height:500px !important;overflow-y:auto}.flyout-menu-286 .mega-menu.flyout-menu-item-1 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-1.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .mega-menu.flyout-menu-item-3 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-3.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-1{width:25%}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-2{width:25%}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-2{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-2{width:50%}}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-3{width:25%}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-3 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-3{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-3{width:50%}}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-4{width:25%}.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-4 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-4{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-3.mega-menu .grid-row-1 .grid-col-4{width:50%}}.flyout-menu-286 .mega-menu.flyout-menu-item-4 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-4.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1 .grid-col-1{width:25%}.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1 .grid-col-2{width:25%}.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1 .grid-col-2{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-4.mega-menu .grid-row-1 .grid-col-2{width:50%}}.flyout-menu-286 .mega-menu.flyout-menu-item-5 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-5.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1 .grid-col-1{width:40%}.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1 .grid-col-2{width:60%}.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-5.mega-menu .grid-row-1 .grid-col-2{width:100%}}.flyout-menu-286 .mega-menu.flyout-menu-item-6 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-6.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1 .grid-col-1{width:25%}.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1 .grid-col-2{width:25%}.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1 .grid-col-2{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-6.mega-menu .grid-row-1 .grid-col-2{width:50%}}.flyout-menu-286 .mega-menu.flyout-menu-item-7 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-7.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1 .grid-col-1{width:25%}.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1 .grid-col-2{width:25%}.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1 .grid-col-2{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-7.mega-menu .grid-row-1 .grid-col-2{width:50%}}.flyout-menu-286 .mega-menu.flyout-menu-item-8 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-8.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1 .grid-col-1{width:40%}.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1 .grid-col-2{width:60%}.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-8.mega-menu .grid-row-1 .grid-col-2{width:100%}}.flyout-menu-286 .mega-menu.flyout-menu-item-9 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-9.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1 .grid-col-1{width:40%}.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1 .grid-col-2{width:60%}.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-9.mega-menu .grid-row-1 .grid-col-2{width:100%}}.flyout-menu-286 .mega-menu.flyout-menu-item-10 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-10.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1 .grid-col-1{width:25%}.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1 .grid-col-2{width:25%}.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1 .grid-col-2{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-10.mega-menu .grid-row-1 .grid-col-2{width:50%}}.flyout-menu-286 .mega-menu.flyout-menu-item-11 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-11.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1 .grid-col-1{width:40%}.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1 .grid-col-2{width:60%}.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-11.mega-menu .grid-row-1 .grid-col-2{width:100%}}.flyout-menu-286 .mega-menu.flyout-menu-item-12 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-12.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-1{width:25%}.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-2{width:25%}.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-2{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-2{width:50%}}.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-3{width:25%}.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-3 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-3{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-12.mega-menu .grid-row-1 .grid-col-3{width:50%}}.flyout-menu-286 .mega-menu.flyout-menu-item-13 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-13.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1 .grid-col-1{width:40%}.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1 .grid-col-2{width:60%}.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-13.mega-menu .grid-row-1 .grid-col-2{width:100%}}.flyout-menu-286 .mega-menu.flyout-menu-item-14 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-14.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .mega-menu.flyout-menu-item-15 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-15.multi-level .dropdown-menu{left:100%}.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1{padding:20px}.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1::before{left:0;width:100vw}.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1 .grid-col-1{width:40%}.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1 .grid-col-1 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1 .grid-col-1{width:33.33333333333333%}}@media (max-width: 760px){.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1 .grid-col-1{width:50%}}.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1 .grid-col-2{width:60%}.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1 .grid-col-2 .grid-items{justify-content:flex-start}@media (max-width: 1024px){.flyout-menu-286 .flyout-menu-item-15.mega-menu .grid-row-1 .grid-col-2{width:100%}}.flyout-menu-286 .mega-menu.flyout-menu-item-16 .dropdown-menu{width:800px}.desktop-header-active .flyout-menu-286 .flyout-menu-item-16.multi-level .dropdown-menu{left:100%}',
+  'fonts' => 
+  array (
+    'fonts' => 
+    array (
+      'Overpass' => 
+      array (
+        400 => '400',
+      ),
+    ),
+    'subsets' => 
+    array (
+      'latin-ext' => 'latin-ext',
+    ),
+  ),
+  'settings' => 
+  array (
+    'status' => true,
+    'id' => 'flyout-menu-692ef12183775',
+    'module_id' => 286,
+    'classes' => 
+    array (
+      0 => 'flyout-menu',
+      1 => 'flyout-menu-286',
+      'accordion-menu' => false,
+    ),
+    'display' => 'dropdown',
+    'first' => false,
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Home',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'page',
+          'id' => '6',
+          'href' => 'http://localhost/datapp/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => '',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-1',
+          'multi-level' => true,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Skin Care Products',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '6',
+          'href' => 'http://localhost/datapp/skin-care-products',
+          'name' => 'Skin Care Products',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-3',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '245',
+                      'name' => 'Skin Care Flyout Menu-1',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '246',
+                      'name' => 'Skin Care Flyout Menu-2',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              3 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-3',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '247',
+                      'name' => 'Skin Care Flyout Menu-3',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              4 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-4',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '248',
+                      'name' => 'Skin Care Flyout Menu-4',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Lip Care',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '27',
+          'href' => 'http://localhost/datapp/lipcare',
+          'name' => 'Lipcare',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-4',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '278',
+                      'name' => 'Lip Care Flyout Menu-1',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '279',
+                      'name' => 'Lip Care Flyout Menu-2',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Feminine Care',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '18',
+          'href' => 'http://localhost/datapp/feminine-care',
+          'name' => 'Feminine Care',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-5',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '244',
+                      'name' => 'Feminine Care  Flyout Menu',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '209',
+                      'name' => 'Category Icons',
+                      'type' => 'icons_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Medicine & Treatment',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10',
+          'href' => 'http://localhost/datapp/medicine-treatment',
+          'name' => 'Medicine &amp;treatment',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-6',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '250',
+                      'name' => 'Medicine Treatment Flyout Menu-1',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '251',
+                      'name' => 'Medicine Treatment Flyout Menu-2',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Baby Care',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '4',
+          'href' => 'http://localhost/datapp/babycare',
+          'name' => 'Babycare',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-7',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '252',
+                      'name' => 'Baby Care Flyout Menu-1',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '253',
+                      'name' => 'Baby Care Flyout Menu-2',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Men Care',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '22',
+          'href' => 'http://localhost/datapp/men-care',
+          'name' => 'Men Care',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-8',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '254',
+                      'name' => 'Men Care  Flyout Menu',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '209',
+                      'name' => 'Category Icons',
+                      'type' => 'icons_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Oral Care',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '17',
+          'href' => 'http://localhost/datapp/oral-care',
+          'name' => 'Oral Care',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-9',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '255',
+                      'name' => 'Oral Care  Flyout Menu',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '209',
+                      'name' => 'Category Icons',
+                      'type' => 'icons_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      10 => 
+      array (
+        'title' => 'Hair Care',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '23',
+          'href' => 'http://localhost/datapp/haircare',
+          'name' => 'Haircare Products',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-10',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '256',
+                      'name' => 'Hair Care Flyout Menu-1',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '257',
+                      'name' => 'Hair Care Flyout Menu-2',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      11 => 
+      array (
+        'title' => 'Medical Devices & Kits',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '20',
+          'href' => 'http://localhost/datapp/medical-devices',
+          'name' => 'Medical Devices &amp;  Kits',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-11',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '261',
+                      'name' => 'Medical Devices & Kits Flyout Menu',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '209',
+                      'name' => 'Category Icons',
+                      'type' => 'icons_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      12 => 
+      array (
+        'title' => 'Supplements',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '12',
+          'href' => 'http://localhost/datapp/supplements',
+          'name' => 'Supplements',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-12',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '259',
+                      'name' => 'Supplements Flyout Menu-1',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '303',
+                      'name' => 'Supplements Flyout Menu 2',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              3 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-3',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '260',
+                      'name' => 'Supplements Flyout Menu-2',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      13 => 
+      array (
+        'title' => 'First Aid',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '19',
+          'href' => 'http://localhost/datapp/first-aid',
+          'name' => 'First Aid',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-13',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '258',
+                      'name' => 'First Aid Flyout Menu',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '209',
+                      'name' => 'Category Icons',
+                      'type' => 'icons_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      14 => 
+      array (
+        'title' => 'Homeopathy',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '8',
+          'href' => 'http://localhost/datapp/homeopathy',
+          'name' => 'Homeopathy',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => '',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-14',
+          'multi-level' => true,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      15 => 
+      array (
+        'title' => 'Perfumes',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100200',
+          'href' => 'http://localhost/datapp/perfumes',
+          'name' => 'PERFUMES',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'megamenu',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-15',
+          3 => 'dropdown',
+          4 => 'mega-menu',
+        ),
+        'grid_classes' => 
+        array (
+          0 => 'grid-rows',
+        ),
+        'rows' => 
+        array (
+          1 => 
+          array (
+            'classes' => 
+            array (
+              0 => 'grid-row',
+              1 => 'grid-row-1',
+            ),
+            'columns' => 
+            array (
+              1 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-1',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '301',
+                      'name' => 'Perfumes Flyout Menu',
+                      'type' => 'links_menu',
+                    ),
+                  ),
+                ),
+              ),
+              2 => 
+              array (
+                'classes' => 
+                array (
+                  0 => 'grid-col',
+                  1 => 'grid-col-2',
+                ),
+                'items' => 
+                array (
+                  1 => 
+                  array (
+                    'classes' => 
+                    array (
+                      0 => 'grid-item',
+                      1 => 'grid-item-1',
+                    ),
+                    'item' => 
+                    array (
+                      'id' => '209',
+                      'name' => 'Category Icons',
+                      'type' => 'icons_menu',
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+      16 => 
+      array (
+        'title' => 'Available Vaccines',
+        'label' => '',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '8',
+          'href' => 'https://blog.portalpharmacy.ke/vaccine-information/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => '',
+        'position' => 'left',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'flyout-menu-item',
+          2 => 'flyout-menu-item-16',
+          'multi-level' => true,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

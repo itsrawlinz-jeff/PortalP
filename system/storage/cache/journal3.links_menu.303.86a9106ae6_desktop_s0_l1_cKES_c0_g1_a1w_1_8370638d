@@ -1,0 +1,338 @@
+<?php $val = array (
+  'css' => 'div.links-menu-303 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-303 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-303 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-303 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-303 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-303 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-303 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-303 .menu-item
+a{padding:7px}div.links-menu-303 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-303 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-303 .module-title::before{display:none}.phone footer  div.links-menu-303 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef1326dbc1',
+    'module_id' => 303,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-303',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Hormonal Imbalance',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '10057',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Hormonal%20Imbalance',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Immune Boosters',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '10055',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Immune%C2%A0Boost',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Joint & Bone Supplements',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '100177',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Joint%20Bone',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Melatonin',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '10052',
+          'href' => 'https://portalpharmacy.ke/index.php?route=product/search&search=Melatonin',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Probiotics',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100188',
+          'href' => 'http://localhost/datapp/probiotics',
+          'name' => 'Probiotics',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Seven Seas',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10053',
+          'href' => 'http://localhost/datapp/seven-seas',
+          'name' => 'Seven Seas',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Sports Nutrition',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10058',
+          'href' => 'http://localhost/datapp/usn',
+          'name' => 'Sports Nutrition',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Multivitamins',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100184',
+          'href' => 'http://localhost/datapp/multivitamins',
+          'name' => 'Multivitamins',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Vitamin B',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100191',
+          'href' => 'http://localhost/datapp/vitamin-b',
+          'name' => 'Vitamin B',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      10 => 
+      array (
+        'title' => 'Vitamin C',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100189',
+          'href' => 'http://localhost/datapp/vitamin-c',
+          'name' => 'Vitamin C',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-10',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

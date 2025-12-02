@@ -1,0 +1,565 @@
+<?php $val = array (
+  'css' => '.module-master_slider-232 .ms-view{overflow:hidden}.module-master_slider-232 .static-text-1{top:0;left:0;right:auto;bottom:auto;transform:none}.module-master_slider-232 .static-text-1
+span{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider-232 .static-text-2{top:auto;left:0;right:auto;bottom:0;transform:translate3d(0, 0, 0)}.module-master_slider-232 .static-text-2
+span{transform:scale(calc(100 / 100));transform-origin:center}.module-master_slider>img{width:100%}.desktop .module-master_slider-232 .ms-nav-next{opacity:0}.desktop .module-master_slider-232 .ms-nav-prev{opacity:0}.desktop .module-master_slider-232 .ms-container:hover .ms-nav-next{opacity:1}.desktop .module-master_slider-232 .ms-container:hover .ms-nav-prev{opacity:1}.module-master_slider-232 .ms-nav-next{display:flex;left:auto;right:0;top:50%;bottom:auto;transform:translateY(-100%)}.module-master_slider-232 .ms-nav-prev{display:flex;left:auto;right:0;top:50%;bottom:auto;transform:translateY(0)}.module-master_slider-232 .ms-nav-next::before, .module-master_slider-232 .ms-nav-prev::before{content:\'\\e5c8\' !important;font-family:icomoon !important}.module-master_slider-232 .ms-nav-next, .module-master_slider-232 .ms-nav-prev{width:50px;height:50px;background:rgba(255, 255, 255, 1)}.module-master_slider-232 .ms-nav-next:hover, .module-master_slider-232 .ms-nav-prev:hover{background:rgba(143, 210, 238, 1)}.module-master_slider-232 .ms-bullets{display:none;top:auto;bottom:0;left:50%;right:auto;transform:translateX(-50%);;background:rgba(255, 255, 255, 1);padding:5px}.module-master_slider-232 .ms-bullets .ms-bullets-count{flex-direction:row}.module-master_slider-232 .ms-bullets .ms-bullet{margin:calc(7px / 2) !important;background:rgba(143, 210, 238, 1);border-radius:10px}.module-master_slider-232 .ms-bullet{width:8px;height:8px}.desktop .module-master_slider-232 .ms-bullets .ms-bullet:hover, .module-master_slider-232 .ms-bullets .ms-bullet-selected{background:rgba(248, 86, 57, 1)}.module-master_slider-232 .ms-thumb-list{display:block;padding:10px
+0;top:auto !important;bottom:0 !important;order:2}.module-master_slider-232 .ms-thumb-list .ms-thumb-frame{margin-right:10px !important;opacity: .75}.module-master_slider-232 .ms-thumb-frame{border-width:0px}.module-master_slider-232 .ms-timerbar{display:none;top:auto !important;bottom:0 !important}.module-master_slider-232 .master-slider .ms-time-bar{background-color:rgba(84, 184, 97, 1) !important;height:4px !important}@media (max-width: 1024px){.module-master_slider-232 .ms-nav-next{display:none}.module-master_slider-232 .ms-nav-prev{display:none}.module-master_slider-232 .ms-bullets{display:block}}.module-master_slider-232 .module-item-1 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-1 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-232 .module-item-1 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-232 .module-item-1 .module-subitem-2.btn::after{font-size:13px;margin-left:5px}.module-master_slider-232 .module-item-1 .module-subitem-2.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-2 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-2 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-232 .module-item-2 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-232 .module-item-2 .module-subitem-2.btn::after{font-size:13px;margin-left:5px}.module-master_slider-232 .module-item-2 .module-subitem-2.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-3 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-3 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-232 .module-item-3 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-232 .module-item-3 .module-subitem-2.btn::after{font-size:13px;margin-left:5px}.module-master_slider-232 .module-item-3 .module-subitem-2.ms-layer-video{width:400px;height:225px}.module-master_slider-232 .module-item-4 .module-subitem-2.ms-layer-hotspot .ms-point-center{width:20px;height:20px}.module-master_slider-232 .module-item-4 .module-subitem-2{display:block;visibility:visible !important}.module-master_slider-232 .module-item-4 .module-subitem-2.ms-layer-button{transform:scale(calc(140 / 100));transform-origin:center}.module-master_slider-232 .module-item-4 .module-subitem-2.btn::after{font-size:13px;margin-left:5px}.module-master_slider-232 .module-item-4 .module-subitem-2.ms-layer-video{width:400px;height:225px}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'shuffle' => false,
+    'imageDimensions' => 
+    array (
+      'width' => 768,
+      'height' => 500,
+      'resize' => 'fill',
+    ),
+    'sliderDimensions' => 
+    array (
+      'width' => NULL,
+      'height' => NULL,
+      'resize' => 'fill',
+    ),
+    'parallaxMode' => false,
+    'parallax' => '25',
+    'layout' => 'default',
+    'layoutTablet' => '',
+    'layoutPhone' => '',
+    'bottomOffset' => '',
+    'bottomOffsetTablet' => '',
+    'bottomOffsetPhone' => '',
+    'staticTextType' => 'text',
+    'staticText' => '',
+    'staticTextLink' => 
+    array (
+      'type' => '',
+      'id' => '',
+      'href' => '',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'static2TextType' => 'text',
+    'static2Text' => '',
+    'static2TextLink' => 
+    array (
+      'type' => '',
+      'id' => '',
+      'href' => '',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'delay' => '3000',
+    'thumbnails' => false,
+    'thumbnailsDimensions' => 
+    array (
+      'width' => 50,
+      'height' => 50,
+      'resize' => 'fill',
+    ),
+    'lazyLoad' => false,
+    'status' => true,
+    'id' => 'master_slider-692ef10d9faa3',
+    'module_id' => 232,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-master_slider',
+      2 => 'module-master_slider-232',
+      'fullscreen-slider' => false,
+    ),
+    'width' => 768,
+    'height' => 500,
+    'options' => 
+    array (
+      'width' => 768,
+      'height' => 500,
+      'layout' => 'default',
+      'smoothHeight' => false,
+      'centerControls' => false,
+      'parallaxMode' => 'swipe',
+      'instantStartLayers' => true,
+      'loop' => true,
+      'dir' => 'h',
+      'autoHeight' => true,
+      'rtl' => false,
+      'startOnAppear' => false,
+      'autoplay' => true,
+      'overPause' => true,
+      'shuffle' => false,
+      'view' => 'fadeFlow',
+      'speed' => '30',
+      'swipe' => true,
+      'mouse' => true,
+      'controls' => 
+      array (
+        'arrows' => 
+        array (
+          'autohide' => false,
+        ),
+        'bullets' => 
+        array (
+          'autohide' => false,
+        ),
+        'timebar' => 
+        array (
+          'autohide' => false,
+          'inset' => true,
+          'align' => 'top',
+        ),
+      ),
+    ),
+    'first_image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+    'first_alt' => 'Aveeno',
+    'items' => 
+    array (
+      1 => 
+      array (
+        'type' => 'image',
+        'alt' => 'Aveeno',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '1007',
+          'href' => 'http://localhost/datapp/aveeno',
+          'name' => 'Aveeno',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'thumb' => false,
+        'items' => 
+        array (
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'Shop Now',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => 'category',
+              'id' => '1007',
+              'href' => 'http://localhost/datapp/aveeno',
+              'name' => 'Aveeno',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-1-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="bl"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="95"',
+              6 => 'data-offset-y="120"',
+              7 => 'data-effect="bottom(200)"',
+              8 => 'data-delay="100"',
+              9 => 'data-duration="500"',
+              10 => 'data-ease="easeOutQuart"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+            ),
+          ),
+        ),
+      ),
+      2 => 
+      array (
+        'type' => 'image',
+        'alt' => 'Naturium',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100267',
+          'href' => 'http://localhost/datapp/naturium',
+          'name' => 'Naturium',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-2',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-2',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'thumb' => false,
+        'items' => 
+        array (
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'Shop Now',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => 'category',
+              'id' => '100267',
+              'href' => 'http://localhost/datapp/naturium',
+              'name' => 'Naturium',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-2-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="bl"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="95"',
+              6 => 'data-offset-y="120"',
+              7 => 'data-effect="bottom(200)"',
+              8 => 'data-delay="100"',
+              9 => 'data-duration="500"',
+              10 => 'data-ease="easeOutQuart"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+            ),
+          ),
+        ),
+      ),
+      3 => 
+      array (
+        'type' => 'image',
+        'alt' => 'Cerave',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100198',
+          'href' => 'http://localhost/datapp/cerave',
+          'name' => 'Cerave',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-3',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-3',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'thumb' => false,
+        'items' => 
+        array (
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'Shop Now',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => 'category',
+              'id' => '100198',
+              'href' => 'http://localhost/datapp/cerave',
+              'name' => 'Cerave',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-3-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="bl"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="95"',
+              6 => 'data-offset-y="120"',
+              7 => 'data-effect="bottom(200)"',
+              8 => 'data-delay="100"',
+              9 => 'data-duration="500"',
+              10 => 'data-ease="easeOutQuart"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+            ),
+          ),
+        ),
+      ),
+      4 => 
+      array (
+        'type' => 'image',
+        'alt' => 'Palmer\'s',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10063',
+          'href' => 'http://localhost/datapp/palmers',
+          'name' => 'Palmer\'s',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-4',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-4',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'thumb' => false,
+        'items' => 
+        array (
+          2 => 
+          array (
+            'type' => 'button',
+            'text' => 'Shop Now',
+            'alt' => '',
+            'videoType' => 'html5',
+            'layerAutoplay' => false,
+            'link' => 
+            array (
+              'type' => 'category',
+              'id' => '100254',
+              'href' => 'http://localhost/datapp/palmers-',
+              'name' => 'Palmers',
+              'total' => NULL,
+              'attrs' => 
+              array (
+              ),
+              'classes' => 
+              array (
+              ),
+            ),
+            'imageDimensions' => 
+            array (
+              'width' => NULL,
+              'height' => NULL,
+              'resize' => 'fill',
+            ),
+            'id' => '232-4-2',
+            'classes' => 
+            array (
+              0 => 'module-subitem',
+              1 => 'module-subitem-2',
+              2 => 'ms-layer',
+              3 => 'ms-layer-button',
+              'btn' => true,
+              'no-show-effect' => false,
+              'ms-caption' => false,
+            ),
+            'data' => 
+            array (
+              0 => 'data-resize="true"',
+              1 => 'data-origin="bl"',
+              2 => 'data-parallax="0"',
+              3 => 'data-type="button"',
+              4 => 'data-position="normal"',
+              5 => 'data-offset-x="95"',
+              6 => 'data-offset-y="120"',
+              7 => 'data-effect="bottom(200)"',
+              8 => 'data-delay="100"',
+              9 => 'data-duration="500"',
+              10 => 'data-ease="easeOutQuart"',
+              11 => 'data-hide-effect="fade"',
+              12 => 'data-hide-delay="0"',
+              13 => 'data-hide-duration="0"',
+            ),
+          ),
+        ),
+      ),
+      5 => 
+      array (
+        'type' => 'image',
+        'alt' => 'La Roche Posay',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100201',
+          'href' => 'http://localhost/datapp/la-roche-posay',
+          'name' => 'La Roche-posay',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-5',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-5',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'thumb' => false,
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'type' => 'image',
+        'alt' => 'Free delivery for all orders over Ksh 3500',
+        'videoType' => 'html5',
+        'link' => 
+        array (
+          'type' => 'page',
+          'id' => '100196',
+          'href' => 'http://localhost/datapp/index.php?route=product/special',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '232-7',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-7',
+          2 => 'ms-slide',
+        ),
+        'delay' => 3.0,
+        'image' => 'http://localhost/datapp/image/cache/placeholder-768x500w.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+        'thumb' => false,
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+    'first_image2x' => 'http://localhost/datapp/image/cache/placeholder-1536x1000w.png',
+  ),
+);

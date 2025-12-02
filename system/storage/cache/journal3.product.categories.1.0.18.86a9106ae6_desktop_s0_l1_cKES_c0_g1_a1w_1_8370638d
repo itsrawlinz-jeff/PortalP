@@ -1,0 +1,359 @@
+<?php $val = array (
+  'category_id' => '18',
+  'parent_id' => '0',
+  'title' => 'Feminine Care',
+  'items' => 
+  array (
+    10097 => 
+    array (
+      'category_id' => '10097',
+      'parent_id' => '18',
+      'title' => 'Intimate Wash',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10097',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/feminine-care/intimate-wash',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100100 => 
+    array (
+      'category_id' => '100100',
+      'parent_id' => '18',
+      'title' => 'Medication &amp; Treatment',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100100',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/feminine-care/medication-and-treatment',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10096 => 
+    array (
+      'category_id' => '10096',
+      'parent_id' => '18',
+      'title' => 'Pads',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10096',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/feminine-care/pads',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10098 => 
+    array (
+      'category_id' => '10098',
+      'parent_id' => '18',
+      'title' => 'Panty Liners',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10098',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/feminine-care/panty-liners',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100144 => 
+    array (
+      'category_id' => '100144',
+      'parent_id' => '18',
+      'title' => 'Shaving &amp;grooming',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100144',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/feminine-care/shaving-grooming',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10095 => 
+    array (
+      'category_id' => '10095',
+      'parent_id' => '18',
+      'title' => 'Tampons',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10095',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/feminine-care/tampons',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    10099 => 
+    array (
+      'category_id' => '10099',
+      'parent_id' => '18',
+      'title' => 'Vaginal Creams &amp; Moisturizers',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c10099',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/feminine-care/vaginal-creams--moisturizers',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  'classes' => 
+  array (
+    0 => 'menu-item menu-item-c18',
+    'dropdown' => 
+    array (
+      10097 => 
+      array (
+        'category_id' => '10097',
+        'parent_id' => '18',
+        'title' => 'Intimate Wash',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10097',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/feminine-care/intimate-wash',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100100 => 
+      array (
+        'category_id' => '100100',
+        'parent_id' => '18',
+        'title' => 'Medication &amp; Treatment',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100100',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/feminine-care/medication-and-treatment',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10096 => 
+      array (
+        'category_id' => '10096',
+        'parent_id' => '18',
+        'title' => 'Pads',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10096',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/feminine-care/pads',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10098 => 
+      array (
+        'category_id' => '10098',
+        'parent_id' => '18',
+        'title' => 'Panty Liners',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10098',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/feminine-care/panty-liners',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100144 => 
+      array (
+        'category_id' => '100144',
+        'parent_id' => '18',
+        'title' => 'Shaving &amp;grooming',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100144',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/feminine-care/shaving-grooming',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10095 => 
+      array (
+        'category_id' => '10095',
+        'parent_id' => '18',
+        'title' => 'Tampons',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10095',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/feminine-care/tampons',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      10099 => 
+      array (
+        'category_id' => '10099',
+        'parent_id' => '18',
+        'title' => 'Vaginal Creams &amp; Moisturizers',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c10099',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/feminine-care/vaginal-creams--moisturizers',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+    ),
+  ),
+  'link' => 
+  array (
+    'href' => 'http://localhost/datapp/feminine-care',
+    'total' => NULL,
+    'classes' => 
+    array (
+    ),
+  ),
+);

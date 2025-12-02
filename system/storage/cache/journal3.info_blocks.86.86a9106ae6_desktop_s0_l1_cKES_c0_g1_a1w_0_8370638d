@@ -1,0 +1,206 @@
+<?php $val = array (
+  'css' => '.module-info_blocks-86 .module-item.swiper-slide{margin-right:20px;width:calc((100% - 3 * 20px) / 4 - 0.01px)}.module-info_blocks-86 .module-item:not(.swiper-slide){padding:10px;width:calc(100% / 4 - 0.01px)}.one-column #content .module-info_blocks-86 .module-item.swiper-slide{margin-right:10px;width:calc((100% - 3 * 10px) / 4 - 0.01px)}.one-column #content .module-info_blocks-86 .module-item:not(.swiper-slide){padding:5px;width:calc(100% / 4 - 0.01px)}.two-column #content .module-info_blocks-86 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 2 * 0px) / 3 - 0.01px)}.two-column #content .module-info_blocks-86 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 3 - 0.01px)}.side-column .module-info_blocks-86 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.side-column .module-info_blocks-86 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.module-info_blocks-86 .info-block .info-block-title{color:rgba(35, 56, 81, 1);font-weight:700;display:block}.module-info_blocks-86 .info-block .info-block-text{font-size:12px;color:rgba(109, 118, 125, 1);display:block}.module-info_blocks-86 a.info-block:hover{background:rgba(255, 255, 255, 1);box-shadow:0 5px 60px -10px rgba(0, 0, 0, 0.3)}.module-info_blocks-86 .info-block{border-radius:2px;padding:15px;display:flex;flex-direction:row;justify-content:flex-start;text-align:left}.module-info_blocks-86 .info-block-content{display:flex}.module-info_blocks-86 .info-block::before{align-self:center;width:60px;height:60px;font-size:24px;background:rgba(143, 210, 238, 1);color:rgba(35, 56, 81, 1)}.module-info_blocks-86 .info-block-img{align-self:center}.module-info_blocks-86 .info-block::before, .module-info_blocks-86 .info-block-img{margin-right:15px;border-radius:50px}.module-info_blocks-86 .info-block .count-badge{display:none}.module-info_blocks-86 .module-body{margin:-10px}@media (max-width: 1024px){.module-info_blocks-86 .module-item.swiper-slide{margin-right:10px;width:calc((100% - 1 * 10px) / 2 - 0.01px)}.module-info_blocks-86 .module-item:not(.swiper-slide){padding:5px;width:calc(100% / 2 - 0.01px)}}@media (max-width: 470px){.two-column #content .module-info_blocks-86 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.two-column #content .module-info_blocks-86 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.module-info_blocks-86 .info-block{display:flex;flex-direction:column;align-items:center;text-align:center}.module-info_blocks-86 .info-block-content{display:flex}.module-info_blocks-86 .info-block::before, .module-info_blocks-86 .info-block-img{margin-right:0px;margin-bottom:10px}}.module-info_blocks-86 .module-item-1 .info-block::before{content:\'\\e984\' !important;font-family:icomoon !important}.module-info_blocks-86 .module-item-2 .info-block::before{content:\'\\e903\' !important;font-family:icomoon !important}.module-info_blocks-86 .module-item-3 .info-block::before{content:\'\\e924\' !important;font-family:icomoon !important}.module-info_blocks-86 .module-item-4 .info-block::before{content:\'\\e953\' !important;font-family:icomoon !important}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 4,
+          'spacing' => 20,
+        ),
+        1024 => 
+        array (
+          'items' => 2,
+          'spacing' => 10,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 4,
+          'spacing' => 10,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 3,
+          'spacing' => 0,
+        ),
+        470 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+    ),
+    'imageDimensions' => 
+    array (
+      'width' => NULL,
+      'height' => NULL,
+      'resize' => 'fill',
+    ),
+    'status' => true,
+    'id' => 'info_blocks-692d84696bd37',
+    'module_id' => 86,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-info_blocks',
+      2 => 'module-info_blocks-86',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Unlimited Blocks',
+        'link' => 
+        array (
+          'type' => 'popup',
+          'id' => '174',
+          'href' => 'javascript:open_popup(174)',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'icon',
+        'content' => 'Create and open custom popups from any link or block',
+        'button' => false,
+        'id' => '86-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          2 => 'info-blocks',
+          3 => 'info-blocks-icon',
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Page Builder',
+        'link' => 
+        array (
+          'type' => 'popup',
+          'id' => '225',
+          'href' => 'javascript:open_popup(225)',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'icon',
+        'content' => 'The page builder in Journal 3 allows for virtually any layout design',
+        'button' => false,
+        'id' => '86-2',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-2',
+          2 => 'info-blocks',
+          3 => 'info-blocks-icon',
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => '30+ Modules',
+        'link' => 
+        array (
+          'type' => 'popup',
+          'id' => '195',
+          'href' => 'javascript:open_popup(195)',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'icon',
+        'content' => 'Journal 3 comes with the best multi-purpose modules already built in',
+        'button' => false,
+        'id' => '86-3',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-3',
+          2 => 'info-blocks',
+          3 => 'info-blocks-icon',
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Best Rated',
+        'link' => 
+        array (
+          'type' => 'popup',
+          'id' => '226',
+          'href' => 'javascript:open_popup(226)',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'icon',
+        'content' => 'Journal is the best rated theme from more than 2000 reviews',
+        'button' => false,
+        'id' => '86-4',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-4',
+          2 => 'info-blocks',
+          3 => 'info-blocks-icon',
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

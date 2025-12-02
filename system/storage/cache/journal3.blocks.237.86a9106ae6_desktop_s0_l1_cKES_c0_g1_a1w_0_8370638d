@@ -1,0 +1,168 @@
+<?php $val = array (
+  'css' => '.module-blocks-237 .swiper-container{overflow:hidden}.module-blocks-237 .swiper-buttons{display:none !important;top:50%;width:calc(100% - (-25px * 2));margin-top:-12px}.module-blocks-237 .swiper-button-prev{left:0;right:auto;transform:translate(0, -50%)}.module-blocks-237 .swiper-button-next{left:auto;right:0;transform:translate(0, -50%)}.module-blocks-237 .swiper-buttons
+div{width:25px;height:25px;background:rgba(143, 210, 238, 1);box-shadow:0 5px 30px -5px rgba(0, 0, 0, 0.15)}.module-blocks-237 .swiper-button-disabled{opacity:0}.module-blocks-237 .swiper-buttons div::before{content:\'\\e5c4\' !important;font-family:icomoon !important;color:rgba(255, 255, 255, 1)}.module-blocks-237 .swiper-buttons .swiper-button-next::before{content:\'\\e5c8\' !important;font-family:icomoon !important;color:rgba(255, 255, 255, 1)}.module-blocks-237 .swiper-buttons div:not(.swiper-button-disabled):hover{background:rgba(6, 30, 187, 1)}.module-blocks-237 .swiper-pagination{display:block;margin-bottom:-15px;left:50%;right:auto;transform:translateX(-50%)}.module-blocks-237
+.swiper{padding-bottom:15px}.module-blocks-237 .swiper-pagination-bullet{width:10px;height:10px;background-color:rgba(143, 210, 238, 1)}.module-blocks-237 .swiper-pagination>span+span{margin-left:7px}.desktop .module-blocks-237 .swiper-pagination-bullet:hover{background-color:rgba(248, 86, 57, 1)}.module-blocks-237 .swiper-pagination-bullet.swiper-pagination-bullet-active{background-color:rgba(248, 86, 57, 1)}.module-blocks-237 .swiper-pagination>span{border-radius:20px}.module-blocks-237.blocks-grid .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.module-blocks-237.blocks-grid .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.one-column #content .module-blocks-237.blocks-grid .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.one-column #content .module-blocks-237.blocks-grid .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.two-column #content .module-blocks-237.blocks-grid .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.two-column #content .module-blocks-237.blocks-grid .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.side-column .module-blocks-237.blocks-grid .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.side-column .module-blocks-237.blocks-grid .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.module-blocks-237 .nav-tabs > li > a, .module-blocks-237 .nav-tabs > li.active > a, .module-blocks-237 .nav-tabs > li.active > a:hover, .module-blocks-237 .nav-tabs>li.active>a:focus{font-size:14px}.module-blocks-237 .nav-tabs > li > a, .module-blocks-237 .nav-tabs > li:hover > a, .module-blocks-237 .nav-tabs > li.active > a, .module-blocks-237 .nav-tabs > li.active > a, .module-blocks-237 .nav-tabs > li.active > a:hover, .module-blocks-237 .nav-tabs>li.active>a:focus{background:rgba(255, 255, 255, 1) !important}.desktop .module-blocks-237 .nav-tabs>li:hover>a{background:rgba(247, 249, 255, 1) !important}.module-blocks-237 .nav-tabs{border-width:0;border-left-width:1px;border-style:solid;border-color:rgba(221, 221, 221, 1);margin-bottom:-1px;display:flex;justify-content:flex-start;flex-wrap:wrap;overflow-x:visible;overflow-y:visible;min-width:50px}.module-blocks-237 .nav-tabs>li{border-width:0;border-top-width:1px;border-right-width:1px;border-bottom-width:1px;border-style:solid;border-color:rgba(221, 221, 221, 1);flex-grow:0}.module-blocks-237 .tab-content{border-style:solid;border-color:rgba(221, 221, 221, 1);background:rgba(247, 249, 255, 1);padding:15px}.module-blocks-237 .nav-tabs>li.active{border-bottom-color:rgba(247, 249, 255, 1)}.module-blocks-237 .nav-tabs>li.active::after{display:none;border-top-color:rgba(221, 221, 221, 1);border-top-width:10px}.module-blocks-237 .nav-tabs>li>a{justify-content:center;white-space:normal;padding:8px;padding-right:12px;padding-left:12px}.module-blocks-237 .nav-tabs>li>a::before{font-size:18px}.module-blocks-237 .mobile .nav-tabs{overflow-x:visible}.module-blocks-237 .nav-tabs::-webkit-scrollbar{-webkit-appearance:initial;height:1px;height:1px;width:1px}.module-blocks-237 .nav-tabs::-webkit-scrollbar-track{background-color:white}.module-blocks-237 .nav-tabs::-webkit-scrollbar-thumb{background-color:#999;background-color:rgba(143, 210, 238, 1)}.module-blocks-237 .tab-container::before{display:none}.module-blocks-237 .tab-container{display:block}.module-blocks-237 .tab-container .nav-tabs{flex-direction:row}.module-blocks-237 .block-title{order:-2}.module-blocks-237 .block-header{display:flex;float:none;order:-1;justify-content:flex-start;align-items:flex-start}.module-blocks-237 .block-header
+img{display:flex}.module-blocks-237 .block-wrapper{display:flex}.module-blocks-237 .block-header
+i{float:none;display:flex}.module-blocks-237 .block-body{display:flex;flex-direction:column}@media (max-width: 760px){.module-blocks-237 .nav-tabs>li>a{padding:8px;padding-right:6px;padding-left:6px}}@media (max-width: 470px){.module-blocks-237 .nav-tabs>li{width:calc(100% / 3)}}@media (max-width: 370px){.module-blocks-237 .nav-tabs>li{width:calc(100% / 2)}}.module-blocks-237 .module-item-1 .block-body .block-content{color:rgba(255, 255, 255, 1)}.module-blocks-237 .module-item-1 .block-header{display:flex;float:none;order:-1;justify-content:flex-start;align-items:flex-start}.module-blocks-237 .module-item-1 .block-header
+img{display:flex}.module-blocks-237 .module-item-1 .block-wrapper{display:flex}.module-blocks-237 .module-item-1 .block-header
+i{float:none;display:flex}.module-blocks-237 .module-item-1 .block-body{display:flex;flex-direction:column}.module-blocks-237 .module-item-1 .block-content{text-align:center;column-count:initial;column-gap:20px;column-rule-width:1px;column-rule-style:solid}.module-blocks-237 .module-item-1 .expand-content{max-height:100%;overflow:visible;max-height:75px}.module-blocks-237 .module-item-1 .block-expand::after{content:\'Show More\'}.module-blocks-237 .module-item-1 .block-expanded .block-expand::after{content:\'Show Less\'}.module-blocks-237 .module-item-1 .block-expand::before{content:\'\\f078\' !important;font-family:icomoon !important}.module-blocks-237 .module-item-1 .block-expanded .block-expand::before{content:\'\\f077\' !important;font-family:icomoon !important}.module-blocks-237 .module-item-1 .block-footer{margin-top:auto;margin-top:30px;text-align:center}.module-blocks-237 .module-item-1 .block-footer
+.btn{width:auto;background:rgba(248, 86, 57, 1);padding:17px;padding-right:22px;padding-left:22px;border-radius:2px !important;transform:scale(calc(100 / 100));transform-origin:center}.module-blocks-237 .module-item-1 .block-footer .btn, .module-blocks-237 .module-item-1 .block-footer .btn:visited{font-size:16px;color:rgba(255, 255, 255, 1)}.module-blocks-237 .module-item-1 .block-footer .btn:hover{color:rgba(255, 255, 255, 1) !important;background:rgba(33, 200, 168, 1) !important}.module-blocks-237 .module-item-1 .block-footer .btn:active, .module-blocks-237 .module-item-1 .block-footer .btn:hover:active, .module-blocks-237 .module-item-1 .block-footer .btn:focus:active{background:rgba(33, 200, 168, 1) !important}.module-blocks-237 .module-item-1 .block-footer .btn:focus{background:rgba(33, 200, 168, 1);box-shadow:inset 0 0 20px rgba(0, 0, 0, 0.25)}.module-blocks-237 .module-item-1 .block-footer .btn.btn.disabled::after{font-size:20px}.module-blocks-237 .module-item-1 .block-footer .btn::after{content:\'\\e5c8\' !important;font-family:icomoon !important;margin-left:5px}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'display' => 'grid',
+    'displayTablet' => '',
+    'displayPhone' => '',
+    'carousel' => false,
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+    ),
+    'default' => '',
+    'title' => '',
+    'imageDimensions' => 
+    array (
+      'width' => NULL,
+      'height' => NULL,
+      'resize' => 'fill',
+    ),
+    'lazyLoad' => false,
+    'status' => true,
+    'id' => 'blocks-692d846c0ce91',
+    'module_id' => 237,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-blocks',
+      2 => 'module-blocks-237',
+      3 => 'blocks-grid',
+      'carousel-mode' => false,
+    ),
+    'carouselOptions' => 
+    array (
+      'speed' => 500,
+      'autoplay' => 
+      array (
+        'delay' => 3000,
+      ),
+      'pauseOnHover' => true,
+      'loop' => false,
+    ),
+    'default_index' => 0,
+    'items' => 
+    array (
+      1 => 
+      array (
+        'link' => 
+        array (
+          'type' => '',
+          'id' => '',
+          'href' => '',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'header' => 'none',
+        'text' => '',
+        'alt' => '',
+        'contentType' => 'html',
+        'shortDescriptionLimit' => '150',
+        'dynamic' => '',
+        'expandButton' => false,
+        'footer' => 'button',
+        'footerText' => '',
+        'footerButton' => 'shop now',
+        'footerButtonLink' => 
+        array (
+          'type' => 'page',
+          'id' => '109',
+          'href' => 'http://localhost/datapp/index.php?route=product/special',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '237-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          'tab-pane' => false,
+          'active' => false,
+          'panel' => false,
+          'panel-active' => false,
+          'swiper-slide' => false,
+        ),
+        'tab_classes' => 
+        array (
+          0 => 'tab-1',
+          'active' => false,
+        ),
+        'panel_classes' => 
+        array (
+          0 => 'panel-collapse',
+          1 => 'collapse',
+          'in' => false,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-1x1.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-1x1.png',
+        'title' => '',
+        'content' => '<h6>Unlimited Blocks</h6>
+<h2>#endofsummer</h2>
+<p></p>
+<p>Don\'t miss our end of season special deals! Endless blocks and banners combinations with video backgrounds and advanced page builder interface.</p>',
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

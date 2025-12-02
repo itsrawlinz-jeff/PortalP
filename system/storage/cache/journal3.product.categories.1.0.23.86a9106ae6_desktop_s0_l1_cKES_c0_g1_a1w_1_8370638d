@@ -1,0 +1,1223 @@
+<?php $val = array (
+  'category_id' => '23',
+  'parent_id' => '0',
+  'title' => 'Haircare Products',
+  'items' => 
+  array (
+    100242 => 
+    array (
+      'category_id' => '100242',
+      'parent_id' => '23',
+      'title' => 'African Pride',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100242',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/african-pride',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100224 => 
+    array (
+      'category_id' => '100224',
+      'parent_id' => '23',
+      'title' => 'Batiste',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100224',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/batiste',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100147 => 
+    array (
+      'category_id' => '100147',
+      'parent_id' => '23',
+      'title' => 'Cantu',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100147',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/cantu-hair',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100158 => 
+    array (
+      'category_id' => '100158',
+      'parent_id' => '23',
+      'title' => 'Dandruff Treatment',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100158',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/dandruff-treatment',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100228 => 
+    array (
+      'category_id' => '100228',
+      'parent_id' => '23',
+      'title' => 'Dark And Lovely',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100228',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/dark-and-lovely',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100225 => 
+    array (
+      'category_id' => '100225',
+      'parent_id' => '23',
+      'title' => 'Eco Styler',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100225',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/eco-styler',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100288 => 
+    array (
+      'category_id' => '100288',
+      'parent_id' => '23',
+      'title' => 'Fino',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100288',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/fino',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100156 => 
+    array (
+      'category_id' => '100156',
+      'parent_id' => '23',
+      'title' => 'Hair Accesories',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100156',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/hair-accesories',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100209 => 
+    array (
+      'category_id' => '100209',
+      'parent_id' => '23',
+      'title' => 'Hair Dyes',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100209',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/hair-dyes',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100226 => 
+    array (
+      'category_id' => '100226',
+      'parent_id' => '23',
+      'title' => 'Head And Shoulder',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100226',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/head-and-shoulder',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100148 => 
+    array (
+      'category_id' => '100148',
+      'parent_id' => '23',
+      'title' => 'Keracare',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100148',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/keracare',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100172 => 
+    array (
+      'category_id' => '100172',
+      'parent_id' => '23',
+      'title' => 'Lice Treatment',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100172',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/lice-treatment',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100231 => 
+    array (
+      'category_id' => '100231',
+      'parent_id' => '23',
+      'title' => 'Loreal',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100231',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/loreal',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100151 => 
+    array (
+      'category_id' => '100151',
+      'parent_id' => '23',
+      'title' => 'LOREAL',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100151',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/loreal-',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100227 => 
+    array (
+      'category_id' => '100227',
+      'parent_id' => '23',
+      'title' => 'Miadi',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100227',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/miadi',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100261 => 
+    array (
+      'category_id' => '100261',
+      'parent_id' => '23',
+      'title' => 'Mielle',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100261',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/mielle-',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100217 => 
+    array (
+      'category_id' => '100217',
+      'parent_id' => '23',
+      'title' => 'Mizani',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100217',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/mizani',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100243 => 
+    array (
+      'category_id' => '100243',
+      'parent_id' => '23',
+      'title' => 'Motions',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100243',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/motions',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100155 => 
+    array (
+      'category_id' => '100155',
+      'parent_id' => '23',
+      'title' => 'OBIA',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100155',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/obia',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100230 => 
+    array (
+      'category_id' => '100230',
+      'parent_id' => '23',
+      'title' => 'Others',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100230',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/others',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100150 => 
+    array (
+      'category_id' => '100150',
+      'parent_id' => '23',
+      'title' => 'PALMERS FUSION',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100150',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/palmers-fusion',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100153 => 
+    array (
+      'category_id' => '100153',
+      'parent_id' => '23',
+      'title' => 'Regaine',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100153',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/regaine',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100152 => 
+    array (
+      'category_id' => '100152',
+      'parent_id' => '23',
+      'title' => 'Sebamed',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100152',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/sebamed-hair-care',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100149 => 
+    array (
+      'category_id' => '100149',
+      'parent_id' => '23',
+      'title' => 'Shea Moisture',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100149',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/haircare/shea-moisture-',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+    100290 => 
+    array (
+      'category_id' => '100290',
+      'parent_id' => '23',
+      'title' => 'Vichy',
+      'items' => 
+      array (
+      ),
+      'classes' => 
+      array (
+        0 => 'menu-item menu-item-c100290',
+        'dropdown' => 
+        array (
+        ),
+      ),
+      'link' => 
+      array (
+        'href' => 'http://localhost/datapp/index.php?route=product/category&amp;path=23_100290',
+        'total' => NULL,
+        'classes' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  'classes' => 
+  array (
+    0 => 'menu-item menu-item-c23',
+    'dropdown' => 
+    array (
+      100242 => 
+      array (
+        'category_id' => '100242',
+        'parent_id' => '23',
+        'title' => 'African Pride',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100242',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/african-pride',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100224 => 
+      array (
+        'category_id' => '100224',
+        'parent_id' => '23',
+        'title' => 'Batiste',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100224',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/batiste',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100147 => 
+      array (
+        'category_id' => '100147',
+        'parent_id' => '23',
+        'title' => 'Cantu',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100147',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/cantu-hair',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100158 => 
+      array (
+        'category_id' => '100158',
+        'parent_id' => '23',
+        'title' => 'Dandruff Treatment',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100158',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/dandruff-treatment',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100228 => 
+      array (
+        'category_id' => '100228',
+        'parent_id' => '23',
+        'title' => 'Dark And Lovely',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100228',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/dark-and-lovely',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100225 => 
+      array (
+        'category_id' => '100225',
+        'parent_id' => '23',
+        'title' => 'Eco Styler',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100225',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/eco-styler',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100288 => 
+      array (
+        'category_id' => '100288',
+        'parent_id' => '23',
+        'title' => 'Fino',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100288',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/fino',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100156 => 
+      array (
+        'category_id' => '100156',
+        'parent_id' => '23',
+        'title' => 'Hair Accesories',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100156',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/hair-accesories',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100209 => 
+      array (
+        'category_id' => '100209',
+        'parent_id' => '23',
+        'title' => 'Hair Dyes',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100209',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/hair-dyes',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100226 => 
+      array (
+        'category_id' => '100226',
+        'parent_id' => '23',
+        'title' => 'Head And Shoulder',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100226',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/head-and-shoulder',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100148 => 
+      array (
+        'category_id' => '100148',
+        'parent_id' => '23',
+        'title' => 'Keracare',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100148',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/keracare',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100172 => 
+      array (
+        'category_id' => '100172',
+        'parent_id' => '23',
+        'title' => 'Lice Treatment',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100172',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/lice-treatment',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100231 => 
+      array (
+        'category_id' => '100231',
+        'parent_id' => '23',
+        'title' => 'Loreal',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100231',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/loreal',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100151 => 
+      array (
+        'category_id' => '100151',
+        'parent_id' => '23',
+        'title' => 'LOREAL',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100151',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/loreal-',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100227 => 
+      array (
+        'category_id' => '100227',
+        'parent_id' => '23',
+        'title' => 'Miadi',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100227',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/miadi',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100261 => 
+      array (
+        'category_id' => '100261',
+        'parent_id' => '23',
+        'title' => 'Mielle',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100261',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/mielle-',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100217 => 
+      array (
+        'category_id' => '100217',
+        'parent_id' => '23',
+        'title' => 'Mizani',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100217',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/mizani',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100243 => 
+      array (
+        'category_id' => '100243',
+        'parent_id' => '23',
+        'title' => 'Motions',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100243',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/motions',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100155 => 
+      array (
+        'category_id' => '100155',
+        'parent_id' => '23',
+        'title' => 'OBIA',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100155',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/obia',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100230 => 
+      array (
+        'category_id' => '100230',
+        'parent_id' => '23',
+        'title' => 'Others',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100230',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/others',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100150 => 
+      array (
+        'category_id' => '100150',
+        'parent_id' => '23',
+        'title' => 'PALMERS FUSION',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100150',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/palmers-fusion',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100153 => 
+      array (
+        'category_id' => '100153',
+        'parent_id' => '23',
+        'title' => 'Regaine',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100153',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/regaine',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100152 => 
+      array (
+        'category_id' => '100152',
+        'parent_id' => '23',
+        'title' => 'Sebamed',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100152',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/sebamed-hair-care',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100149 => 
+      array (
+        'category_id' => '100149',
+        'parent_id' => '23',
+        'title' => 'Shea Moisture',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100149',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/haircare/shea-moisture-',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+      100290 => 
+      array (
+        'category_id' => '100290',
+        'parent_id' => '23',
+        'title' => 'Vichy',
+        'items' => 
+        array (
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item menu-item-c100290',
+          'dropdown' => 
+          array (
+          ),
+        ),
+        'link' => 
+        array (
+          'href' => 'http://localhost/datapp/index.php?route=product/category&amp;path=23_100290',
+          'total' => NULL,
+          'classes' => 
+          array (
+          ),
+        ),
+      ),
+    ),
+  ),
+  'link' => 
+  array (
+    'href' => 'http://localhost/datapp/haircare',
+    'total' => NULL,
+    'classes' => 
+    array (
+    ),
+  ),
+);

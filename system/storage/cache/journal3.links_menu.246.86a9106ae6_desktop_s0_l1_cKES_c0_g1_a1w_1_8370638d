@@ -1,0 +1,338 @@
+<?php $val = array (
+  'css' => 'div.links-menu-246 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-246 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-246 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-246 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-246 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-246 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-246 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-246 .menu-item
+a{padding:7px}div.links-menu-246 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-246 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-246 .module-title::before{display:none}.phone footer  div.links-menu-246 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef129529cd',
+    'module_id' => 246,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-246',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Anua',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '',
+          'href' => 'https://portalpharmacy.ke/anua-skincare',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Aquaphor',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10034',
+          'href' => 'http://localhost/datapp/aquaphor',
+          'name' => 'Aquaphor',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Avene',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10036',
+          'href' => 'http://localhost/datapp/avene',
+          'name' => 'Avene',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Beauty of Joseon',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '',
+          'href' => 'https://portalpharmacy.ke/beauty-of-joseon-',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Blistex',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10069',
+          'href' => 'http://localhost/datapp/blistex',
+          'name' => 'Blistex',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'CosRx',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100195',
+          'href' => 'http://localhost/datapp/cosrx',
+          'name' => 'Cosrx',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Dr Organic',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10010',
+          'href' => 'http://localhost/datapp/dr-organic',
+          'name' => 'Dr Organic',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'E 45',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10011',
+          'href' => 'http://localhost/datapp/e-45',
+          'name' => 'E 45',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Epimax',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100203',
+          'href' => 'http://localhost/datapp/epimax',
+          'name' => 'Epimax',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      10 => 
+      array (
+        'title' => 'Eucerin',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10035',
+          'href' => 'http://localhost/datapp/eucerin',
+          'name' => 'Eucerin',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-10',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

@@ -1,0 +1,125 @@
+<?php $val = array (
+  'css' => '.module-categories-37 .category-thumb{background:rgba(255, 255, 255, 1);flex-direction:column}.module-categories-37 .category-thumb
+.image{display:block;width:100%}.module-categories-37 .category-thumb:hover .image
+img{transform:scale(1.13)}.module-categories-37 .category-thumb
+.caption{flex:1 0 auto}.module-categories-37 .post-thumb
+.caption{flex-basis:150px}.module-categories-37 .category-thumb
+.name{display:flex;width:auto;margin-left:auto;margin-right:auto;justify-content:center;margin-left:auto;margin-right:auto;left:50%;right:auto;transform:translate(-50%, -100%);;position:static;transform:none;;background:rgba(85, 151, 26, 1);padding:5px;padding-right:15px;padding-left:15px;margin-top:-15px;margin-bottom:10px}.module-categories-37 .category-thumb .name
+a{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:rgba(238, 238, 238, 1)}.module-categories-37 .category-thumb
+.description{display:none}.module-categories-37 .category-thumb .button-group{display:none;justify-content:center}.module-categories-37 .category-thumb .btn-view-more::before{display:inline-block}.module-categories-37 .category-thumb .btn-view-more::after{display:inline-block;content:\'\\e5c8\' !important;font-family:icomoon !important;margin-left:5px}.module-categories-37 .category-thumb .btn-view-more .btn-text{display:inline-block}.module-categories-37 .category-thumb .btn-view-more{width:auto}.module-categories-37 .category-thumb .btn-view-more.btn, .module-categories-37 .category-thumb .btn-view-more.btn:visited{font-size:14px;color:rgba(109, 118, 125, 1);text-transform:none}.module-categories-37 .category-thumb .btn-view-more.btn:hover{color:rgba(61, 77, 47, 1) !important;background:none !important}.module-categories-37 .category-thumb .btn-view-more.btn{background:none;border-style:none;padding:3px;box-shadow:none}.module-categories-37 .category-thumb .btn-view-more.btn:active, .module-categories-37 .category-thumb .btn-view-more.btn:hover:active, .module-categories-37 .category-thumb .btn-view-more.btn:focus:active{background:none !important;box-shadow:none}.module-categories-37 .category-thumb .btn-view-more.btn:focus{background:none;box-shadow:none}.desktop .module-categories-37 .category-thumb .btn-view-more.btn:hover{box-shadow:none}.module-categories-37 .category-thumb .btn-view-more.btn.btn.disabled::after{font-size:20px}.module-categories-37 .swiper-container{overflow:hidden}.module-categories-37 .swiper-buttons{display:block;top:50%}.module-categories-37 .swiper-button-prev{left:0;right:auto;transform:translate(0, -50%)}.module-categories-37 .swiper-button-next{left:auto;right:0;transform:translate(0, -50%)}.module-categories-37 .swiper-buttons
+div{width:50px;height:50px;border-width:0px;border-radius:2px;box-shadow:0 5px 30px -5px rgba(0, 0, 0, 0.15)}.module-categories-37 .swiper-button-disabled{opacity:0}.module-categories-37 .swiper-buttons div::before{content:\'\\e963\' !important;font-family:icomoon !important;font-size:32px;color:rgba(143, 210, 238, 1)}.desktop .module-categories-37 .swiper-buttons div:not(.swiper-button-disabled):hover::before{color:rgba(33, 200, 168, 1)}.module-categories-37 .swiper-buttons .swiper-button-next::before{content:\'\\e93a\' !important;font-family:icomoon !important}.module-categories-37 .swiper-pagination{display:block;left:50%;right:auto;transform:translateX(-50%)}.module-categories-37
+.swiper{padding-bottom:10px}.module-categories-37 .swiper-pagination-bullet{width:10px;height:10px;background-color:rgba(85, 151, 26, 1)}.module-categories-37 .swiper-pagination>span+span{margin-left:7px}.desktop .module-categories-37 .swiper-pagination-bullet:hover{background-color:rgba(248, 86, 57, 1)}.module-categories-37 .swiper-pagination-bullet.swiper-pagination-bullet-active{background-color:rgba(248, 86, 57, 1)}.module-categories-37 .swiper-pagination>span{border-radius:20px}.module-categories-37 .nav-tabs > li > a, .module-categories-37 .nav-tabs > li.active > a, .module-categories-37 .nav-tabs > li.active > a:hover, .module-categories-37 .nav-tabs>li.active>a:focus{font-size:13px;color:rgba(61, 77, 47, 1);font-weight:700;text-transform:uppercase}.module-categories-37 .nav-tabs>li{border-width:0;border-bottom-width:3px;border-style:solid;border-color:rgba(0, 0, 0, 0);flex-grow:0}.desktop .module-categories-37 .nav-tabs>li:hover{border-color:rgba(143, 210, 238, 1)}.module-categories-37 .nav-tabs>li.active{border-color:rgba(143, 210, 238, 1)}.module-categories-37 .nav-tabs>li.active::after{display:none}.module-categories-37 .nav-tabs>li>a{justify-content:center;white-space:nowrap;padding:8px;padding-top:5px}.module-categories-37 .nav-tabs>li>a::before{color:rgba(143, 210, 238, 1);font-size:18px}.module-categories-37 .nav-tabs{display:flex;justify-content:flex-start;flex-wrap:wrap;overflow-x:visible;overflow-y:visible;-webkit-overflow-scrolling:touch;;min-width:50px}.module-categories-37 .mobile .nav-tabs{overflow-x:visible}.module-categories-37 .nav-tabs::-webkit-scrollbar{-webkit-appearance:initial;height:1px;height:1px;width:1px}.module-categories-37 .nav-tabs::-webkit-scrollbar-track{background-color:white}.module-categories-37 .nav-tabs::-webkit-scrollbar-thumb{background-color:#999;background-color:rgba(248, 86, 57, 1)}.module-categories-37 .tab-container::before{display:none}.module-categories-37 .tab-content{padding-top:15px}.module-categories-37 .tab-container{display:block}.module-categories-37 .tab-container .nav-tabs{flex-direction:row}.module-categories-37 .category-layout.swiper-slide{margin-right:20px;width:calc((100% - 5 * 20px) / 6 - 0.01px)}.module-categories-37 .category-layout:not(.swiper-slide){padding:10px;width:calc(100% / 6 - 0.01px)}.one-column #content .module-categories-37 .category-layout.swiper-slide{margin-right:15px;width:calc((100% - 4 * 15px) / 5 - 0.01px)}.one-column #content .module-categories-37 .category-layout:not(.swiper-slide){padding:7.5px;width:calc(100% / 5 - 0.01px)}.two-column #content .module-categories-37 .category-layout.swiper-slide{margin-right:10px;width:calc((100% - 2 * 10px) / 3 - 0.01px)}.two-column #content .module-categories-37 .category-layout:not(.swiper-slide){padding:5px;width:calc(100% / 3 - 0.01px)}.side-column .module-categories-37 .category-layout.swiper-slide{margin-right:10px;width:calc((100% - 0 * 10px) / 1 - 0.01px)}.side-column .module-categories-37 .category-layout:not(.swiper-slide){padding:5px;width:calc(100% / 1 - 0.01px)}.module-categories-37 .category-grid:not(.swiper-wrapper){margin-right:-10px;margin-left:-10px}@media (max-width: 1024px){.module-categories-37 .category-layout.swiper-slide{margin-right:20px;width:calc((100% - 3 * 20px) / 4 - 0.01px)}.module-categories-37 .category-layout:not(.swiper-slide){padding:10px;width:calc(100% / 4 - 0.01px)}.one-column #content .module-categories-37 .category-layout.swiper-slide{margin-right:10px;width:calc((100% - 2 * 10px) / 3 - 0.01px)}.one-column #content .module-categories-37 .category-layout:not(.swiper-slide){padding:5px;width:calc(100% / 3 - 0.01px)}}@media (max-width: 760px){.module-categories-37 .category-thumb .btn-view-more.btn, .module-categories-37 .category-thumb .btn-view-more.btn:visited{font-size:16px}.module-categories-37 .swiper-buttons{display:none !important}.module-categories-37 .category-layout.swiper-slide{margin-right:10px;width:calc((100% - 2 * 10px) / 3 - 0.01px)}.module-categories-37 .category-layout:not(.swiper-slide){padding:5px;width:calc(100% / 3 - 0.01px)}.one-column #content .module-categories-37 .category-layout.swiper-slide{margin-right:10px;width:calc((100% - 2 * 10px) / 3 - 0.01px)}.one-column #content .module-categories-37 .category-layout:not(.swiper-slide){padding:5px;width:calc(100% / 3 - 0.01px)}}@media (max-width: 470px){.module-categories-37 .category-layout.swiper-slide{margin-right:10px;width:calc((100% - 1 * 10px) / 2 - 0.01px)}.module-categories-37 .category-layout:not(.swiper-slide){padding:5px;width:calc(100% / 2 - 0.01px)}}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'viewMoreText' => 'See Products',
+    'descLimit' => '75',
+    'sectionsDisplay' => 'tabs',
+    'sectionsDisplayTablet' => '',
+    'sectionsDisplayPhone' => '',
+    'moduleCategoryButtonDisplay' => 'both',
+    'moduleCategoryButtonTooltipStatus' => true,
+    'moduleCategoryButtonTooltipPosition' => 'top',
+    'carousel' => false,
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 6,
+          'spacing' => 20,
+        ),
+        1024 => 
+        array (
+          'spacing' => 20,
+          'items' => 4,
+        ),
+        760 => 
+        array (
+          'spacing' => 10,
+          'items' => 3,
+        ),
+        470 => 
+        array (
+          'spacing' => 10,
+          'items' => 2,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 5,
+          'spacing' => 15,
+        ),
+        1024 => 
+        array (
+          'items' => 3,
+          'spacing' => 10,
+        ),
+        760 => 
+        array (
+          'items' => 3,
+          'spacing' => 10,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 3,
+          'spacing' => 10,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 10,
+        ),
+      ),
+    ),
+    'default' => '',
+    'images' => true,
+    'imageDimensions' => 
+    array (
+      'width' => 200,
+      'height' => 250,
+      'resize' => 'fill',
+    ),
+    'status' => false,
+    'id' => 'categories-692ef115e9419',
+    'module_id' => 37,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-categories',
+      2 => 'module-categories-37',
+      3 => 'module-categories-',
+      'carousel-mode' => false,
+      'isotope' => false,
+    ),
+    'image_width' => 200,
+    'image_height' => 250,
+    'image_resize' => 'fill',
+    'carouselOptions' => 
+    array (
+      'speed' => 500,
+      'autoplay' => false,
+      'pauseOnHover' => true,
+      'loop' => false,
+    ),
+    'dummy_image' => 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAAD6AQMAAADeJJp7AAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAB1JREFUWMPtwTEBAAAAwqD1T20Gf6AAAAAAAAB4DRlkAAHxHzccAAAAAElFTkSuQmCC',
+    'default_index' => 1,
+  ),
+);

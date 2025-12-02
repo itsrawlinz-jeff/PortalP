@@ -1,0 +1,209 @@
+<?php $val = array (
+  'css' => '.module-info_blocks-299 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 3 * 0px) / 4 - 0.01px)}.module-info_blocks-299 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 4 - 0.01px)}.one-column #content .module-info_blocks-299 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 3 * 0px) / 4 - 0.01px)}.one-column #content .module-info_blocks-299 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 4 - 0.01px)}.two-column #content .module-info_blocks-299 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 3 * 0px) / 4 - 0.01px)}.two-column #content .module-info_blocks-299 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 4 - 0.01px)}.side-column .module-info_blocks-299 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.side-column .module-info_blocks-299 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.module-info_blocks-299 .module-item .info-block .info-block-title{color:rgba(48, 95, 124, 1);font-weight:700;text-align:left}.module-info_blocks-299 .module-item .info-block:hover .info-block-title{color:rgba(61, 77, 47, 1)}.module-info_blocks-299 .module-item .info-block .info-block-text{color:rgba(61, 77, 47, 1);font-weight:700;text-align:center;text-transform:uppercase;line-height:5}.module-info_blocks-299 .module-item .info-block:hover .info-block-text{color:rgba(248, 86, 57, 1);line-height:5}@media (max-width: 1024px){.module-info_blocks-299 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.module-info_blocks-299 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}}.module-info_blocks-299 .module-item-1 .info-block::before{content:\'\\eb7b\' !important;font-family:icomoon !important;font-size:30px}.module-info_blocks-299 .module-item-2 .info-block::before{content:\'\\eb7b\' !important;font-family:icomoon !important;font-size:30px}.module-info_blocks-299 .module-item-3 .info-block::before{content:\'\\eb7b\' !important;font-family:icomoon !important;font-size:30px}.module-info_blocks-299 .module-item-4 .info-block::before{content:\'\\eb7b\' !important;font-family:icomoon !important;font-size:30px}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 4,
+          'spacing' => 0,
+        ),
+        1024 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 4,
+          'spacing' => 0,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 4,
+          'spacing' => 0,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+    ),
+    'imageDimensions' => 
+    array (
+      'width' => 300,
+      'height' => 300,
+      'resize' => 'fill',
+    ),
+    'status' => true,
+    'id' => 'info_blocks-692ef11dde488',
+    'module_id' => 299,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-info_blocks',
+      2 => 'module-info_blocks-299',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Managing Stress: 5 Tips for a Healthy Lifestyle',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '128',
+          'href' => 'https://blog.portalpharmacy.ke/managing-stress-5-tips-for-a-healthy-lifestyle/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'image',
+        'content' => 'Read More',
+        'button' => false,
+        'id' => '299-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          2 => 'info-blocks',
+          3 => 'info-blocks-image',
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-600x600.png',
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Urea: The Hydration Hero Unlocking Radiant Skin',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '128',
+          'href' => 'https://blog.portalpharmacy.ke/urea-for-unlocking-radiant-skin/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'image',
+        'content' => 'Read More',
+        'button' => false,
+        'id' => '299-2',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-2',
+          2 => 'info-blocks',
+          3 => 'info-blocks-image',
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-600x600.png',
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Benzoyl Peroxide: Deciphering the Acne-Fighting Powerhouse',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '128',
+          'href' => 'https://blog.portalpharmacy.ke/benzoyl-peroxide-acne-fighting-porperties/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'image',
+        'content' => 'Read More',
+        'button' => false,
+        'id' => '299-3',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-3',
+          2 => 'info-blocks',
+          3 => 'info-blocks-image',
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-600x600.png',
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Salicylic Acid: Unveiling the Gentle Giant of Acne Fighters',
+        'link' => 
+        array (
+          'type' => 'custom',
+          'id' => '128',
+          'href' => 'https://blog.portalpharmacy.ke/salicylic-acid-unveiling-the-gentle-giant-of-acne-fighters/',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'type' => 'image',
+        'content' => 'Read More',
+        'button' => false,
+        'id' => '299-4',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-4',
+          2 => 'info-blocks',
+          3 => 'info-blocks-image',
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-300x300.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-600x600.png',
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

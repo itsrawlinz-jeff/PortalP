@@ -1,0 +1,118 @@
+<?php $val = array (
+  'css' => '.module-banners-201 .swiper-container{overflow:hidden}.module-banners-201 .swiper-buttons{display:block;top:50%}.module-banners-201 .swiper-button-prev{left:0;right:auto;transform:translate(0, -50%)}.module-banners-201 .swiper-button-next{left:auto;right:0;transform:translate(0, -50%)}.module-banners-201 .swiper-buttons
+div{width:50px;height:50px;border-width:0px;border-radius:2px;box-shadow:0 5px 30px -5px rgba(0, 0, 0, 0.15)}.module-banners-201 .swiper-button-disabled{opacity:0}.module-banners-201 .swiper-buttons div::before{content:\'\\e963\' !important;font-family:icomoon !important;font-size:32px;color:rgba(143, 210, 238, 1)}.desktop .module-banners-201 .swiper-buttons div:not(.swiper-button-disabled):hover::before{color:rgba(33, 200, 168, 1)}.module-banners-201 .swiper-buttons .swiper-button-next::before{content:\'\\e93a\' !important;font-family:icomoon !important}.module-banners-201 .swiper-pagination{display:block;left:50%;right:auto;transform:translateX(-50%)}.module-banners-201
+.swiper{padding-bottom:10px}.module-banners-201 .swiper-pagination-bullet{width:10px;height:10px;background-color:rgba(143, 210, 238, 1)}.module-banners-201 .swiper-pagination>span+span{margin-left:7px}.desktop .module-banners-201 .swiper-pagination-bullet:hover{background-color:rgba(248, 86, 57, 1)}.module-banners-201 .swiper-pagination-bullet.swiper-pagination-bullet-active{background-color:rgba(248, 86, 57, 1)}.module-banners-201 .swiper-pagination>span{border-radius:20px}.module-banners-201 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.module-banners-201 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.one-column #content .module-banners-201 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.one-column #content .module-banners-201 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.two-column #content .module-banners-201 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.two-column #content .module-banners-201 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.side-column .module-banners-201 .module-item.swiper-slide{margin-right:0px;width:calc((100% - 0 * 0px) / 1 - 0.01px)}.side-column .module-banners-201 .module-item:not(.swiper-slide){padding:0px;width:calc(100% / 1 - 0.01px)}.module-banners-201 a
+img{transform:scale(1)}.module-banners-201 .module-item>a::before{background:rgba(52, 59, 151, 0.2)}.module-banners-201 a::before{opacity:0}.desktop .module-banners-201 a:hover::before{opacity:1}.module-banners-201 .banner-caption{visibility:hidden;opacity:0;display:block}.desktop .module-banners-201 a:hover .banner-caption{visibility:visible;opacity:1}.module-banners-201 .banner-caption span::after{content:\'\\e5c8\' !important;font-family:icomoon !important;margin-left:5px}.module-banners-201 .banner-caption
+span{text-align:center;background:rgba(232, 40, 77, 1);margin:15px;padding:10px;padding-bottom:12px}.desktop .module-banners-201 a:hover .banner-caption
+span{background:rgba(6, 30, 187, 1)}@media (max-width: 760px){.module-banners-201 .swiper-buttons{display:none !important}}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'carousel' => false,
+    'itemsPerRow' => 
+    array (
+      'c0' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+      'c1' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+      'c2' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+      'sc' => 
+      array (
+        0 => 
+        array (
+          'items' => 1,
+          'spacing' => 0,
+        ),
+      ),
+    ),
+    'imageDimensions' => 
+    array (
+      'width' => 200,
+      'height' => 300,
+      'resize' => 'fill',
+    ),
+    'lazyLoad' => false,
+    'status' => true,
+    'id' => 'banners-692d846f78945',
+    'module_id' => 201,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-banners',
+      2 => 'module-banners-201',
+      'carousel-mode' => false,
+    ),
+    'carouselOptions' => 
+    array (
+      'speed' => 500,
+      'autoplay' => false,
+      'pauseOnHover' => true,
+      'loop' => false,
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'See all specials',
+        'title2' => '',
+        'title3' => '',
+        'alt' => '',
+        'link' => 
+        array (
+          'type' => 'page',
+          'id' => '',
+          'href' => 'http://localhost/datapp/index.php?route=product/special',
+          'name' => '',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'id' => '201-1',
+        'classes' => 
+        array (
+          0 => 'module-item',
+          1 => 'module-item-1',
+          'swiper-slide' => false,
+        ),
+        'image' => 'http://localhost/datapp/image/cache/placeholder-200x300h.png',
+        'image2x' => 'http://localhost/datapp/image/cache/placeholder-400x600h.png',
+        'text' => NULL,
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

@@ -1,0 +1,307 @@
+<?php $val = array (
+  'css' => 'div.links-menu-255 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-255 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-255 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-255 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-255 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-255 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-255 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-255 .menu-item
+a{padding:7px}div.links-menu-255 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-255 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-255 .module-title::before{display:none}.phone footer  div.links-menu-255 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef1304a28b',
+    'module_id' => 255,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-255',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Children Oral Care',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10088',
+          'href' => 'http://localhost/datapp/children-oral-care',
+          'name' => 'Children Oral Care',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Denture Care',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10093',
+          'href' => 'http://localhost/datapp/denture-care',
+          'name' => 'Denture Care',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Dental Floss',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10089',
+          'href' => 'http://localhost/datapp/floss--flossers',
+          'name' => 'Dental Floss',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Electric Tooth Brushes & Refills',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10084',
+          'href' => 'http://localhost/datapp/electric-toothbrushesrefills',
+          'name' => 'Electric Toothbrushes&amp;refills',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Fresh Breath',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10090',
+          'href' => 'http://localhost/datapp/fresh-breath',
+          'name' => 'Fresh Breath',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Mouth Washes',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10087',
+          'href' => 'http://localhost/datapp/mouth-wash-and-rinses',
+          'name' => 'Mouth Wash ',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Natural Products',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10092',
+          'href' => 'http://localhost/datapp/natural-products',
+          'name' => 'Natural Products',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Tooth Paste',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10086',
+          'href' => 'http://localhost/datapp/toothpaste',
+          'name' => 'Toothpaste',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Tooth Brushes',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '10083',
+          'href' => 'http://localhost/datapp/toothbrushes',
+          'name' => 'Toothbrushes',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

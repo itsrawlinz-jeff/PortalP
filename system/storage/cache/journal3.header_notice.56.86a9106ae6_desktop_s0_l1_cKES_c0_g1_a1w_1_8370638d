@@ -1,0 +1,53 @@
+<?php $val = array (
+  'css' => '.module-header_notice-56 .hn-close::before{content:none !important}.module-header_notice-56 .hn-close:hover::before{color:rgba(78, 177, 66, 1)}.module-header_notice-56 .hn-close.btn{background:rgba(255, 0, 0, 1)}.module-header_notice-56 .hn-close.btn:hover{background:rgba(143, 210, 238, 1) !important}.module-header_notice-56 .hn-close.btn.btn.disabled::after{font-size:20px}.module-header_notice-56 .hn-close{margin-left:8px}.module-header_notice-56 .module-body
+p{margin-bottom:7px}.module-header_notice-56 .module-body{min-height:30px;height:auto;flex-direction:row;background:rgba(85, 151, 26, 1);padding:5px}.module-header_notice-56 .header-notice-close-button{position:relative;top:auto;right:auto;bottom:auto;left:auto;transform:none}.module-header_notice-56 .hn-content{font-size:16px;color:rgba(255, 255, 255, 1);line-height:1.4}.module-header_notice-56 .hn-content
+a{color:rgba(255, 255, 255, 1);text-decoration:underline}.module-header_notice-56 .hn-content a:hover{color:rgba(248, 86, 57, 1)}.module-header_notice-56 .hn-body::before{content:none !important;float:none}.module-header_notice-56 .hn-body{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '2025-06-28 10:27:37',
+      'to' => '2025-12-31 23:59:59',
+      'between' => true,
+    ),
+    'cookie' => 'e510267f',
+    'closeButton' => false,
+    'closeLink' => 
+    array (
+      'type' => 'page',
+      'id' => '',
+      'href' => 'http://localhost/datapp/index.php?route=product/special',
+      'name' => '',
+      'total' => NULL,
+      'attrs' => 
+      array (
+      ),
+      'classes' => 
+      array (
+      ),
+    ),
+    'closeText' => 'SHOP NOW',
+    'content' => '<div style="text-align: center; ">Free Delivery in Nairobi for orders above Ksh 3500!</div>',
+    'status' => true,
+    'id' => 'header_notice-692ef11f714f8',
+    'module_id' => 56,
+    'classes' => 
+    array (
+      0 => 'module',
+      1 => 'module-header_notice',
+      2 => 'module-header_notice-56',
+    ),
+    'options' => 
+    array (
+      'cookie' => 'e510267f',
+      'ease' => 'easeOutQuart',
+      'duration' => '800',
+    ),
+    'items' => 
+    array (
+    ),
+  ),
+);

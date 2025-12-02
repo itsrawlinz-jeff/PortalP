@@ -1,0 +1,307 @@
+<?php $val = array (
+  'css' => 'div.links-menu-251 .title.module-title{font-size:14px;margin-bottom:5px;white-space:normal;overflow:visible;text-overflow:initial;text-align:left}div.links-menu-251 .title.module-title::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-251 .title.module-title.page-title>span::after{left:initial;right:initial;margin-left:0;margin-right:auto;transform:none}div.links-menu-251 .module-body{display:block;justify-content:flex-start;;-webkit-overflow-scrolling:touch}div.links-menu-251 .menu-item{border-width:1px 0 0 0;flex-grow:0}div.links-menu-251 .menu-item a .links-text{white-space:normal;font-size:13px}div.links-menu-251 .menu-item:hover{background:rgba(84, 184, 97, 1)}div.links-menu-251 .menu-item
+a{padding:7px}div.links-menu-251 .menu-item a:hover .links-text{color:rgba(61, 77, 47, 1)}div.links-menu-251 .menu-item a::before{font-size:10px;color:rgba(61, 77, 47, 1);margin-right:7px}.phone footer  div.links-menu-251 .module-title::before{display:none}.phone footer  div.links-menu-251 .module-title+.module-body>li{display:flex}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => '',
+    'status' => true,
+    'id' => 'links-menu-692ef12dcf471',
+    'module_id' => 251,
+    'classes' => 
+    array (
+      0 => 'links-menu',
+      1 => 'links-menu-251',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Footcare',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100114',
+          'href' => 'http://localhost/datapp/footcare',
+          'name' => 'Footcare',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'Mosquito Repellant',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100135',
+          'href' => 'http://localhost/datapp/mosquito-repellant',
+          'name' => 'Mosquito Repellant',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'Pain Relief',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100111',
+          'href' => 'http://localhost/datapp/pain-relief',
+          'name' => 'Pain Relief',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'Skin Care',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100139',
+          'href' => 'http://localhost/datapp/skin-care',
+          'name' => 'Skin Care',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'Stop Smoking',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100159',
+          'href' => 'http://localhost/datapp/stop-smoking',
+          'name' => 'Stop Smoking',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'Surgical Consumables',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100164',
+          'href' => 'http://localhost/datapp/surgical-consumables',
+          'name' => 'Surgical Consumables',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'Sweets',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100137',
+          'href' => 'http://localhost/datapp/sweets',
+          'name' => 'Sweets',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'Throat Lozenges',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100160',
+          'href' => 'http://localhost/datapp/throat-lozenges',
+          'name' => 'Throat Lozenges',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'Travel',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '100127',
+          'href' => 'http://localhost/datapp/travel',
+          'name' => 'Travel',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'label' => '',
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'links-menu-item',
+          2 => 'links-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);
